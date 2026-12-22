@@ -1,0 +1,16 @@
+[Accueil](../README.md) · [Sommaire](README.md) · [Situations](../00_Methodologie_Generale/SITUATIONS.md)
+
+# Note interne · Préparer une relève utile
+
+**DESC-099** · Rédaction · Rapports et communication · 1.0.0 · 22 décembre 2026
+
+> Le système confirme la livraison du dossier. La prise en charge par une personne reste à confirmer.
+
+**Avant envoi** · Remplacer les éléments fictifs par les seuls faits vérifiés dans un espace habilité. Distinguer récit et constat.
+
+**Éviter** · Assimiler livraison et prise en charge.
+
+## Consulter également
+
+- [CRS-050 · Préparer une relève utile](../10_Investigation_Reporting/CRS-050.md)
+- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)

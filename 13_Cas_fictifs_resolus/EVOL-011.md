@@ -1,0 +1,34 @@
+[Accueil](../README.md) · [Sommaire](README.md) · [Situations](../00_Methodologie_Generale/SITUATIONS.md)
+
+# L’appel vocal
+
+**EVOL-011** · Fiction · Cas fictifs résolus · 1.0.0 · 22 décembre 2026
+
+**Cas évolutif fictif** · Trois moments, trois décisions.
+
+## Temps 1
+
+Une voix familière demande un virement urgent.
+
+**Conduite retenue** · Interrompre la transaction et rappeler le numéro déjà connu.
+
+## Temps 2
+
+La personne jointe dément tout appel.
+
+**Conduite retenue** · Signaler une tentative d’usurpation. L’emploi d’une IA demeure incertain.
+
+## Temps 3
+
+Le destinataire indique avoir déjà payé.
+
+**Conduite retenue** · Contacter immédiatement la banque par ses coordonnées officielles et suivre la procédure fraude.
+
+**Écueil à contrôler** · Donner à la parodie une immunité générale.
+
+**Pourquoi réexaminer** · Vérifier si le nom complet et la mention de parodie étaient visibles depuis le point de contact réel.
+
+## Consulter également
+
+- [CRS-013 · Distinguer parodie et usurpation](../05_Abuse_Investigation/CRS-013.md)
+- [REGLES · Règles fictives des cas résolus](../00_Methodologie_Generale/REGLES.md)

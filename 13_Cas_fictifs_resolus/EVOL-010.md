@@ -1,0 +1,34 @@
+[Accueil](../README.md) · [Sommaire](README.md) · [Situations](../00_Methodologie_Generale/SITUATIONS.md)
+
+# La fausse signature
+
+**EVOL-010** · Fiction · Cas fictifs résolus · 1.0.0 · 22 décembre 2026
+
+**Cas évolutif fictif** · Trois moments, trois décisions.
+
+## Temps 1
+
+Une campagne reprend une signature connue.
+
+**Conduite retenue** · Décrire la ressemblance sans nommer d’auteur.
+
+## Temps 2
+
+Le modèle est disponible dans un logiciel courant.
+
+**Conduite retenue** · Réduire encore le poids de cet indice.
+
+## Temps 3
+
+Un prestataire confirme un identifiant de campagne commun.
+
+**Conduite retenue** · Regrouper les événements. L’opérateur reste indéterminé.
+
+**Écueil à contrôler** · Transférer automatiquement la confiance dans un regroupement à l’identité d’une personne.
+
+**Pourquoi réexaminer** · Un identifiant réutilisé entre deux clients pourrait rapprocher deux campagnes indépendantes. Vérifier comment il est attribué.
+
+## Consulter également
+
+- [CRS-011 · Évaluer une attribution](../04_Cyber_Threat_Intelligence/CRS-011.md)
+- [REGLES · Règles fictives des cas résolus](../00_Methodologie_Generale/REGLES.md)

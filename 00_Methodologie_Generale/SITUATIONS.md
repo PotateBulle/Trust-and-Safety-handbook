@@ -1,0 +1,53 @@
+[Accueil](../README.md) · [Sommaire](README.md) · [Situations](../00_Methodologie_Generale/SITUATIONS.md)
+
+# Index par situation
+
+**SITUATIONS** · Méthode · Méthodologie · 1.0.0 · 22 décembre 2026
+
+Choisir une situation et lire les options dans les fiches liées. Les niveaux de gravité des fiches rapides signalent un risque possible à l’ouverture du dossier. Ils ne constituent pas une conclusion individuelle.
+
+## Protection immédiate
+
+- Danger en cours · TERRAIN et ORIENTATION.
+- Sextorsion, chantage, paiement · CRS-017 et CRS-037.
+- Prise de vue avant 18 ans · CRS-020. Ne pas rechercher le fichier.
+- Compte compromis et messages abusifs · CRS-023.
+
+## Dilemmes fréquents
+
+- Diffusion sans accord, groupe privé · CRS-018, CRS-033.
+- Cumtribute, catalogue, montage ou faux profil · CRS-030, CRS-031, CRS-029, CRS-036.
+- Harcèlement coordonné présumé · CRS-015.
+- Faux positif, recours rejeté, manque d’éléments · CRS-003, CRS-039 et CRS-028.
+- Média trompeur, voix synthétique · SYNTHESE et CRS-007.
+- Dossier technique ou fuite de données · CRS-040, CRS-045 et CRS-047.
+- Rédaction externe ou correction · CRS-024 et CRS-049.
+- Surcharge ou conflit d’intérêts · SANTE et CRS-054.
+
+## Consulter également
+
+- [TERRAIN · Face à une situation réelle](../00_Methodologie_Generale/TERRAIN.md)
+- [ORIENTATION · Trouver le bon interlocuteur](../21_Ressources/ORIENTATION.md)
+- [SYNTHESE · Médias synthétiques et usurpation vocale](../20_Notes_de_reference/SYNTHESE.md)
+- [SANTE · Après une exposition difficile](../11_Ethique_Protection/SANTE.md)
+- [CRS-017 · Qualifier une menace de diffusion intime](../06_NCII_IBSA/CRS-017.md)
+- [CRS-037 · Demande de paiement pour un retrait](../06_NCII_IBSA/CRS-037.md)
+- [CRS-020 · Orienter sans collecter de média](../06_NCII_IBSA/CRS-020.md)
+- [CRS-023 · Croiser incident de compte et abus](../08_Incident_Response/CRS-023.md)
+- [CRS-018 · Séparer les différents consentements](../06_NCII_IBSA/CRS-018.md)
+- [CRS-033 · Groupe fermé et audience réelle](../06_NCII_IBSA/CRS-033.md)
+- [CRS-030 · Qualifier un signalement de cumtribute](../06_NCII_IBSA/CRS-030.md)
+- [CRS-031 · Compte catalogue et accumulation de portraits](../06_NCII_IBSA/CRS-031.md)
+- [CRS-029 · Détournement sexualisant d’un portrait](../06_NCII_IBSA/CRS-029.md)
+- [CRS-036 · Usurpation à caractère sexuel](../06_NCII_IBSA/CRS-036.md)
+- [CRS-015 · Tester une hypothèse de coordination](../05_Abuse_Investigation/CRS-015.md)
+- [CRS-003 · Réexaminer une restriction](../01_Trust_and_Safety/CRS-003.md)
+- [CRS-039 · Traiter un recours clos automatiquement](../06_NCII_IBSA/CRS-039.md)
+- [CRS-028 · Décider quand arrêter](../02_Digital_Investigation/CRS-028.md)
+- [CRS-007 · Dater un média sans l’exposer](../03_OSINT/CRS-007.md)
+- [CRS-040 · Vérifier l’intégrité d’une copie](../07_Digital_Forensics/CRS-040.md)
+- [CRS-045 · Contenir une exposition sans détruire les traces](../08_Incident_Response/CRS-045.md)
+- [CRS-047 · Repérer une violation de données personnelles](../09_Privacy_Data_Protection/CRS-047.md)
+- [CRS-024 · Défendre ses conclusions et publier prudemment](../10_Investigation_Reporting/CRS-024.md)
+- [CRS-049 · Rectifier une conclusion diffusée](../10_Investigation_Reporting/CRS-049.md)
+- [CRS-054 · Gérer un conflit d’intérêts](../11_Ethique_Protection/CRS-054.md)

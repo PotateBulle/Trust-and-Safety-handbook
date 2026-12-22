@@ -1,0 +1,18 @@
+[Accueil](../README.md) · [Sommaire](README.md) · [Situations](../00_Methodologie_Generale/SITUATIONS.md)
+
+# Effet de persistance
+
+**BIAIS-024** · Méthode · Notes de référence · 1.0.0 · 22 décembre 2026
+
+**Erreur** · Croire qu’un dossier est publiable dès que les noms sont retirés.
+
+**Conséquence possible** · Le résumé initial est recopié après une rectification importante.
+
+**Correction** · Vérifier la version de référence et corriger les destinataires initiaux.
+
+**Contrôle à la prochaine lecture** · Si l’audience doit décider et dispose d’un mandat, transmettre uniquement les faits utiles par le canal autorisé.
+
+## Consulter également
+
+- [FP-024 · Conclusion figée](../13_Cas_fictifs_resolus/FP-024.md)
+- [CRS-024 · Défendre ses conclusions et publier prudemment](../10_Investigation_Reporting/CRS-024.md)

@@ -1,0 +1,25 @@
+[Accueil](../README.md) · [Sommaire](README.md) · [Situations](../00_Methodologie_Generale/SITUATIONS.md)
+
+# Journal documentaire et règle de révision
+
+**HISTORIQUE** · Méthode · Notes de référence · 1.0.0 · 22 décembre 2026
+
+**22 décembre 2026 · 1.0.0** · Première édition autonome. La consultation se fait par situation. Les récits fictifs sont directement résolus. Les exemples publiés sont des synthèses originales de documents publics.
+
+## Exemple fictif de modification
+
+- Objet · REF-004, orientation selon l’âge à la capture.
+- Ancienne rédaction hypothétique · Choisir selon l’âge de la personne aujourd’hui.
+- Modification · Distinguer âge à la prise de vue et âge actuel.
+- Justification · La personne peut être devenue majeure depuis la capture.
+- Références · Conditions officielles indiquées dans ORIENTATION.
+- Dépendances à relire · CRS-020, EVOL-018 et DEC-004.
+
+## Registre à reproduire
+
+Date de contrôle · Référence et version · Recommandation précédente · Formulation retenue · Motif et source datée · Fiches à revoir · Décision de maintien ou de retrait · Date du prochain examen.
+
+## Consulter également
+
+- [ORIENTATION · Trouver le bon interlocuteur](../21_Ressources/ORIENTATION.md)
+- [LECTURE · Comment lire le manuel](../00_Methodologie_Generale/LECTURE.md)

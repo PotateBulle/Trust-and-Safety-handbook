@@ -1,0 +1,26 @@
+[Accueil](../README.md) · [Sommaire](README.md) · [Situations](../00_Methodologie_Generale/SITUATIONS.md)
+
+# FTC · GoodRx
+
+**CASE-027** · Source · Études documentées · 1.0.0 · 22 décembre 2026
+
+1er février 2023 · B · Publication institutionnelle
+
+## Ce que rapporte la source
+
+En février 2023, le régulateur américain a présenté des griefs concernant le partage de données de santé avec des partenaires publicitaires et un projet de mesures pour le limiter.
+
+## Portée de la décision
+
+Documenter les destinataires réels de chaque transfert. Un service de mesure technique peut aussi devenir destinataire de données sensibles. Le communiqué présente la position de la FTC à cette date.
+
+## Application à un autre dossier
+
+Pour chaque donnée, écris la décision qu’elle rend possible.
+
+[Publication originale](https://www.ftc.gov/news-events/news/press-releases/2023/02/ftc-enforcement-action-bar-goodrx-sharing-consumers-sensitive-health-info-advertising?mf_ct_campaign=aol-synd-feed) · anglais, synthèse française
+
+## Consulter également
+
+- [CRS-021 · Minimiser un dossier d’incident](../09_Privacy_Data_Protection/CRS-021.md)
+- [CRS-047 · Repérer une violation de données personnelles](../09_Privacy_Data_Protection/CRS-047.md)

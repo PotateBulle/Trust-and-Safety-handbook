@@ -1,0 +1,16 @@
+[Accueil](../README.md) · [Sommaire](README.md) · [Situations](../00_Methodologie_Generale/SITUATIONS.md)
+
+# Note interne · Qualifier un signalement de cumtribute
+
+**DESC-059** · Rédaction · NCII et IBSA · 1.0.0 · 22 décembre 2026
+
+> Le terme cité figure dans un message de prévention. Aucun appel visant une personne identifiable ne ressort du passage.
+
+**Avant envoi** · Remplacer les éléments fictifs par les seuls faits vérifiés dans un espace habilité. Distinguer récit et constat.
+
+**Éviter** · Classer un texte sur un seul mot.
+
+## Consulter également
+
+- [CRS-030 · Qualifier un signalement de cumtribute](../06_NCII_IBSA/CRS-030.md)
+- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)

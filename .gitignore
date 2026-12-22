@@ -50,3 +50,15 @@ __pycache__/
 .idea/
 .DS_Store
 Thumbs.db
+
+*.csv
+*.jsonl
+*.xlsx
+*.docx
+*.mp3
+*.wav
+*.eml
+*.mkv
+*.heic
+*.sqlite3
+dossiers_reels/

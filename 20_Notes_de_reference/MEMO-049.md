@@ -1,0 +1,14 @@
+[Accueil](../README.md) · [Sommaire](README.md) · [Situations](../00_Methodologie_Generale/SITUATIONS.md)
+
+# Rectifier une conclusion diffusée
+
+**MEMO-049** · Méthode · Rapports et communication · 1.0.0 · 22 décembre 2026
+
+La correction doit rejoindre les destinataires de la première version sans élargir inutilement l’audience.
+
+**Cas limite** · Une note interne a confondu deux comptes homonymes et provoqué une restriction. Faire réexaminer immédiatement la mesure et prévenir les destinataires internes. Ne pas publier les deux identités pour expliquer l’erreur.
+
+## Consulter également
+
+- [CRS-049 · Rectifier une conclusion diffusée](../10_Investigation_Reporting/CRS-049.md)
+- [SCN-098 · La restriction d’un homonyme](../13_Cas_fictifs_resolus/SCN-098.md)

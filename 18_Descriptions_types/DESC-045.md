@@ -1,0 +1,16 @@
+[Accueil](../README.md) · [Sommaire](README.md) · [Situations](../00_Methodologie_Generale/SITUATIONS.md)
+
+# Note interne · Croiser incident de compte et abus
+
+**DESC-045** · Rédaction · Réponse à incident · 1.0.0 · 22 décembre 2026
+
+> Les événements sont proches dans le temps. Aucun identifiant ne rattache les messages à la nouvelle session.
+
+**Avant envoi** · Remplacer les éléments fictifs par les seuls faits vérifiés dans un espace habilité. Distinguer récit et constat.
+
+**Éviter** · Attribuer les messages à la session la plus proche dans le temps.
+
+## Consulter également
+
+- [CRS-023 · Croiser incident de compte et abus](../08_Incident_Response/CRS-023.md)
+- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)

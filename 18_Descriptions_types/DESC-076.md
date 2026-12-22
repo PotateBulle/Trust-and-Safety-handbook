@@ -1,0 +1,16 @@
+[Accueil](../README.md) · [Sommaire](README.md) · [Situations](../00_Methodologie_Generale/SITUATIONS.md)
+
+# Message à adapter · Limiter l’exposition secondaire
+
+**DESC-076** · Rédaction · NCII et IBSA · 1.0.0 · 22 décembre 2026
+
+> Merci de ne pas relayer les captures, même floutées. Une présentation générale des démarches suffit pour informer.
+
+**Avant envoi** · Vérifier le destinataire, la sûreté du canal et ce que le service peut réellement assurer.
+
+**Éviter** · Augmenter la visibilité en voulant dénoncer.
+
+## Consulter également
+
+- [CRS-038 · Limiter l’exposition secondaire](../06_NCII_IBSA/CRS-038.md)
+- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)

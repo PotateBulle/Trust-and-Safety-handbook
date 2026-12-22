@@ -1,0 +1,16 @@
+[Accueil](../README.md) · [Sommaire](README.md) · [Situations](../00_Methodologie_Generale/SITUATIONS.md)
+
+# Message à adapter · Traiter un recours clos automatiquement
+
+**DESC-078** · Rédaction · NCII et IBSA · 1.0.0 · 22 décembre 2026
+
+> Pouvez-vous préciser le motif de clôture et la procédure de réexamen disponible pour cette référence ?
+
+**Avant envoi** · Vérifier le destinataire, la sûreté du canal et ce que le service peut réellement assurer.
+
+**Éviter** · Interpréter une fermeture automatique comme une validation humaine.
+
+## Consulter également
+
+- [CRS-039 · Traiter un recours clos automatiquement](../06_NCII_IBSA/CRS-039.md)
+- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)
