@@ -2,7 +2,7 @@
 
 # La vidéo de neige
 
-**EVOL-006** · Fiction · Cas fictifs résolus · 1.0.0 · 22 décembre 2026
+**EVOL-006** · Fiction · Cas fictifs résolus · 1.1.0 · 22 décembre 2026
 
 **Cas évolutif fictif** · Trois moments, trois décisions.
 
@@ -22,7 +22,7 @@ Le premier plan figure dans une archive de janvier précédent.
 
 La légende du montage original indique « rétrospective ».
 
-**Conduite retenue** · Rectifier la légende de la reprise plutôt que mettre en cause le créateur initial.
+**Conduite retenue** · Rectifier la légende de la reprise plutôt que mettre en cause la personne à l’origine du contenu.
 
 **Écueil à contrôler** · Présenter la première occurrence retrouvée comme la création originale.
 

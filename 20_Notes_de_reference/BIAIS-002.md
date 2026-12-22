@@ -2,9 +2,9 @@
 
 # Erreur de dénominateur
 
-**BIAIS-002** · Méthode · Notes de référence · 1.0.0 · 22 décembre 2026
+**BIAIS-002** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
 
-**Erreur** · Compter tout message identique, indépendamment de la demande du destinataire.
+**Erreur** · Compter tout message identique, indépendamment de la demande de la personne destinataire.
 
 **Conséquence possible** · Le même tarif apparaît trois fois en réponse à trois demandes explicites.
 

@@ -2,7 +2,7 @@
 
 # Le cercle privé
 
-**EVOL-016** · Fiction · Cas fictifs résolus · 1.0.0 · 22 décembre 2026
+**EVOL-016** · Fiction · Cas fictifs résolus · 1.1.0 · 22 décembre 2026
 
 **Cas évolutif fictif** · Trois moments, trois décisions.
 

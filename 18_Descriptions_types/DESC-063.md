@@ -2,7 +2,7 @@
 
 # Note interne · Republication après retrait
 
-**DESC-063** · Rédaction · NCII et IBSA · 1.0.0 · 22 décembre 2026
+**DESC-063** · Rédaction · NCII et IBSA · 1.1.0 · 22 décembre 2026
 
 > La notification est récente mais concerne l’identifiant d’une publication antérieure au retrait.
 
@@ -13,4 +13,4 @@
 ## Consulter également
 
 - [CRS-032 · Republication après retrait](../06_NCII_IBSA/CRS-032.md)
-- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)
+- [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)

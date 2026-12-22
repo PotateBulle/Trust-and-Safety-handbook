@@ -2,7 +2,7 @@
 
 # Note interne · Confirmer le retour à la normale
 
-**DESC-091** · Rédaction · Réponse à incident · 1.0.0 · 22 décembre 2026
+**DESC-091** · Rédaction · Réponse à incident · 1.1.0 · 22 décembre 2026
 
 > Le canal de dépôt est disponible. La file antérieure demeure en cours de rapprochement.
 
@@ -13,4 +13,4 @@
 ## Consulter également
 
 - [CRS-046 · Confirmer le retour à la normale](../08_Incident_Response/CRS-046.md)
-- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)
+- [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)

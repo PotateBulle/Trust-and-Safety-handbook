@@ -2,7 +2,7 @@
 
 # AFP Factuel · Jeux de Paris
 
-**CASE-004** · Source · Études documentées · 1.0.0 · 22 décembre 2026
+**CASE-004** · Source · Études documentées · 1.1.0 · 22 décembre 2026
 
 2 août 2024 · E · Vérification journalistique
 

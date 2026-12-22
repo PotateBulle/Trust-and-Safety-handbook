@@ -2,13 +2,13 @@
 
 # La photo de remise des prix
 
-**EVOL-003** · Fiction · Cas fictifs résolus · 1.0.0 · 22 décembre 2026
+**EVOL-003** · Fiction · Cas fictifs résolus · 1.1.0 · 22 décembre 2026
 
 **Cas évolutif fictif** · Trois moments, trois décisions.
 
 ## Temps 1
 
-Une personne demande le retrait de sa photo. L’organisateur invoque un accord.
+Une personne demande le retrait de sa photo. L’équipe organisatrice invoque un accord.
 
 **Conduite retenue** · Limiter l’exposition contestée selon le mandat et vérifier le périmètre.
 

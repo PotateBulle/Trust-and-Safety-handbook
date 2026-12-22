@@ -2,7 +2,7 @@
 
 # AFP Factuel · Ouragan Milton
 
-**CASE-005** · Source · Études documentées · 1.0.0 · 22 décembre 2026
+**CASE-005** · Source · Études documentées · 1.1.0 · 22 décembre 2026
 
 15 octobre 2024 · E · Vérification journalistique
 

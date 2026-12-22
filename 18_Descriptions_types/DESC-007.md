@@ -2,7 +2,7 @@
 
 # Note interne · Mesurer la qualité des décisions
 
-**DESC-007** · Rédaction · Modération et recours · 1.0.0 · 22 décembre 2026
+**DESC-007** · Rédaction · Modération et recours · 1.1.0 · 22 décembre 2026
 
 > Le taux de décisions justifiées est calculé uniquement sur les contenus restreints. Les omissions font l’objet d’un second contrôle.
 
@@ -13,4 +13,4 @@
 ## Consulter également
 
 - [CRS-004 · Mesurer la qualité des décisions](../01_Trust_and_Safety/CRS-004.md)
-- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)
+- [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)

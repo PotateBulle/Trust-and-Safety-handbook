@@ -2,7 +2,7 @@
 
 # Note interne · Réagir à un montage et à une pression
 
-**DESC-037** · Rédaction · NCII et IBSA · 1.0.0 · 22 décembre 2026
+**DESC-037** · Rédaction · NCII et IBSA · 1.1.0 · 22 décembre 2026
 
 > La nature synthétique du média reste indéterminée. La pression rapportée justifie à elle seule une orientation spécialisée.
 
@@ -13,4 +13,4 @@
 ## Consulter également
 
 - [CRS-019 · Réagir à un montage et à une pression](../06_NCII_IBSA/CRS-019.md)
-- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)
+- [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)

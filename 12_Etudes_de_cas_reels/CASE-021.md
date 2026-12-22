@@ -2,7 +2,7 @@
 
 # CNIL · Orange
 
-**CASE-021** · Source · Études documentées · 1.0.0 · 22 décembre 2026
+**CASE-021** · Source · Études documentées · 1.1.0 · 22 décembre 2026
 
 10 décembre 2024 · B · Publication institutionnelle
 
@@ -12,7 +12,7 @@ En novembre 2024, la CNIL a notamment reproché à Orange l’insertion de publi
 
 ## Portée de la décision
 
-Documenter ce que voit le destinataire, où le message apparaît et les possibilités de refus. Une étiquette commerciale ne suffit pas à décrire le mode de diffusion.
+Documenter ce que voit la personne destinataire, où le message apparaît et les possibilités de refus. Une étiquette commerciale ne suffit pas à décrire le mode de diffusion.
 
 ## Application à un autre dossier
 

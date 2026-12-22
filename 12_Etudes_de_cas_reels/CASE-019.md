@@ -2,7 +2,7 @@
 
 # FTC · Consumer Sentinel 2024
 
-**CASE-019** · Source · Études documentées · 1.0.0 · 22 décembre 2026
+**CASE-019** · Source · Études documentées · 1.1.0 · 22 décembre 2026
 
 mars 2025 · B · Publication institutionnelle
 
@@ -16,11 +16,11 @@ Avant de comparer deux pourcentages, repérer la population incluse. Une déclar
 
 ## Application à un autre dossier
 
-Une bonne question de renseignement relie une décision, un délai et un responsable.
+Une bonne question de renseignement relie une décision, un délai et une personne responsable.
 
 [Publication originale](https://www.ftc.gov/system/files/ftc_gov/pdf/csn-annual-data-book-2024.pdf) · anglais, synthèse française
 
 ## Consulter également
 
 - [CRS-009 · Formuler un besoin de renseignement](../04_Cyber_Threat_Intelligence/CRS-009.md)
-- [CRS-012 · Rédiger pour un décideur](../04_Cyber_Threat_Intelligence/CRS-012.md)
+- [CRS-012 · Rédiger une note de décision](../04_Cyber_Threat_Intelligence/CRS-012.md)

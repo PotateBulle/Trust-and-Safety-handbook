@@ -2,9 +2,9 @@
 
 # Formuler un besoin de renseignement
 
-**MEMO-009** · Méthode · Renseignement sur les menaces · 1.0.0 · 22 décembre 2026
+**MEMO-009** · Méthode · Renseignement sur les menaces · 1.1.0 · 22 décembre 2026
 
-Une bonne question de renseignement relie une décision, un délai et un responsable.
+Une bonne question de renseignement relie une décision, un délai et une personne responsable.
 
 **Cas limite** · Cent appels de nuit concernent huit pannes. Une équipe envisage de prolonger les horaires de support. Évaluer le nombre de personnes distinctes et le délai médian d’assistance. Acheter une permanence sur la base de cent incidents surestimerait la fréquence.
 

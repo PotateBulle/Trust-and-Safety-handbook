@@ -1,14 +1,16 @@
 # Cyber Investigation & Trust and Safety Handbook
 
-**Manuel de terrain en français · 1.0.0 · 22 décembre 2026**
+**Manuel de terrain en français · 1.1.0 · 22 décembre 2026**
 
 Une publication a disparu, mais les menaces continuent en privé. Que reste-t-il à traiter ? Le [cas de relève](05_Abuse_Investigation/CRS-016.md) montre comment distinguer le retrait d’un message de la protection d’une personne.
 
 ## Accès rapide
 
+[12 nouvelles situations de terrain](13_Cas_fictifs_resolus/README.md) · 589 fiches, dont 55 cours, 122 scénarios résolus et 30 études documentées.
+
 - [SITUATIONS · Index par situation](00_Methodologie_Generale/SITUATIONS.md)
 - [TERRAIN · Face à une situation réelle](00_Methodologie_Generale/TERRAIN.md)
-- [ORIENTATION · Trouver le bon interlocuteur](21_Ressources/ORIENTATION.md)
+- [ORIENTATION · Savoir qui contacter](21_Ressources/ORIENTATION.md)
 - [ROLES · Ce que permet chaque rôle](00_Methodologie_Generale/ROLES.md)
 - [RISQUES · Gravité, urgence, confiance et exposition](00_Methodologie_Generale/RISQUES.md)
 - [LECTURE · Comment lire le manuel](00_Methodologie_Generale/LECTURE.md)

@@ -2,7 +2,7 @@
 
 # Note interne · Dédupliquer une vague d’alertes
 
-**DESC-027** · Rédaction · Investigation des abus · 1.0.0 · 22 décembre 2026
+**DESC-027** · Rédaction · Investigation des abus · 1.1.0 · 22 décembre 2026
 
 > Quatre livraisons correspondent à deux publications distinctes. La file de diffusion doit être examinée.
 
@@ -13,4 +13,4 @@
 ## Consulter également
 
 - [CRS-014 · Dédupliquer une vague d’alertes](../05_Abuse_Investigation/CRS-014.md)
-- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)
+- [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)

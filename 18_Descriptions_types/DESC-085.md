@@ -2,7 +2,7 @@
 
 # Note interne · Lire une identité de session
 
-**DESC-085** · Rédaction · Analyse forensique · 1.0.0 · 22 décembre 2026
+**DESC-085** · Rédaction · Analyse forensique · 1.1.0 · 22 décembre 2026
 
 > Les journaux identifient le compte partagé. Aucun élément indépendant ne permet de préciser qui utilisait le poste.
 
@@ -13,4 +13,4 @@
 ## Consulter également
 
 - [CRS-043 · Lire une identité de session](../07_Digital_Forensics/CRS-043.md)
-- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)
+- [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)

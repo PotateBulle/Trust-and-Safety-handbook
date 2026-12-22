@@ -2,7 +2,7 @@
 
 # Traiter un recours clos automatiquement
 
-**MEMO-039** · Méthode · NCII et IBSA · 1.0.0 · 22 décembre 2026
+**MEMO-039** · Méthode · NCII et IBSA · 1.1.0 · 22 décembre 2026
 
 Un statut « résolu » peut provenir d’un automate.
 

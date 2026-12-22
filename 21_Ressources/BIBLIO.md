@@ -2,7 +2,7 @@
 
 # Repères de lecture et méthodes
 
-**BIBLIO** · Méthode · Ressources · 1.0.0 · 22 décembre 2026
+**BIBLIO** · Méthode · Ressources · 1.1.0 · 22 décembre 2026
 
 Les études CASE comportent chacune leur source. Les cas SCN et EVOL sont inventés. Une référence liée à un cours apporte un éclairage et ne constitue jamais une validation externe de la solution inventée.
 
@@ -31,8 +31,7 @@ Certaines pages de Légifrance, du HCDH, de PubMed et d’EUR-Lex limitent la co
 - Code pénal français · Rechercher sur Légifrance les numéros d’articles indiqués dans CADRE et contrôler la date de version.
 - DSA · Règlement (UE) 2022/2065. RGPD · Règlement (UE) 2016/679.
 - Nations unies · Protocole de Berkeley sur les enquêtes numériques en source ouverte, version française.
-- PubMed · PMID 38153846 pour les effets de l’exposition chez les modérateurs et PMID 32930064 pour la revue sur les violences sexuelles facilitées par la technologie.
-
+- PubMed · PMID 38153846 pour les effets de l’exposition chez les équipes de modération et PMID 32930064 pour la revue sur les violences sexuelles facilitées par la technologie.
 
 ## Consulter également
 

@@ -2,7 +2,7 @@
 
 # Comparer deux risques
 
-**MEMO-010** · Méthode · Renseignement sur les menaces · 1.0.0 · 22 décembre 2026
+**MEMO-010** · Méthode · Renseignement sur les menaces · 1.1.0 · 22 décembre 2026
 
 Une comparaison honnête expose les hypothèses du calcul.
 

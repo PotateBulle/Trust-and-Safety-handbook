@@ -2,7 +2,7 @@
 
 # Index par situation
 
-**SITUATIONS** · Méthode · Méthodologie · 1.0.0 · 22 décembre 2026
+**SITUATIONS** · Méthode · Méthodologie · 1.1.0 · 22 décembre 2026
 
 Choisir une situation et lire les options dans les fiches liées. Les niveaux de gravité des fiches rapides signalent un risque possible à l’ouverture du dossier. Ils ne constituent pas une conclusion individuelle.
 
@@ -12,6 +12,21 @@ Choisir une situation et lire les options dans les fiches liées. Les niveaux de
 - Sextorsion, chantage, paiement · CRS-017 et CRS-037.
 - Prise de vue avant 18 ans · CRS-020. Ne pas rechercher le fichier.
 - Compte compromis et messages abusifs · CRS-023.
+
+## Douze situations de terrain
+
+- [SCN-111 · Une miniature reste visible après le retrait](../13_Cas_fictifs_resolus/SCN-111.md)
+- [SCN-112 · La photo du couple quitte le groupe privé](../13_Cas_fictifs_resolus/SCN-112.md)
+- [SCN-113 · Un montage présumé circule au travail](../13_Cas_fictifs_resolus/SCN-113.md)
+- [SCN-114 · La personne a 21 ans aujourd’hui](../13_Cas_fictifs_resolus/SCN-114.md)
+- [SCN-115 · Le compte est récupéré, les envois continuent](../13_Cas_fictifs_resolus/SCN-115.md)
+- [SCN-116 · Le lien de suivi ouvre tous les dossiers](../13_Cas_fictifs_resolus/SCN-116.md)
+- [SCN-117 · Quatre publications reprennent la même alerte](../13_Cas_fictifs_resolus/SCN-117.md)
+- [SCN-118 · Quarante signalements en dix minutes](../13_Cas_fictifs_resolus/SCN-118.md)
+- [SCN-119 · Deux journaux semblent se contredire](../13_Cas_fictifs_resolus/SCN-119.md)
+- [SCN-120 · Le faux support utilise le vrai logo](../13_Cas_fictifs_resolus/SCN-120.md)
+- [SCN-121 · La correction a oublié la pièce jointe](../13_Cas_fictifs_resolus/SCN-121.md)
+- [SCN-122 · Une relève sans nouvelle exposition](../13_Cas_fictifs_resolus/SCN-122.md)
 
 ## Dilemmes fréquents
 
@@ -27,7 +42,7 @@ Choisir une situation et lire les options dans les fiches liées. Les niveaux de
 ## Consulter également
 
 - [TERRAIN · Face à une situation réelle](../00_Methodologie_Generale/TERRAIN.md)
-- [ORIENTATION · Trouver le bon interlocuteur](../21_Ressources/ORIENTATION.md)
+- [ORIENTATION · Savoir qui contacter](../21_Ressources/ORIENTATION.md)
 - [SYNTHESE · Médias synthétiques et usurpation vocale](../20_Notes_de_reference/SYNTHESE.md)
 - [SANTE · Après une exposition difficile](../11_Ethique_Protection/SANTE.md)
 - [CRS-017 · Qualifier une menace de diffusion intime](../06_NCII_IBSA/CRS-017.md)

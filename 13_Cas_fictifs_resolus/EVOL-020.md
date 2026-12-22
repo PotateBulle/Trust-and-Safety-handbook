@@ -2,7 +2,7 @@
 
 # Les deux sessions
 
-**EVOL-020** · Fiction · Cas fictifs résolus · 1.0.0 · 22 décembre 2026
+**EVOL-020** · Fiction · Cas fictifs résolus · 1.1.0 · 22 décembre 2026
 
 **Cas évolutif fictif** · Trois moments, trois décisions.
 
@@ -14,7 +14,7 @@ Une personne rapporte une prise de contrôle suivie de menaces.
 
 ## Temps 2
 
-Le titulaire reconnaît une connexion signalée à tort.
+La personne titulaire reconnaît une connexion signalée à tort.
 
 **Conduite retenue** · Retirer cet indice du diagnostic sans lever la protection des destinataires.
 
@@ -22,7 +22,7 @@ Le titulaire reconnaît une connexion signalée à tort.
 
 Les messages ont tous été émis par une intégration autorisée devenue indésirable.
 
-**Conduite retenue** · Le titulaire révoque l’intégration via le service officiel. Vérifier les envois futurs et maintenir le suivi des personnes touchées.
+**Conduite retenue** · La personne titulaire révoque l’intégration via le service officiel. Vérifier les envois futurs et maintenir le suivi des personnes touchées.
 
 **Écueil à contrôler** · Attribuer les messages à la session la plus proche dans le temps.
 

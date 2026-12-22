@@ -2,13 +2,13 @@
 
 # CNIL · Free et Free Mobile
 
-**CASE-013** · Source · Études documentées · 1.0.0 · 22 décembre 2026
+**CASE-013** · Source · Études documentées · 1.1.0 · 22 décembre 2026
 
 14 janvier 2026 · B · Publication institutionnelle
 
 ## Ce que rapporte la source
 
-Après une intrusion en 2024, la CNIL a notamment relevé en 2026 chez Free Mobile l’absence de tri suffisant des données d’anciens abonnés afin de limiter leur conservation aux besoins restants.
+Après une intrusion en 2024, la CNIL a notamment relevé en 2026 chez Free Mobile l’absence de tri suffisant des données d’personnes ayant résilié leur abonnement afin de limiter leur conservation aux besoins restants.
 
 ## Portée de la décision
 

@@ -2,7 +2,7 @@
 
 # Confiance excessive dans un indice visuel
 
-**BIAIS-019** · Méthode · Notes de référence · 1.0.0 · 22 décembre 2026
+**BIAIS-019** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
 
 **Erreur** · Faire dépendre l’aide d’une expertise technique parfaite.
 

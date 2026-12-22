@@ -2,7 +2,7 @@
 
 # Double comptage
 
-**BIAIS-006** · Méthode · Notes de référence · 1.0.0 · 22 décembre 2026
+**BIAIS-006** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
 
 **Erreur** · Confondre unité de mesure et personne unique.
 

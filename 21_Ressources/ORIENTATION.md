@@ -1,16 +1,16 @@
 [Accueil](../README.md) · [Sommaire](README.md) · [Situations](../00_Methodologie_Generale/SITUATIONS.md)
 
-# Trouver le bon interlocuteur
+# Savoir qui contacter
 
-**ORIENTATION** · Méthode · Ressources · 1.0.0 · 22 décembre 2026
+**ORIENTATION** · Méthode · Ressources · 1.1.0 · 22 décembre 2026
 
 ## France
 
 **Danger immédiat** · [17 ou 112](https://www.service-public.fr/particuliers/vosdroits/F33954) en cas de danger physique, 15 ou 112 pour une urgence médicale. Se mettre en sécurité. Une plateforme de signalement ne traite pas les urgences.
 
-- [PHAROS](https://www.internet-signalement.gouv.fr/) · Contenus illicites relevant du portail. Vérifier les [conditions et exclusions](https://www.service-public.gouv.fr/particuliers/vosdroits/F31979). Pour une injure, une diffamation ou un contenu privé reçu d’un proche, se tourner vers la police ou la gendarmerie. Un signalement en ligne ne remplace pas une plainte.
+- [PHAROS](https://www.internet-signalement.gouv.fr/) · Contenus illicites relevant du portail. Vérifier les [conditions et exclusions](https://www.service-public.gouv.fr/particuliers/vosdroits/F31979). Pour une injure, une diffamation ou un contenu privé reçu d’un·e proche, se tourner vers la police ou la gendarmerie. Un signalement en ligne ne remplace pas une plainte.
 - [Point de Contact](https://www.pointdecontact.net/comment-signaler/) · Orientation et signalement de contenus potentiellement illicites entrant dans son champ. Ne pas chercher de nouveaux contenus pour compléter le signalement.
-- [3018](https://3018.fr/) · Jeunes jusqu’à 25 ans, proches et professionnels concernés par le harcèlement et les violences numériques.
+- [3018](https://3018.fr/) · Jeunes jusqu’à 25 ans, proches et équipes concernées par le harcèlement et les violences numériques.
 - [Stop Fisha](https://stopfisha.org/) · Accompagnement associatif en matière de cyberviolences sexistes et sexuelles.
 - [France Victimes](https://www.france-victimes.fr/) · Aide et orientation des victimes, notamment pour préparer leurs démarches.
 - [Cybermalveillance](https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/piratage-de-compte) · Diagnostic et conseils pour les comptes compromis. Seul le service concerné peut restaurer certains accès.

@@ -2,7 +2,7 @@
 
 # Biais de sélection
 
-**BIAIS-004** · Méthode · Notes de référence · 1.0.0 · 22 décembre 2026
+**BIAIS-004** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
 
 **Erreur** · Présenter une hausse d’indicateur comme un progrès du système alors que seule la référence a changé.
 

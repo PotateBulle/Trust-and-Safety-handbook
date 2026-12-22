@@ -2,7 +2,7 @@
 
 # Conseil de surveillance · Adresse privée
 
-**CASE-002** · Source · Études documentées · 1.0.0 · 22 décembre 2026
+**CASE-002** · Source · Études documentées · 1.1.0 · 22 décembre 2026
 
 8 février 2022 · D · Décision ou avis de gouvernance
 

@@ -2,7 +2,7 @@
 
 # Confusion entre capacité et autorisation
 
-**BIAIS-025** · Méthode · Notes de référence · 1.0.0 · 22 décembre 2026
+**BIAIS-025** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
 
 **Erreur** · Confondre utilité supposée et autorisation.
 

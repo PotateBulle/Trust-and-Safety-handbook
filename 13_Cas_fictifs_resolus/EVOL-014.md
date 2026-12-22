@@ -2,7 +2,7 @@
 
 # Le relais de nuit
 
-**EVOL-014** · Fiction · Cas fictifs résolus · 1.0.0 · 22 décembre 2026
+**EVOL-014** · Fiction · Cas fictifs résolus · 1.1.0 · 22 décembre 2026
 
 **Cas évolutif fictif** · Trois moments, trois décisions.
 
@@ -20,7 +20,7 @@ Un retour automatique indique une absence de plusieurs jours.
 
 ## Temps 3
 
-Un responsable confirme la prise en charge sans préciser le suivi.
+Une personne responsable confirme la prise en charge sans préciser le suivi.
 
 **Conduite retenue** · Obtenir l’échéance de vérification et transmettre uniquement le risque restant.
 

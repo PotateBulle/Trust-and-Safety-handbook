@@ -2,7 +2,7 @@
 
 # Usurpation à caractère sexuel
 
-**MEMO-036** · Méthode · NCII et IBSA · 1.0.0 · 22 décembre 2026
+**MEMO-036** · Méthode · NCII et IBSA · 1.1.0 · 22 décembre 2026
 
 Une fausse page peut associer une identité à des services sexuels imaginaires, sans montage visuel.
 

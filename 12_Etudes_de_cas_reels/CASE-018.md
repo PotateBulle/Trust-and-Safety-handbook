@@ -2,7 +2,7 @@
 
 # Justice fédérale américaine · Cyberharcèlement en Californie
 
-**CASE-018** · Source · Études documentées · 1.0.0 · 22 décembre 2026
+**CASE-018** · Source · Études documentées · 1.1.0 · 22 décembre 2026
 
 16 septembre 2022 · B · Publication institutionnelle
 

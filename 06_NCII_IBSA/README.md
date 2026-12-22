@@ -11,7 +11,7 @@
 - [CRS-031 · Compte catalogue et accumulation de portraits](CRS-031.md)
 - [CRS-032 · Republication après retrait](CRS-032.md)
 - [CRS-033 · Groupe fermé et audience réelle](CRS-033.md)
-- [CRS-034 · Signalement par un proche](CRS-034.md)
+- [CRS-034 · Signalement par l’entourage](CRS-034.md)
 - [CRS-035 · Retrait de plainte et risque résiduel](CRS-035.md)
 - [CRS-036 · Usurpation à caractère sexuel](CRS-036.md)
 - [CRS-037 · Demande de paiement pour un retrait](CRS-037.md)

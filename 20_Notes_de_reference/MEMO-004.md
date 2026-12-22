@@ -2,7 +2,7 @@
 
 # Mesurer la qualité des décisions
 
-**MEMO-004** · Méthode · Modération et recours · 1.0.0 · 22 décembre 2026
+**MEMO-004** · Méthode · Modération et recours · 1.1.0 · 22 décembre 2026
 
 Pour une décision binaire, la précision mesure la part des restrictions justifiées.
 

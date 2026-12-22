@@ -2,11 +2,11 @@
 
 # Croiser incident de compte et abus
 
-**MEMO-023** · Méthode · Réponse à incident · 1.0.0 · 22 décembre 2026
+**MEMO-023** · Méthode · Réponse à incident · 1.1.0 · 22 décembre 2026
 
-Une session inhabituelle ne prouve pas l’identité de son utilisateur.
+Une session inhabituelle ne prouve pas l’identité de la personne qui l’utilise.
 
-**Cas limite** · Un proche a repris sa messagerie après des envois frauduleux. Les messages antérieurs restent accessibles aux destinataires. Contrôler les sessions et les canaux de récupération, avertir les destinataires par un moyen fiable. Le changement de mot de passe seul ne retire pas les envois passés.
+**Cas limite** · Un·e proche a repris sa messagerie après des envois frauduleux. Les messages antérieurs restent accessibles aux destinataires. Contrôler les sessions et les canaux de récupération, avertir les destinataires par un moyen fiable. Le changement de mot de passe seul ne retire pas les envois passés.
 
 ## Consulter également
 

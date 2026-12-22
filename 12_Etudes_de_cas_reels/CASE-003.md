@@ -2,7 +2,7 @@
 
 # AFP Factuel · Séisme de février 2023
 
-**CASE-003** · Source · Études documentées · 1.0.0 · 22 décembre 2026
+**CASE-003** · Source · Études documentées · 1.1.0 · 22 décembre 2026
 
 8 février 2023 · E · Vérification journalistique
 
@@ -12,7 +12,7 @@ Une photo de chien dans des décombres a été présentée comme prise après le
 
 ## Portée de la décision
 
-Une occurrence antérieure suffit ici à réfuter la date alléguée. Elle ne permet pas de déduire le lieu exact ou l’intention du diffuseur.
+Une occurrence antérieure suffit ici à réfuter la date alléguée. Elle ne permet pas de déduire le lieu exact ou l’intention de la personne qui diffuse le contenu.
 
 ## Application à un autre dossier
 

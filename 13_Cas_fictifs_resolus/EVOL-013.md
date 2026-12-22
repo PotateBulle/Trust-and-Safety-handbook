@@ -2,7 +2,7 @@
 
 # Les messages identiques
 
-**EVOL-013** · Fiction · Cas fictifs résolus · 1.0.0 · 22 décembre 2026
+**EVOL-013** · Fiction · Cas fictifs résolus · 1.1.0 · 22 décembre 2026
 
 **Cas évolutif fictif** · Trois moments, trois décisions.
 

@@ -2,11 +2,11 @@
 
 # Lire une identité de session
 
-**MEMO-043** · Méthode · Analyse forensique · 1.0.0 · 22 décembre 2026
+**MEMO-043** · Méthode · Analyse forensique · 1.1.0 · 22 décembre 2026
 
 Un compte, une session et une personne physique sont trois objets.
 
-**Cas limite** · Un journal associe une action à une session précise. Le titulaire indique avoir laissé le poste déverrouillé. La session est établie, le geste individuel reste incertain. Faire sécuriser la session et conserver la réserve sur l’attribution.
+**Cas limite** · Un journal associe une action à une session précise. La personne titulaire indique avoir laissé le poste déverrouillé. La session est établie, le geste individuel reste incertain. Faire sécuriser la session et conserver la réserve sur l’attribution.
 
 ## Consulter également
 

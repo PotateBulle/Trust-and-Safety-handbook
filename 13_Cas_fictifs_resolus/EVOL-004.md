@@ -2,7 +2,7 @@
 
 # Le festival
 
-**EVOL-004** · Fiction · Cas fictifs résolus · 1.0.0 · 22 décembre 2026
+**EVOL-004** · Fiction · Cas fictifs résolus · 1.1.0 · 22 décembre 2026
 
 **Cas évolutif fictif** · Trois moments, trois décisions.
 
@@ -10,7 +10,7 @@
 
 Un message annonce la fermeture du festival pour cause de pluie.
 
-**Conduite retenue** · Chercher la communication du jour, sans identifier le premier internaute.
+**Conduite retenue** · Chercher la communication du jour, sans identifier la première personne à publier.
 
 ## Temps 2
 

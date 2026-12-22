@@ -2,7 +2,7 @@
 
 # Note interne · Minimiser un dossier d’incident
 
-**DESC-041** · Rédaction · Protection des données · 1.0.0 · 22 décembre 2026
+**DESC-041** · Rédaction · Protection des données · 1.1.0 · 22 décembre 2026
 
 > Le tableau de sortie a été agrégé par mois. La ventilation locale a été retirée en raison du risque de reconnaissance.
 
@@ -13,4 +13,4 @@
 ## Consulter également
 
 - [CRS-021 · Minimiser un dossier d’incident](../09_Privacy_Data_Protection/CRS-021.md)
-- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)
+- [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)

@@ -2,7 +2,7 @@
 
 # ANSSI · Panorama 2025
 
-**CASE-011** · Source · Études documentées · 1.0.0 · 22 décembre 2026
+**CASE-011** · Source · Études documentées · 1.1.0 · 22 décembre 2026
 
 bilan 2025 publié en 2026 · B · Publication institutionnelle
 
@@ -16,7 +16,7 @@ L’implication de services ordinaires ne permet pas d’attribuer un nouvel év
 
 ## Application à un autre dossier
 
-Une similitude peut provenir d’un service partagé, d’une coïncidence ou d’un même acteur.
+Une similitude peut provenir d’un service partagé, d’une coïncidence ou d’une même entité.
 
 [Publication originale](https://www.cert.ssi.gouv.fr/uploads/CERTFR-2026-CTI-002.pdf#page=26) · français
 

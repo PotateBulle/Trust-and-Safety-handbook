@@ -2,7 +2,7 @@
 
 # Extension du consentement
 
-**BIAIS-018** · Méthode · Notes de référence · 1.0.0 · 22 décembre 2026
+**BIAIS-018** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
 
 **Erreur** · Traiter une autorisation limitée comme un accord général.
 

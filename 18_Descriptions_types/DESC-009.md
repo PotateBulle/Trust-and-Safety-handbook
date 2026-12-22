@@ -2,7 +2,7 @@
 
 # Note interne · Borner une enquête en sources ouvertes
 
-**DESC-009** · Rédaction · Sources ouvertes · 1.0.0 · 22 décembre 2026
+**DESC-009** · Rédaction · Sources ouvertes · 1.1.0 · 22 décembre 2026
 
 > À la date de la vérification, le dernier communiqué ne confirme qu’un changement de lieu.
 
@@ -13,4 +13,4 @@
 ## Consulter également
 
 - [CRS-005 · Borner une enquête en sources ouvertes](../03_OSINT/CRS-005.md)
-- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)
+- [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)

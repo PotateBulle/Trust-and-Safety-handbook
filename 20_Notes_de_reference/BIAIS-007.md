@@ -2,7 +2,7 @@
 
 # Confusion temporelle
 
-**BIAIS-007** · Méthode · Notes de référence · 1.0.0 · 22 décembre 2026
+**BIAIS-007** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
 
 **Erreur** · Présenter la première occurrence retrouvée comme la création originale.
 

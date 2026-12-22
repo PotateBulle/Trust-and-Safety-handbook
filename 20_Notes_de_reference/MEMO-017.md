@@ -2,7 +2,7 @@
 
 # Qualifier une menace de diffusion intime
 
-**MEMO-017** · Méthode · NCII et IBSA · 1.0.0 · 22 décembre 2026
+**MEMO-017** · Méthode · NCII et IBSA · 1.1.0 · 22 décembre 2026
 
 IBSA désigne les violences sexuelles reposant sur les images.
 

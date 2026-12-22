@@ -2,7 +2,7 @@
 
 # Biais géographique
 
-**BIAIS-008** · Méthode · Notes de référence · 1.0.0 · 22 décembre 2026
+**BIAIS-008** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
 
 **Erreur** · Opposer deux mesures qui concernent des fonctions différentes.
 

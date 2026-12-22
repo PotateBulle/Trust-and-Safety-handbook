@@ -2,7 +2,7 @@
 
 # Tenir une chronologie contradictoire
 
-**MEMO-026** · Méthode · Investigation numérique · 1.0.0 · 22 décembre 2026
+**MEMO-026** · Méthode · Investigation numérique · 1.1.0 · 22 décembre 2026
 
 Distinguer heure du fait, heure d’enregistrement et heure à laquelle une personne en prend connaissance.
 

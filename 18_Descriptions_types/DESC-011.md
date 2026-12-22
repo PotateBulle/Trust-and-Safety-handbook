@@ -2,7 +2,7 @@
 
 # Note interne · Évaluer l’indépendance des sources
 
-**DESC-011** · Rédaction · Sources ouvertes · 1.0.0 · 22 décembre 2026
+**DESC-011** · Rédaction · Sources ouvertes · 1.1.0 · 22 décembre 2026
 
 > Deux reprises dépendent du même communiqué. Le comptage sur place couvre une autre population.
 
@@ -13,4 +13,4 @@
 ## Consulter également
 
 - [CRS-006 · Évaluer l’indépendance des sources](../03_OSINT/CRS-006.md)
-- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)
+- [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)

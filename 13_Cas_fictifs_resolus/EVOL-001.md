@@ -2,7 +2,7 @@
 
 # L’appel à manifester
 
-**EVOL-001** · Fiction · Cas fictifs résolus · 1.0.0 · 22 décembre 2026
+**EVOL-001** · Fiction · Cas fictifs résolus · 1.1.0 · 22 décembre 2026
 
 **Cas évolutif fictif** · Trois moments, trois décisions.
 
@@ -14,7 +14,7 @@ Un groupe invite à écrire au service clientèle. L’appel est public et sans 
 
 ## Temps 2
 
-Une réponse épinglée donne le téléphone privé d’un employé.
+Une réponse épinglée donne le téléphone privé d’un membre du personnel.
 
 **Conduite retenue** · Limiter la réponse et informer la modération. L’appel initial reste distinct.
 

@@ -2,7 +2,7 @@
 
 # CNIL · France Travail
 
-**CASE-008** · Source · Études documentées · 1.0.0 · 22 décembre 2026
+**CASE-008** · Source · Études documentées · 1.1.0 · 22 décembre 2026
 
 29 janvier 2026 · B · Publication institutionnelle
 

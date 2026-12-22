@@ -2,7 +2,7 @@
 
 # Tester une hypothèse de coordination
 
-**MEMO-015** · Méthode · Investigation des abus · 1.0.0 · 22 décembre 2026
+**MEMO-015** · Méthode · Investigation des abus · 1.1.0 · 22 décembre 2026
 
 Un comportement simultané peut être causé par une même actualité.
 

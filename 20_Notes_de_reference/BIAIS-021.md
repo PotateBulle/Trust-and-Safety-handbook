@@ -2,7 +2,7 @@
 
 # Illusion d’anonymat
 
-**BIAIS-021** · Méthode · Notes de référence · 1.0.0 · 22 décembre 2026
+**BIAIS-021** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
 
 **Erreur** · Confondre pseudonymisation et anonymisation.
 

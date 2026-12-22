@@ -2,7 +2,7 @@
 
 # Note interne · Qualifier un signalement de cumtribute
 
-**DESC-059** · Rédaction · NCII et IBSA · 1.0.0 · 22 décembre 2026
+**DESC-059** · Rédaction · NCII et IBSA · 1.1.0 · 22 décembre 2026
 
 > Le terme cité figure dans un message de prévention. Aucun appel visant une personne identifiable ne ressort du passage.
 
@@ -13,4 +13,4 @@
 ## Consulter également
 
 - [CRS-030 · Qualifier un signalement de cumtribute](../06_NCII_IBSA/CRS-030.md)
-- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)
+- [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)

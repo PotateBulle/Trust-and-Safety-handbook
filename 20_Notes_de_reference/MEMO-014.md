@@ -2,7 +2,7 @@
 
 # Dédupliquer une vague d’alertes
 
-**MEMO-014** · Méthode · Investigation des abus · 1.0.0 · 22 décembre 2026
+**MEMO-014** · Méthode · Investigation des abus · 1.1.0 · 22 décembre 2026
 
 Un identifiant de publication désigne un objet.
 

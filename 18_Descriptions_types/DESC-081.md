@@ -2,7 +2,7 @@
 
 # Note interne · Lire une capture mémoire
 
-**DESC-081** · Rédaction · Analyse forensique · 1.0.0 · 22 décembre 2026
+**DESC-081** · Rédaction · Analyse forensique · 1.1.0 · 22 décembre 2026
 
 > La capture représente l’état du poste après le créneau étudié. Une activité antérieure ne peut être écartée.
 
@@ -13,4 +13,4 @@
 ## Consulter également
 
 - [CRS-041 · Lire une capture mémoire](../07_Digital_Forensics/CRS-041.md)
-- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)
+- [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)

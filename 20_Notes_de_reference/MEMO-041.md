@@ -2,7 +2,7 @@
 
 # Lire une capture mémoire
 
-**MEMO-041** · Méthode · Analyse forensique · 1.0.0 · 22 décembre 2026
+**MEMO-041** · Méthode · Analyse forensique · 1.1.0 · 22 décembre 2026
 
 La mémoire est un état partiel au moment de la capture.
 

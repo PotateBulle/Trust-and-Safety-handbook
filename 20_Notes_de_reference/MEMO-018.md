@@ -2,7 +2,7 @@
 
 # Séparer les différents consentements
 
-**MEMO-018** · Méthode · NCII et IBSA · 1.0.0 · 22 décembre 2026
+**MEMO-018** · Méthode · NCII et IBSA · 1.1.0 · 22 décembre 2026
 
 Un accord dépend d’un acte et d’un public.
 

@@ -2,7 +2,7 @@
 
 # Note interne · Lire un signalement sans conclure trop vite
 
-**DESC-001** · Rédaction · Modération et recours · 1.0.0 · 22 décembre 2026
+**DESC-001** · Rédaction · Modération et recours · 1.1.0 · 22 décembre 2026
 
 > Les trois signalements renvoient à une même capture. La répétition du récit ne constitue pas une confirmation indépendante.
 
@@ -13,4 +13,4 @@
 ## Consulter également
 
 - [CRS-001 · Lire un signalement sans conclure trop vite](../01_Trust_and_Safety/CRS-001.md)
-- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)
+- [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)

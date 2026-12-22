@@ -2,7 +2,7 @@
 
 # Google Cloud · Incident du 12 juin 2025
 
-**CASE-024** · Source · Études documentées · 1.0.0 · 22 décembre 2026
+**CASE-024** · Source · Études documentées · 1.1.0 · 22 décembre 2026
 
 incident du 12 juin 2025 · D · Retour de l’opérateur
 
@@ -12,7 +12,7 @@ La page d’incident décrit des perturbations de plusieurs services, entre 10 h
 
 ## Portée de la décision
 
-Conserver l’heure de publication et la période affectée. La fenêtre globale ne mesure pas l’indisponibilité de chaque client. Une nouvelle mise à jour doit remplacer les prévisions périmées.
+Conserver l’heure de publication et la période affectée. La fenêtre globale ne mesure pas l’indisponibilité de chaque membre de la clientèle. Une nouvelle mise à jour doit remplacer les prévisions périmées.
 
 ## Application à un autre dossier
 

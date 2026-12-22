@@ -2,11 +2,11 @@
 
 # Distinguer parodie et usurpation
 
-**MEMO-013** · Méthode · Investigation des abus · 1.0.0 · 22 décembre 2026
+**MEMO-013** · Méthode · Investigation des abus · 1.1.0 · 22 décembre 2026
 
 Un nom ressemblant justifie une vérification.
 
-**Cas limite** · Un commerçant découvre un profil satirique qui utilise son logo puis propose des remboursements par message privé. Examiner la sollicitation séparément. Conseiller un canal officiel et ne jamais demander de données bancaires à titre de vérification. La satire publique ne justifie pas une fausse demande financière.
+**Cas limite** · Une personne qui tient un commerce découvre un profil satirique qui utilise son logo puis propose des remboursements par message privé. Examiner la sollicitation séparément. Conseiller un canal officiel et ne jamais demander de données bancaires à titre de vérification. La satire publique ne justifie pas une fausse demande financière.
 
 ## Consulter également
 

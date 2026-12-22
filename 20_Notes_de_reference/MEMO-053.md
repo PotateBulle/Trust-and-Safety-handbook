@@ -2,7 +2,7 @@
 
 # Accueillir une parole sans mener un interrogatoire
 
-**MEMO-053** · Méthode · Éthique et santé · 1.0.0 · 22 décembre 2026
+**MEMO-053** · Méthode · Éthique et santé · 1.1.0 · 22 décembre 2026
 
 Demander d’abord si la personne peut parler sans risque, puis ce qu’elle souhaite obtenir.
 

@@ -2,7 +2,7 @@
 
 # Orienter sans collecter de média
 
-**MEMO-020** · Méthode · NCII et IBSA · 1.0.0 · 22 décembre 2026
+**MEMO-020** · Méthode · NCII et IBSA · 1.1.0 · 22 décembre 2026
 
 L’âge au moment de la prise de vue guide le choix de certains dispositifs.
 

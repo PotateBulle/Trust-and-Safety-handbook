@@ -2,11 +2,11 @@
 
 # Évaluer l’indépendance des sources
 
-**MEMO-006** · Méthode · Sources ouvertes · 1.0.0 · 22 décembre 2026
+**MEMO-006** · Méthode · Sources ouvertes · 1.1.0 · 22 décembre 2026
 
 La crédibilité d’une publication et l’indépendance de son information sont distinctes.
 
-**Cas limite** · Deux journaux évoquent 90 réservations d’après un organisateur. Le guichet compte 63 visiteurs à midi. Une origine pour les réservations et un relevé de fréquentation. Les 27 unités d’écart ne prouvent pas 27 désistements. Attendre la clôture pour comparer des données compatibles.
+**Cas limite** · Deux journaux évoquent 90 réservations d’après une personne de l’organisation. Le guichet compte 63 personnes à midi. Une origine pour les réservations et un relevé de fréquentation. Les 27 unités d’écart ne prouvent pas 27 désistements. Attendre la clôture pour comparer des données compatibles.
 
 ## Consulter également
 

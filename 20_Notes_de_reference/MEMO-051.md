@@ -2,7 +2,7 @@
 
 # Réduire l’exposition aux contenus éprouvants
 
-**MEMO-051** · Méthode · Éthique et santé · 1.0.0 · 22 décembre 2026
+**MEMO-051** · Méthode · Éthique et santé · 1.1.0 · 22 décembre 2026
 
 Avant de consulter une pièce, poser la question précise qu’elle permet de trancher.
 

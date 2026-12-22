@@ -2,7 +2,7 @@
 
 # Écrire une observation contestable et vérifiable
 
-**MEMO-048** · Méthode · Rapports et communication · 1.0.0 · 22 décembre 2026
+**MEMO-048** · Méthode · Rapports et communication · 1.1.0 · 22 décembre 2026
 
 Une bonne observation précise le sujet, le verbe, l’objet, la source et la date.
 

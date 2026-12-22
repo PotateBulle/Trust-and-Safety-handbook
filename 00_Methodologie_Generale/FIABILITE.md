@@ -2,7 +2,7 @@
 
 # Qualifier chaque phrase et chaque source
 
-**FIABILITE** · Méthode · Méthodologie · 1.0.0 · 22 décembre 2026
+**FIABILITE** · Méthode · Méthodologie · 1.1.0 · 22 décembre 2026
 
 ## Sept statuts pour une note rigoureuse
 
@@ -24,7 +24,7 @@ Ces lettres classent la provenance. Elles ne départagent pas à elles seules de
 
 ## Registre d’intégrité
 
-Pour une pièce autorisée, noter l’identifiant, l’origine, la date avec décalage horaire, le responsable, le support, le mode de copie et l’empreinte s’il y a lieu. Conserver un lien entre original et dérivé. Inscrire chaque changement de garde. Ne jamais collecter un contenu sensible pour remplir une case.
+Pour une pièce autorisée, noter l’identifiant, l’origine, la date avec décalage horaire, la personne responsable, le support, le mode de copie et l’empreinte s’il y a lieu. Conserver un lien entre original et dérivé. Inscrire chaque changement de garde. Ne jamais collecter un contenu sensible pour remplir une case.
 
 ## Consulter également
 

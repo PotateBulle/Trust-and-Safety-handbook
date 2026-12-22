@@ -2,13 +2,13 @@
 
 # Après une exposition difficile
 
-**SANTE** · Méthode · Éthique et santé · 1.0.0 · 22 décembre 2026
+**SANTE** · Méthode · Éthique et santé · 1.1.0 · 22 décembre 2026
 
 Avant une permanence, déterminer ce qui exige réellement un examen humain spécialisé, désactiver les aperçus inutiles et prévoir le relais. Lorsqu’une description suffit, ne pas ouvrir de média. Le retrait d’une situation éprouvante peut être immédiat.
 
-Une personne qui remarque des troubles durables du sommeil, une irritabilité ou des difficultés de concentration peut en parler à un professionnel de santé. En milieu professionnel, signaler la charge et demander un aménagement au responsable ou au service de prévention et de santé au travail. Une pause seule ne règle pas une charge excessive.
+Une personne qui remarque des troubles durables du sommeil, une irritabilité ou des difficultés de concentration peut en parler à un·e professionnel·le de santé. En milieu professionnel, signaler la charge et demander un aménagement à la personne responsable ou au service de prévention et de santé au travail. Une pause seule ne règle pas une charge excessive.
 
-Une étude transversale sur des modérateurs relève une association entre fréquence d’exposition et détresse. Le plan de l’étude ne permet pas de diagnostiquer une personne ni d’établir pour elle une relation causale. [Étude en anglais, résumé français ci-dessus](https://pubmed.ncbi.nlm.nih.gov/38153846/) · [INRS, prévention collective](https://www.inrs.fr/risques/psychosociaux/prevention.html).
+Une étude transversale sur des personnes chargées de la modération relève une association entre fréquence d’exposition et détresse. Le plan de l’étude ne permet pas de diagnostiquer une personne ni d’établir pour elle une relation causale. [Étude en anglais, résumé français ci-dessus](https://pubmed.ncbi.nlm.nih.gov/38153846/) · [INRS, prévention collective](https://www.inrs.fr/risques/psychosociaux/prevention.html).
 
 ## Consulter également
 

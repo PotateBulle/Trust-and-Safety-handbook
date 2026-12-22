@@ -2,13 +2,13 @@
 
 # Justice fédérale américaine · Affaire du Michigan
 
-**CASE-009** · Source · Études documentées · 1.0.0 · 22 décembre 2026
+**CASE-009** · Source · Études documentées · 1.1.0 · 22 décembre 2026
 
 5 septembre 2024 · B · Publication institutionnelle
 
 ## Ce que rapporte la source
 
-Dans un communiqué de septembre 2024, le parquet fédéral du Michigan rapporte la condamnation de deux frères pour une campagne de sextorsion visant des mineurs. Le dossier fait état du décès d’un adolescent.
+Dans un communiqué de septembre 2024, le parquet fédéral du Michigan rapporte la condamnation de deux frères pour une campagne de sextorsion visant des personnes mineures. Le dossier fait état du décès d’un adolescent.
 
 ## Portée de la décision
 
@@ -23,4 +23,4 @@ L’âge au moment de la prise de vue guide le choix de certains dispositifs.
 ## Consulter également
 
 - [CRS-020 · Orienter sans collecter de média](../06_NCII_IBSA/CRS-020.md)
-- [CRS-034 · Signalement par un proche](../06_NCII_IBSA/CRS-034.md)
+- [CRS-034 · Signalement par l’entourage](../06_NCII_IBSA/CRS-034.md)

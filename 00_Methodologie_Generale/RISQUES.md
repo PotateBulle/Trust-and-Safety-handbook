@@ -2,7 +2,7 @@
 
 # Gravité, urgence, confiance et exposition
 
-**RISQUES** · Méthode · Méthodologie · 1.0.0 · 22 décembre 2026
+**RISQUES** · Méthode · Méthodologie · 1.1.0 · 22 décembre 2026
 
 Quatre réponses distinctes valent mieux qu’un score unique. Il s’agit de repères de travail. Aucune valeur n’est une prédiction ni un seuil juridique.
 
@@ -15,11 +15,11 @@ Quatre réponses distinctes valent mieux qu’un score unique. Il s’agit de re
 
 ## Urgence · Quel est le coût d’attendre ?
 
-**Immédiate** si un danger est actuel. **Prioritaire** si l’exposition progresse ou si une pression reste active. **Planifiée** pour un contrôle sans danger actuel connu. Une échéance imposée par un maître chanteur ne commande jamais un paiement.
+**Immédiate** si un danger est actuel. **Prioritaire** si l’exposition progresse ou si une pression reste active. **Planifiée** pour un contrôle sans danger actuel connu. Une échéance imposée par une personne qui exerce un chantage ne commande jamais un paiement.
 
 ## Exposition · Qui peut accéder à quoi ?
 
-Séparer destinataires autorisés, audience techniquement possible et personnes dont la consultation est attestée. Si une valeur manque, écrire « inconnue ». Un groupe réduit peut exposer une personne à un risque élevé, surtout si les membres la connaissent.
+Séparer personnes autorisées à recevoir ces données, audience techniquement possible et personnes dont la consultation est attestée. Si une valeur manque, écrire « inconnue ». Un groupe réduit peut exposer une personne à un risque élevé, surtout si les membres la connaissent.
 
 ## Confiance · Quelle affirmation est évaluée ?
 

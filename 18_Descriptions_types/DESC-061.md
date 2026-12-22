@@ -2,7 +2,7 @@
 
 # Note interne · Compte catalogue et accumulation de portraits
 
-**DESC-061** · Rédaction · NCII et IBSA · 1.0.0 · 22 décembre 2026
+**DESC-061** · Rédaction · NCII et IBSA · 1.1.0 · 22 décembre 2026
 
 > Deux signalements portent sur les consignes diffusées par la page. Les personnes concernées sont suivies séparément.
 
@@ -13,4 +13,4 @@
 ## Consulter également
 
 - [CRS-031 · Compte catalogue et accumulation de portraits](../06_NCII_IBSA/CRS-031.md)
-- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)
+- [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)

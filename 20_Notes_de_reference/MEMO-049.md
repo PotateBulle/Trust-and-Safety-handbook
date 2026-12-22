@@ -2,7 +2,7 @@
 
 # Rectifier une conclusion diffusée
 
-**MEMO-049** · Méthode · Rapports et communication · 1.0.0 · 22 décembre 2026
+**MEMO-049** · Méthode · Rapports et communication · 1.1.0 · 22 décembre 2026
 
 La correction doit rejoindre les destinataires de la première version sans élargir inutilement l’audience.
 
@@ -11,4 +11,4 @@ La correction doit rejoindre les destinataires de la première version sans éla
 ## Consulter également
 
 - [CRS-049 · Rectifier une conclusion diffusée](../10_Investigation_Reporting/CRS-049.md)
-- [SCN-098 · La restriction d’un homonyme](../13_Cas_fictifs_resolus/SCN-098.md)
+- [SCN-098 · La restriction d’une personne homonyme](../13_Cas_fictifs_resolus/SCN-098.md)

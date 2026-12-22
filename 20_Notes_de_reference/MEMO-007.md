@@ -2,7 +2,7 @@
 
 # Dater un média sans l’exposer
 
-**MEMO-007** · Méthode · Sources ouvertes · 1.0.0 · 22 décembre 2026
+**MEMO-007** · Méthode · Sources ouvertes · 1.1.0 · 22 décembre 2026
 
 La date de capture, la première publication connue et la republication sont trois événements différents.
 

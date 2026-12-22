@@ -2,11 +2,11 @@
 
 # Retrait de plainte et risque résiduel
 
-**MEMO-035** · Méthode · NCII et IBSA · 1.0.0 · 22 décembre 2026
+**MEMO-035** · Méthode · NCII et IBSA · 1.1.0 · 22 décembre 2026
 
 Distinguer l’arrêt d’un échange d’assistance, la suppression d’une pièce et le traitement d’un danger en cours.
 
-**Cas limite** · Une personne demande de ne plus répondre sur un appareil partagé après avoir évoqué des menaces physiques immédiates. Éviter toute notification susceptible d’accroître le danger. En France, privilégier les secours au 17 ou au 112 depuis un lieu sûr et le référent habilité. Ne pas attendre la reprise du dialogue.
+**Cas limite** · Une personne demande de ne plus répondre sur un appareil partagé après avoir évoqué des menaces physiques immédiates. Éviter toute notification susceptible d’accroître le danger. En France, privilégier les secours au 17 ou au 112 depuis un lieu sûr et la personne référente habilitée. Ne pas attendre la reprise du dialogue.
 
 ## Consulter également
 

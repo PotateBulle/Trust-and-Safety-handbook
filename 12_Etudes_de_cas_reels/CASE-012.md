@@ -2,7 +2,7 @@
 
 # Conseil de surveillance · Deux montages sexualisants
 
-**CASE-012** · Source · Études documentées · 1.0.0 · 22 décembre 2026
+**CASE-012** · Source · Études documentées · 1.1.0 · 22 décembre 2026
 
 25 juillet 2024 · D · Décision ou avis de gouvernance
 
@@ -12,7 +12,7 @@ Le Conseil a comparé deux affaires de contenus explicites générés par IA. Da
 
 ## Portée de la décision
 
-Distinguer le statut administratif et la réalité du traitement. Une clôture automatique ne prouve pas qu’un humain a examiné la demande.
+Distinguer le statut administratif et la réalité du traitement. Une clôture automatique ne prouve pas qu’une personne a examiné la demande.
 
 ## Application à un autre dossier
 

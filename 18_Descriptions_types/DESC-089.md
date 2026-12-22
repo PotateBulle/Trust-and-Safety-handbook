@@ -2,7 +2,7 @@
 
 # Note interne · Contenir une exposition sans détruire les traces
 
-**DESC-089** · Rédaction · Réponse à incident · 1.0.0 · 22 décembre 2026
+**DESC-089** · Rédaction · Réponse à incident · 1.1.0 · 22 décembre 2026
 
 > Le partage public a été désactivé. La vérification de la règle de synchronisation reste ouverte.
 
@@ -13,4 +13,4 @@
 ## Consulter également
 
 - [CRS-045 · Contenir une exposition sans détruire les traces](../08_Incident_Response/CRS-045.md)
-- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)
+- [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)

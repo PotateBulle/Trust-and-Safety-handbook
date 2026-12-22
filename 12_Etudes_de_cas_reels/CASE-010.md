@@ -2,7 +2,7 @@
 
 # ANSSI · Centre hospitalier Sud Francilien
 
-**CASE-010** · Source · Études documentées · 1.0.0 · 22 décembre 2026
+**CASE-010** · Source · Études documentées · 1.1.0 · 22 décembre 2026
 
 7 novembre 2024 · B · Publication institutionnelle
 

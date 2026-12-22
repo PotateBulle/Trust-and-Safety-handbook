@@ -2,7 +2,7 @@
 
 # Comment lire le manuel
 
-**LECTURE** · Méthode · Méthodologie · 1.0.0 · 22 décembre 2026
+**LECTURE** · Méthode · Méthodologie · 1.1.0 · 22 décembre 2026
 
 Les identifiants sont stables. Un cours regroupe méthode, raisonnement et exemples. Ses deux cas sont aussi accessibles individuellement pour une consultation rapide. Les incidents documentés sont signalés par CASE. Les récits SCN, EVOL et FP sont fictifs. Ne jamais en reprendre les affirmations sans les adapter aux faits.
 

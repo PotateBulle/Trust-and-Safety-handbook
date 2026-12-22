@@ -2,7 +2,7 @@
 
 # Justice fédérale américaine · Publication d’images et messageries compromises
 
-**CASE-023** · Source · Études documentées · 1.0.0 · 22 décembre 2026
+**CASE-023** · Source · Études documentées · 1.1.0 · 22 décembre 2026
 
 2 décembre 2015 · B · Publication institutionnelle
 
@@ -16,7 +16,7 @@ Un signalement peut exiger deux réponses indépendantes. La personne peut avoir
 
 ## Application à un autre dossier
 
-Une session inhabituelle ne prouve pas l’identité de son utilisateur.
+Une session inhabituelle ne prouve pas l’identité de la personne qui l’utilise.
 
 [Publication originale](https://www.justice.gov/usao-cdca/pr/operator-revenge-porn-website-sentenced-2-years-federal-prison-email-hacking-scheme) · anglais, synthèse française
 

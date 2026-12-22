@@ -2,7 +2,7 @@
 
 # Compte catalogue et accumulation de portraits
 
-**MEMO-031** · Méthode · NCII et IBSA · 1.0.0 · 22 décembre 2026
+**MEMO-031** · Méthode · NCII et IBSA · 1.1.0 · 22 décembre 2026
 
 Un compte catalogue est ici une qualification de travail pour une série de publications indexant des personnes et encourageant des usages sexualisants.
 

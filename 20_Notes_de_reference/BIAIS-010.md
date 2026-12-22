@@ -2,7 +2,7 @@
 
 # Primauté du volume
 
-**BIAIS-010** · Méthode · Notes de référence · 1.0.0 · 22 décembre 2026
+**BIAIS-010** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
 
 **Erreur** · Additionner une fréquence et une durée comme si les unités étaient identiques.
 
@@ -10,7 +10,7 @@
 
 **Correction** · Estimer la gravité indépendamment du volume. Prioriser sa protection.
 
-**Contrôle à la prochaine lecture** · Si la conséquence humaine est grave et actuelle, prioriser la protection et transmettre au responsable.
+**Contrôle à la prochaine lecture** · Si la conséquence humaine est grave et actuelle, prioriser la protection et transmettre à la personne responsable.
 
 ## Consulter également
 

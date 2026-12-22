@@ -2,7 +2,9 @@
 
 # Journal documentaire et règle de révision
 
-**HISTORIQUE** · Méthode · Notes de référence · 1.0.0 · 22 décembre 2026
+**HISTORIQUE** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
+
+**22 décembre 2026 · 1.1.0** · Douze nouvelles situations résolues, révision en français inclusif, harmonisation des espaces et navigation adaptée aux téléphones. Les identifiants existants restent inchangés.
 
 **22 décembre 2026 · 1.0.0** · Première édition autonome. La consultation se fait par situation. Les récits fictifs sont directement résolus. Les exemples publiés sont des synthèses originales de documents publics.
 
@@ -21,5 +23,5 @@ Date de contrôle · Référence et version · Recommandation précédente · Fo
 
 ## Consulter également
 
-- [ORIENTATION · Trouver le bon interlocuteur](../21_Ressources/ORIENTATION.md)
+- [ORIENTATION · Savoir qui contacter](../21_Ressources/ORIENTATION.md)
 - [LECTURE · Comment lire le manuel](../00_Methodologie_Generale/LECTURE.md)

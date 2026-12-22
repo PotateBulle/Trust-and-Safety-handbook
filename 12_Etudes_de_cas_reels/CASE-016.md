@@ -2,7 +2,7 @@
 
 # CNIL · Cegedim Santé
 
-**CASE-016** · Source · Études documentées · 1.0.0 · 22 décembre 2026
+**CASE-016** · Source · Études documentées · 1.1.0 · 22 décembre 2026
 
 12 septembre 2024 · B · Publication institutionnelle
 
@@ -12,7 +12,7 @@ En 2024, la CNIL a expliqué que des données considérées comme anonymes resta
 
 ## Portée de la décision
 
-Le retrait du nom ne suffit pas. Avant une diffusion, examiner les combinaisons restantes et le contexte du destinataire.
+Le retrait du nom ne suffit pas. Avant une diffusion, examiner les combinaisons restantes et le contexte de la personne destinataire.
 
 ## Application à un autre dossier
 

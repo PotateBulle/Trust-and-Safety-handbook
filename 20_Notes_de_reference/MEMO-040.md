@@ -2,7 +2,7 @@
 
 # Vérifier l’intégrité d’une copie
 
-**MEMO-040** · Méthode · Analyse forensique · 1.0.0 · 22 décembre 2026
+**MEMO-040** · Méthode · Analyse forensique · 1.1.0 · 22 décembre 2026
 
 Une empreinte SHA-256 est calculée sur une suite d’octets.
 

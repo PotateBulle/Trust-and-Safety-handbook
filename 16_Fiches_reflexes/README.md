@@ -11,7 +11,7 @@
 - [REF-007 · Compte catalogue et accumulation de portraits](REF-007.md)
 - [REF-008 · Republication après retrait](REF-008.md)
 - [REF-009 · Groupe fermé et audience réelle](REF-009.md)
-- [REF-010 · Signalement par un proche](REF-010.md)
+- [REF-010 · Signalement par l’entourage](REF-010.md)
 - [REF-011 · Retrait de plainte et risque résiduel](REF-011.md)
 - [REF-012 · Usurpation à caractère sexuel](REF-012.md)
 - [REF-013 · Demande de paiement pour un retrait](REF-013.md)

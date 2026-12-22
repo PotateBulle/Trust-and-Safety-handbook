@@ -2,11 +2,11 @@
 
 # Minimiser un dossier d’incident
 
-**MEMO-021** · Méthode · Protection des données · 1.0.0 · 22 décembre 2026
+**MEMO-021** · Méthode · Protection des données · 1.1.0 · 22 décembre 2026
 
 Pour chaque donnée, écris la décision qu’elle rend possible.
 
-**Cas limite** · Un service veut publier le délai moyen mensuel de réponse avec les noms des demandeurs. Calculer les durées dans le système habilité puis exporter les agrégats. Les noms ne servent pas à ce calcul. Regrouper les mois trop peu représentés.
+**Cas limite** · Un service veut publier le délai moyen mensuel de réponse avec les noms des personnes à l’origine des demandes. Calculer les durées dans le système habilité puis exporter les agrégats. Les noms ne servent pas à ce calcul. Regrouper les mois trop peu représentés.
 
 ## Consulter également
 

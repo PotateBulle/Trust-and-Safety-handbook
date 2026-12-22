@@ -2,11 +2,11 @@
 
 # Contenir une exposition sans détruire les traces
 
-**MEMO-045** · Méthode · Réponse à incident · 1.0.0 · 22 décembre 2026
+**MEMO-045** · Méthode · Réponse à incident · 1.1.0 · 22 décembre 2026
 
 Une mesure de confinement réduit le dommage en cours.
 
-**Cas limite** · Les liens publics réapparaissent après synchronisation automatique. Faire suspendre la règle de partage défectueuse par l’équipe habilitée. Revoir les dossiers concernés et transmettre au référent données. Une correction ponctuelle serait instable.
+**Cas limite** · Les liens publics réapparaissent après synchronisation automatique. Faire suspendre la règle de partage défectueuse par l’équipe habilitée. Revoir les dossiers concernés et transmettre à la personne référente pour les données. Une correction ponctuelle serait instable.
 
 ## Consulter également
 

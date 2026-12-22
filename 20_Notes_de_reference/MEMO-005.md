@@ -2,7 +2,7 @@
 
 # Borner une enquête en sources ouvertes
 
-**MEMO-005** · Méthode · Sources ouvertes · 1.0.0 · 22 décembre 2026
+**MEMO-005** · Méthode · Sources ouvertes · 1.1.0 · 22 décembre 2026
 
 Une question exploitable porte sur une affirmation vérifiable.
 

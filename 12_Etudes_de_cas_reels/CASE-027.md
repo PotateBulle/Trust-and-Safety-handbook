@@ -2,7 +2,7 @@
 
 # FTC · GoodRx
 
-**CASE-027** · Source · Études documentées · 1.0.0 · 22 décembre 2026
+**CASE-027** · Source · Études documentées · 1.1.0 · 22 décembre 2026
 
 1er février 2023 · B · Publication institutionnelle
 
@@ -12,7 +12,7 @@ En février 2023, le régulateur américain a présenté des griefs concernant l
 
 ## Portée de la décision
 
-Documenter les destinataires réels de chaque transfert. Un service de mesure technique peut aussi devenir destinataire de données sensibles. Le communiqué présente la position de la FTC à cette date.
+Documenter les personnes qui ont effectivement reçu le message de chaque transfert. Un service de mesure technique peut aussi devenir destinataire de données sensibles. Le communiqué présente la position de la FTC à cette date.
 
 ## Application à un autre dossier
 

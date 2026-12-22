@@ -2,7 +2,7 @@
 
 # Transmettre un incident entre deux équipes
 
-**MEMO-016** · Méthode · Investigation des abus · 1.0.0 · 22 décembre 2026
+**MEMO-016** · Méthode · Investigation des abus · 1.1.0 · 22 décembre 2026
 
 Une transmission efficace indique le risque encore présent, ce qui a été fait, ce qui reste à faire et qui accepte la suite.
 

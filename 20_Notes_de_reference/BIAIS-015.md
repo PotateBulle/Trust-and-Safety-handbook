@@ -2,13 +2,13 @@
 
 # Culpabilité par association
 
-**BIAIS-015** · Méthode · Notes de référence · 1.0.0 · 22 décembre 2026
+**BIAIS-015** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
 
 **Erreur** · Étendre la responsabilité d’un sous-groupe à l’ensemble.
 
 **Conséquence possible** · Un appel public explique la convergence de messages pacifiques.
 
-**Correction** · Examiner séparément la conduite de chaque participant.
+**Correction** · Examiner séparément la conduite de chaque personne participante.
 
 **Contrôle à la prochaine lecture** · Si la simultanéité suit un événement public, examiner cette explication avant tout regroupement.
 

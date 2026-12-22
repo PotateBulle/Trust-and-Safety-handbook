@@ -2,7 +2,7 @@
 
 # Note interne · Limiter l’exposition secondaire
 
-**DESC-075** · Rédaction · NCII et IBSA · 1.0.0 · 22 décembre 2026
+**DESC-075** · Rédaction · NCII et IBSA · 1.1.0 · 22 décembre 2026
 
 > La version destinée à la publication ne contient aucun extrait permettant de retrouver le contenu signalé.
 
@@ -13,4 +13,4 @@
 ## Consulter également
 
 - [CRS-038 · Limiter l’exposition secondaire](../06_NCII_IBSA/CRS-038.md)
-- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)
+- [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)

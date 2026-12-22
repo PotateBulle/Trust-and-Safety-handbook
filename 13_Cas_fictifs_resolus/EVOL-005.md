@@ -2,7 +2,7 @@
 
 # Les témoins du hall
 
-**EVOL-005** · Fiction · Cas fictifs résolus · 1.0.0 · 22 décembre 2026
+**EVOL-005** · Fiction · Cas fictifs résolus · 1.1.0 · 22 décembre 2026
 
 **Cas évolutif fictif** · Trois moments, trois décisions.
 
@@ -26,7 +26,7 @@ Le compteur officiel confirme une jauge atteinte une seule fois.
 
 **Écueil à contrôler** · Confondre unité de mesure et personne unique.
 
-**Pourquoi réexaminer** · Un second témoin qui a lu la première publication ne fournit peut-être aucune observation supplémentaire.
+**Pourquoi réexaminer** · Une deuxième personne témoin qui a lu la première publication ne fournit peut-être aucune observation supplémentaire.
 
 ## Consulter également
 

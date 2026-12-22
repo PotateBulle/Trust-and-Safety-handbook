@@ -2,7 +2,7 @@
 
 # Meta · Réseaux coordonnés de décembre 2020
 
-**CASE-006** · Source · Études documentées · 1.0.0 · 22 décembre 2026
+**CASE-006** · Source · Études documentées · 1.1.0 · 22 décembre 2026
 
 15 décembre 2020 · D · Retour de l’opérateur
 
@@ -12,7 +12,7 @@ Meta déclare avoir retiré trois réseaux distincts liés à la France et à la
 
 ## Portée de la décision
 
-La motivation déclarée porte sur des comportements trompeurs. Un observateur externe ne dispose pas forcément des signaux internes qui ont fondé la décision.
+La motivation déclarée porte sur des comportements trompeurs. Une personne extérieure ne dispose pas forcément des signaux internes qui ont fondé la décision.
 
 ## Application à un autre dossier
 

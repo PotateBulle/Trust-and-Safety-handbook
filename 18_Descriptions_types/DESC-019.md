@@ -2,7 +2,7 @@
 
 # Note interne · Comparer deux risques
 
-**DESC-019** · Rédaction · Renseignement sur les menaces · 1.0.0 · 22 décembre 2026
+**DESC-019** · Rédaction · Renseignement sur les menaces · 1.1.0 · 22 décembre 2026
 
 > Le volume global justifie une intervention sur le service B. Une situation individuelle urgente exige une action préalable.
 
@@ -13,4 +13,4 @@
 ## Consulter également
 
 - [CRS-010 · Comparer deux risques](../04_Cyber_Threat_Intelligence/CRS-010.md)
-- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)
+- [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)

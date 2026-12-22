@@ -11,7 +11,7 @@
 - [DEC-007 · Compte catalogue et accumulation de portraits](DEC-007.md)
 - [DEC-008 · Republication après retrait](DEC-008.md)
 - [DEC-009 · Groupe fermé et audience réelle](DEC-009.md)
-- [DEC-010 · Signalement par un proche](DEC-010.md)
+- [DEC-010 · Signalement par l’entourage](DEC-010.md)
 - [DEC-011 · Retrait de plainte et risque résiduel](DEC-011.md)
 - [DEC-012 · Usurpation à caractère sexuel](DEC-012.md)
 - [DEC-013 · Demande de paiement pour un retrait](DEC-013.md)

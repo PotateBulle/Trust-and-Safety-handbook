@@ -2,15 +2,15 @@
 
 # Message à adapter · Formuler un besoin de renseignement
 
-**DESC-018** · Rédaction · Renseignement sur les menaces · 1.0.0 · 22 décembre 2026
+**DESC-018** · Rédaction · Renseignement sur les menaces · 1.1.0 · 22 décembre 2026
 
 > Pour orienter les moyens du service, nous allons distinguer les accès perdus des difficultés de récupération.
 
-**Avant envoi** · Vérifier le destinataire, la sûreté du canal et ce que le service peut réellement assurer.
+**Avant envoi** · Vérifier la personne destinataire, la sûreté du canal et ce que le service peut réellement assurer.
 
 **Éviter** · Choisir une solution à partir du volume brut des plaintes.
 
 ## Consulter également
 
 - [CRS-009 · Formuler un besoin de renseignement](../04_Cyber_Threat_Intelligence/CRS-009.md)
-- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)
+- [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)

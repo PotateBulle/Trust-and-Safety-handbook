@@ -2,7 +2,7 @@
 
 # CNIL · Cookies de SHEIN
 
-**CASE-026** · Source · Études documentées · 1.0.0 · 22 décembre 2026
+**CASE-026** · Source · Études documentées · 1.1.0 · 22 décembre 2026
 
 3 septembre 2025 · B · Publication institutionnelle
 

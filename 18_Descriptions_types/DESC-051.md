@@ -2,7 +2,7 @@
 
 # Note interne · Tenir une chronologie contradictoire
 
-**DESC-051** · Rédaction · Investigation numérique · 1.0.0 · 22 décembre 2026
+**DESC-051** · Rédaction · Investigation numérique · 1.1.0 · 22 décembre 2026
 
 > Les intervalles d’incertitude se recouvrent. L’ordre des événements reste indéterminé.
 
@@ -13,4 +13,4 @@
 ## Consulter également
 
 - [CRS-026 · Tenir une chronologie contradictoire](../02_Digital_Investigation/CRS-026.md)
-- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)
+- [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)

@@ -2,7 +2,7 @@
 
 # Clôture prématurée
 
-**BIAIS-016** · Méthode · Notes de référence · 1.0.0 · 22 décembre 2026
+**BIAIS-016** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
 
 **Erreur** · Clore le dossier parce que le message public a disparu.
 

@@ -2,7 +2,7 @@
 
 # Confirmer le retour à la normale
 
-**MEMO-046** · Méthode · Réponse à incident · 1.0.0 · 22 décembre 2026
+**MEMO-046** · Méthode · Réponse à incident · 1.1.0 · 22 décembre 2026
 
 Une reprise technique se vérifie par fonctions.
 

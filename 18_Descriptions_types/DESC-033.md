@@ -2,7 +2,7 @@
 
 # Note interne · Qualifier une menace de diffusion intime
 
-**DESC-033** · Rédaction · NCII et IBSA · 1.0.0 · 22 décembre 2026
+**DESC-033** · Rédaction · NCII et IBSA · 1.1.0 · 22 décembre 2026
 
 > La personne rapporte une exigence de paiement accompagnée d’une menace de publication. Aucune diffusion effective n’est confirmée.
 
@@ -13,4 +13,4 @@
 ## Consulter également
 
 - [CRS-017 · Qualifier une menace de diffusion intime](../06_NCII_IBSA/CRS-017.md)
-- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)
+- [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)

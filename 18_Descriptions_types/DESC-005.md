@@ -2,7 +2,7 @@
 
 # Note interne · Réexaminer une restriction
 
-**DESC-005** · Rédaction · Modération et recours · 1.0.0 · 22 décembre 2026
+**DESC-005** · Rédaction · Modération et recours · 1.1.0 · 22 décembre 2026
 
 > La contestation apporte une référence institutionnelle qui justifie de rétablir le lieu de rendez-vous.
 
@@ -13,4 +13,4 @@
 ## Consulter également
 
 - [CRS-003 · Réexaminer une restriction](../01_Trust_and_Safety/CRS-003.md)
-- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)
+- [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)

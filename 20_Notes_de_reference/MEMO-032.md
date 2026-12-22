@@ -2,7 +2,7 @@
 
 # Republication après retrait
 
-**MEMO-032** · Méthode · NCII et IBSA · 1.0.0 · 22 décembre 2026
+**MEMO-032** · Méthode · NCII et IBSA · 1.1.0 · 22 décembre 2026
 
 Un retrait est spécifique à un emplacement et à un moment.
 

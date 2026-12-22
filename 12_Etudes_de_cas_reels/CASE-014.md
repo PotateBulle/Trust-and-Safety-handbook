@@ -2,7 +2,7 @@
 
 # Cloudflare · Panne du 18 novembre 2025
 
-**CASE-014** · Source · Études documentées · 1.0.0 · 22 décembre 2026
+**CASE-014** · Source · Études documentées · 1.1.0 · 22 décembre 2026
 
 18 novembre 2025 · D · Retour de l’opérateur
 

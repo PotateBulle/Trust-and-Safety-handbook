@@ -2,7 +2,7 @@
 
 # Note interne · Groupe fermé et audience réelle
 
-**DESC-065** · Rédaction · NCII et IBSA · 1.0.0 · 22 décembre 2026
+**DESC-065** · Rédaction · NCII et IBSA · 1.1.0 · 22 décembre 2026
 
 > Le nombre de membres indique une audience possible. Les consultations individuelles ne sont pas établies.
 
@@ -13,4 +13,4 @@
 ## Consulter également
 
 - [CRS-033 · Groupe fermé et audience réelle](../06_NCII_IBSA/CRS-033.md)
-- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)
+- [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)

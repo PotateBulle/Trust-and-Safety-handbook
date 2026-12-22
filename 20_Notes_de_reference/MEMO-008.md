@@ -2,11 +2,11 @@
 
 # Produire une synthèse vérifiable
 
-**MEMO-008** · Méthode · Sources ouvertes · 1.0.0 · 22 décembre 2026
+**MEMO-008** · Méthode · Sources ouvertes · 1.1.0 · 22 décembre 2026
 
 Une synthèse relie chaque phrase importante à une source et indique ce qui changerait la conclusion.
 
-**Cas limite** · Un témoin rapporte une panne dans toute la ville. Deux relevés confirment un échec au même immeuble. Publier une constatation locale. Une mesure indépendante dans un autre quartier permettrait d’évaluer la portée. Deux observations au même endroit ne décrivent pas la ville.
+**Cas limite** · Une personne témoin rapporte une panne dans toute la ville. Deux relevés confirment un échec au même immeuble. Publier une constatation locale. Une mesure indépendante dans un autre quartier permettrait d’évaluer la portée. Deux observations au même endroit ne décrivent pas la ville.
 
 ## Consulter également
 

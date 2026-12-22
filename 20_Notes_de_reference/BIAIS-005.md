@@ -2,7 +2,7 @@
 
 # Généralisation abusive
 
-**BIAIS-005** · Méthode · Notes de référence · 1.0.0 · 22 décembre 2026
+**BIAIS-005** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
 
 **Erreur** · Transformer une annulation partielle en annulation totale.
 

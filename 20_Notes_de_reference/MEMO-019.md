@@ -2,11 +2,11 @@
 
 # Réagir à un montage et à une pression
 
-**MEMO-019** · Méthode · NCII et IBSA · 1.0.0 · 22 décembre 2026
+**MEMO-019** · Méthode · NCII et IBSA · 1.1.0 · 22 décembre 2026
 
 Une estimation automatique d’authenticité est un indice dépendant du contexte.
 
-**Cas limite** · Un faux compte présente un montage intime comme authentique et propose de le retirer si la personne retire sa plainte. Séparer le signalement pour usurpation, la diffusion contestée et la pression. Ne pas négocier avec le compte. La personne peut demander un retrait sans établir l’identité du créateur.
+**Cas limite** · Un faux compte présente un montage intime comme authentique et propose de le retirer si la personne retire sa plainte. Séparer le signalement pour usurpation, la diffusion contestée et la pression. Ne pas négocier avec le compte. La personne peut demander un retrait sans établir l’identité de la personne à l’origine du contenu.
 
 ## Consulter également
 

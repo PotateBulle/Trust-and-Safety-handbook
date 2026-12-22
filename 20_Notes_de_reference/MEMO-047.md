@@ -2,7 +2,7 @@
 
 # Repérer une violation de données personnelles
 
-**MEMO-047** · Méthode · Protection des données · 1.0.0 · 22 décembre 2026
+**MEMO-047** · Méthode · Protection des données · 1.1.0 · 22 décembre 2026
 
 Une atteinte peut concerner la confidentialité, l’intégrité ou la disponibilité.
 

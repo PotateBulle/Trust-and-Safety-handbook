@@ -2,13 +2,13 @@
 
 # ICO · 23andMe
 
-**CASE-029** · Source · Études documentées · 1.0.0 · 22 décembre 2026
+**CASE-029** · Source · Études documentées · 1.1.0 · 22 décembre 2026
 
 17 juin 2025 · B · Publication institutionnelle
 
 ## Ce que rapporte la source
 
-Le régulateur britannique a annoncé en 2025 une sanction après une attaque de 2023 ayant exposé des informations d’utilisateurs au Royaume-Uni. L’autorité a examiné les protections en place pour des données particulièrement sensibles.
+Le régulateur britannique a annoncé en 2025 une sanction après une attaque de 2023 ayant exposé des informations de personnes utilisant le service au Royaume-Uni. L’autorité a examiné les protections en place pour des données particulièrement sensibles.
 
 ## Portée de la décision
 
@@ -16,7 +16,7 @@ Tenir compte des effets possibles sur les proches et des limites d’une simple 
 
 ## Application à un autre dossier
 
-Une session inhabituelle ne prouve pas l’identité de son utilisateur.
+Une session inhabituelle ne prouve pas l’identité de la personne qui l’utilise.
 
 [Publication originale](https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2025/06/23andme-fined-for-failing-to-protect-uk-users-genetic-data/) · anglais, synthèse française
 

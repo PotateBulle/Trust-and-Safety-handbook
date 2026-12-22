@@ -1,8 +1,8 @@
 [Accueil](../README.md) · [Sommaire](README.md) · [Situations](../00_Methodologie_Generale/SITUATIONS.md)
 
-# Rédiger pour un décideur
+# Rédiger une note de décision
 
-**MEMO-012** · Méthode · Renseignement sur les menaces · 1.0.0 · 22 décembre 2026
+**MEMO-012** · Méthode · Renseignement sur les menaces · 1.1.0 · 22 décembre 2026
 
 Une note décisionnelle commence par l’action demandée, donne le niveau de confiance puis explique le coût de l’inaction.
 
@@ -10,5 +10,5 @@ Une note décisionnelle commence par l’action demandée, donne le niveau de co
 
 ## Consulter également
 
-- [CRS-012 · Rédiger pour un décideur](../04_Cyber_Threat_Intelligence/CRS-012.md)
+- [CRS-012 · Rédiger une note de décision](../04_Cyber_Threat_Intelligence/CRS-012.md)
 - [SCN-024 · Des volumes et des taux qui divergent](../13_Cas_fictifs_resolus/SCN-024.md)

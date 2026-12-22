@@ -2,7 +2,7 @@
 
 # Microsoft · Incident CrowdStrike
 
-**CASE-025** · Source · Études documentées · 1.0.0 · 22 décembre 2026
+**CASE-025** · Source · Études documentées · 1.1.0 · 22 décembre 2026
 
 20 juillet 2024 · D · Retour de l’opérateur
 

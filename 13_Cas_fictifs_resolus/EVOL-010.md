@@ -2,7 +2,7 @@
 
 # La fausse signature
 
-**EVOL-010** · Fiction · Cas fictifs résolus · 1.0.0 · 22 décembre 2026
+**EVOL-010** · Fiction · Cas fictifs résolus · 1.1.0 · 22 décembre 2026
 
 **Cas évolutif fictif** · Trois moments, trois décisions.
 
@@ -10,7 +10,7 @@
 
 Une campagne reprend une signature connue.
 
-**Conduite retenue** · Décrire la ressemblance sans nommer d’auteur.
+**Conduite retenue** · Décrire la ressemblance sans attribuer les faits.
 
 ## Temps 2
 
@@ -26,7 +26,7 @@ Un prestataire confirme un identifiant de campagne commun.
 
 **Écueil à contrôler** · Transférer automatiquement la confiance dans un regroupement à l’identité d’une personne.
 
-**Pourquoi réexaminer** · Un identifiant réutilisé entre deux clients pourrait rapprocher deux campagnes indépendantes. Vérifier comment il est attribué.
+**Pourquoi réexaminer** · Un identifiant réutilisé entre deux membres de la clientèle pourrait rapprocher deux campagnes indépendantes. Vérifier comment il est attribué.
 
 ## Consulter également
 

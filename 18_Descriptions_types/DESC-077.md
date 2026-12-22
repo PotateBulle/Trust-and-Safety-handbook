@@ -2,7 +2,7 @@
 
 # Note interne · Traiter un recours clos automatiquement
 
-**DESC-077** · Rédaction · NCII et IBSA · 1.0.0 · 22 décembre 2026
+**DESC-077** · Rédaction · NCII et IBSA · 1.1.0 · 22 décembre 2026
 
 > La clôture est enregistrée sans indication d’un examen sur le fond. Une révision motivée est demandée.
 
@@ -13,4 +13,4 @@
 ## Consulter également
 
 - [CRS-039 · Traiter un recours clos automatiquement](../06_NCII_IBSA/CRS-039.md)
-- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)
+- [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)

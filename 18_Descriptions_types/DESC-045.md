@@ -2,7 +2,7 @@
 
 # Note interne · Croiser incident de compte et abus
 
-**DESC-045** · Rédaction · Réponse à incident · 1.0.0 · 22 décembre 2026
+**DESC-045** · Rédaction · Réponse à incident · 1.1.0 · 22 décembre 2026
 
 > Les événements sont proches dans le temps. Aucun identifiant ne rattache les messages à la nouvelle session.
 
@@ -13,4 +13,4 @@
 ## Consulter également
 
 - [CRS-023 · Croiser incident de compte et abus](../08_Incident_Response/CRS-023.md)
-- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)
+- [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)

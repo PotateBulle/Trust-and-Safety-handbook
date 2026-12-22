@@ -2,7 +2,7 @@
 
 # Qualifier un flux réseau
 
-**MEMO-042** · Méthode · Analyse forensique · 1.0.0 · 22 décembre 2026
+**MEMO-042** · Méthode · Analyse forensique · 1.1.0 · 22 décembre 2026
 
 Un compteur mesure des octets à un point d’observation.
 

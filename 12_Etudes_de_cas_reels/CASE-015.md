@@ -2,7 +2,7 @@
 
 # Régulateur financier de New York · Twitter 2020
 
-**CASE-015** · Source · Études documentées · 1.0.0 · 22 décembre 2026
+**CASE-015** · Source · Études documentées · 1.1.0 · 22 décembre 2026
 
 octobre 2020 · B · Publication institutionnelle
 

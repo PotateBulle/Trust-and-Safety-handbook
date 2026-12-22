@@ -2,7 +2,7 @@
 
 # L’appel vocal
 
-**EVOL-011** · Fiction · Cas fictifs résolus · 1.0.0 · 22 décembre 2026
+**EVOL-011** · Fiction · Cas fictifs résolus · 1.1.0 · 22 décembre 2026
 
 **Cas évolutif fictif** · Trois moments, trois décisions.
 
@@ -20,7 +20,7 @@ La personne jointe dément tout appel.
 
 ## Temps 3
 
-Le destinataire indique avoir déjà payé.
+La personne destinataire indique avoir déjà payé.
 
 **Conduite retenue** · Contacter immédiatement la banque par ses coordonnées officielles et suivre la procédure fraude.
 

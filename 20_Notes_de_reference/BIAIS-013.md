@@ -2,7 +2,7 @@
 
 # Ressemblance assimilée à la fraude
 
-**BIAIS-013** · Méthode · Notes de référence · 1.0.0 · 22 décembre 2026
+**BIAIS-013** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
 
 **Erreur** · Donner à la parodie une immunité générale.
 

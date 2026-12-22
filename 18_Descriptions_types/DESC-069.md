@@ -2,7 +2,7 @@
 
 # Note interne · Retrait de plainte et risque résiduel
 
-**DESC-069** · Rédaction · NCII et IBSA · 1.0.0 · 22 décembre 2026
+**DESC-069** · Rédaction · NCII et IBSA · 1.1.0 · 22 décembre 2026
 
 > La personne souhaite interrompre les échanges sur ce canal. Cette préférence ne modifie pas les faits déjà rapportés.
 
@@ -13,4 +13,4 @@
 ## Consulter également
 
 - [CRS-035 · Retrait de plainte et risque résiduel](../06_NCII_IBSA/CRS-035.md)
-- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)
+- [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)

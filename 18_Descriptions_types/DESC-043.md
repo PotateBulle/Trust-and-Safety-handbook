@@ -2,7 +2,7 @@
 
 # Note interne · Planifier la fin de conservation
 
-**DESC-043** · Rédaction · Protection des données · 1.0.0 · 22 décembre 2026
+**DESC-043** · Rédaction · Protection des données · 1.1.0 · 22 décembre 2026
 
 > La clôture initiale a été suivie d’un recours. Seules les pièces utiles à son examen font l’objet d’une conservation réévaluée.
 
@@ -13,4 +13,4 @@
 ## Consulter également
 
 - [CRS-022 · Planifier la fin de conservation](../09_Privacy_Data_Protection/CRS-022.md)
-- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)
+- [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)

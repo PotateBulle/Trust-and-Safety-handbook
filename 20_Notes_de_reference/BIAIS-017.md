@@ -2,7 +2,7 @@
 
 # Assimilation d’une menace à sa réalisation
 
-**BIAIS-017** · Méthode · Notes de référence · 1.0.0 · 22 décembre 2026
+**BIAIS-017** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
 
 **Erreur** · Exiger une diffusion prouvée avant de proposer de l’aide.
 

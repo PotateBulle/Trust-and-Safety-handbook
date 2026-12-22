@@ -2,13 +2,13 @@
 
 # Attribution prématurée
 
-**BIAIS-011** · Méthode · Notes de référence · 1.0.0 · 22 décembre 2026
+**BIAIS-011** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
 
 **Erreur** · Transférer automatiquement la confiance dans un regroupement à l’identité d’une personne.
 
 **Conséquence possible** · Deux messages partagent un service d’envoi courant.
 
-**Correction** · Tester combien d’utilisateurs partagent cet indice et retirer le nom de l’acteur.
+**Correction** · Tester combien de personnes utilisant le service partagent cet indice et retirer le nom de l’entité.
 
 **Contrôle à la prochaine lecture** · Si l’indice est très répandu, le décrire comme élément de contexte.
 

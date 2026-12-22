@@ -2,7 +2,7 @@
 
 # Note interne · Rectifier une conclusion diffusée
 
-**DESC-097** · Rédaction · Rapports et communication · 1.0.0 · 22 décembre 2026
+**DESC-097** · Rédaction · Rapports et communication · 1.1.0 · 22 décembre 2026
 
 > La première attribution a été retirée et les mesures qui en dépendaient ont été soumises à réexamen.
 
@@ -13,4 +13,4 @@
 ## Consulter également
 
 - [CRS-049 · Rectifier une conclusion diffusée](../10_Investigation_Reporting/CRS-049.md)
-- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)
+- [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)

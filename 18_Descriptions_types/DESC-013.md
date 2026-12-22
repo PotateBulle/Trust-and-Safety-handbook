@@ -2,7 +2,7 @@
 
 # Note interne · Dater un média sans l’exposer
 
-**DESC-013** · Rédaction · Sources ouvertes · 1.0.0 · 22 décembre 2026
+**DESC-013** · Rédaction · Sources ouvertes · 1.1.0 · 22 décembre 2026
 
 > L’archive atteste une occurrence antérieure au jour indiqué dans la légende. La date de création reste inconnue.
 
@@ -13,4 +13,4 @@
 ## Consulter également
 
 - [CRS-007 · Dater un média sans l’exposer](../03_OSINT/CRS-007.md)
-- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)
+- [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)

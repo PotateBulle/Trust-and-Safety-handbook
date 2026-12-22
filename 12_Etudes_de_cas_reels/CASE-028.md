@@ -2,7 +2,7 @@
 
 # FTC · Messages éphémères de Snapchat
 
-**CASE-028** · Source · Études documentées · 1.0.0 · 22 décembre 2026
+**CASE-028** · Source · Études documentées · 1.1.0 · 22 décembre 2026
 
 mai 2014 · B · Publication institutionnelle
 

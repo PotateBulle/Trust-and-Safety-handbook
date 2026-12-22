@@ -2,7 +2,7 @@
 
 # Note interne · Écrire une observation contestable et vérifiable
 
-**DESC-095** · Rédaction · Rapports et communication · 1.0.0 · 22 décembre 2026
+**DESC-095** · Rédaction · Rapports et communication · 1.1.0 · 22 décembre 2026
 
 > Les deux déclarations mentionnent des heures différentes. Le fuseau applicable reste à préciser.
 
@@ -13,4 +13,4 @@
 ## Consulter également
 
 - [CRS-048 · Écrire une observation contestable et vérifiable](../10_Investigation_Reporting/CRS-048.md)
-- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)
+- [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)

@@ -2,7 +2,7 @@
 
 # Confusion de dates de référence
 
-**BIAIS-020** · Méthode · Notes de référence · 1.0.0 · 22 décembre 2026
+**BIAIS-020** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
 
 **Erreur** · Choisir un service sur le seul âge actuel.
 

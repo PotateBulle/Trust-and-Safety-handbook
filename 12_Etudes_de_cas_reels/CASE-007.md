@@ -2,7 +2,7 @@
 
 # Conseil de surveillance · Personne non publique
 
-**CASE-007** · Source · Études documentées · 1.0.0 · 22 décembre 2026
+**CASE-007** · Source · Études documentées · 1.1.0 · 22 décembre 2026
 
 23 juin 2026 · D · Décision ou avis de gouvernance
 

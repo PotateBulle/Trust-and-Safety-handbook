@@ -2,7 +2,7 @@
 
 # Documenter une absence de trace
 
-**MEMO-044** · Méthode · Analyse forensique · 1.0.0 · 22 décembre 2026
+**MEMO-044** · Méthode · Analyse forensique · 1.1.0 · 22 décembre 2026
 
 Avant d’interpréter un résultat vide, vérifier que le capteur enregistre ce type d’action, sur la période utile et avec la bonne granularité.
 

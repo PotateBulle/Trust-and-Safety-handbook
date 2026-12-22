@@ -2,7 +2,7 @@
 
 # Décider quand arrêter
 
-**MEMO-028** · Méthode · Investigation numérique · 1.0.0 · 22 décembre 2026
+**MEMO-028** · Méthode · Investigation numérique · 1.1.0 · 22 décembre 2026
 
 Fixer avant la recherche le fait qui changerait la décision et le coût acceptable de sa vérification.
 

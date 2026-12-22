@@ -1,8 +1,8 @@
 [Accueil](../README.md) · [Sommaire](README.md) · [Situations](../00_Methodologie_Generale/SITUATIONS.md)
 
-# Adapter le message au destinataire
+# Adapter le message à la personne destinataire
 
-**DIALOGUE** · Méthode · Rapports et communication · 1.0.0 · 22 décembre 2026
+**DIALOGUE** · Méthode · Rapports et communication · 1.1.0 · 22 décembre 2026
 
 - **Personne concernée** · « Quel moyen de réponse vous convient ? Vous pouvez demander une orientation sans montrer le contenu. » Éviter les questions qui lui font justifier ses choix privés.
 - **Témoin** · « Avez-vous constaté cet élément vous-même ou vous a-t-il été rapporté ? Une référence textuelle suffit. » Ne pas demander une copie du média.
@@ -11,7 +11,7 @@
 - **Service spécialisé** · « Une pression reste signalée par message privé malgré le retrait public. Merci de confirmer la prise en charge. » Utiliser uniquement le canal habilité.
 - **Responsable technique** · « La période de collecte ne couvre pas l’alerte. Pouvez-vous confirmer l’état du capteur ? » Éviter la transmission de données personnelles inutiles.
 - **Public** · « Une erreur de classement a été corrigée. La procédure de réexamen est mise à jour. » Ne pas donner de détails permettant de retrouver la cible.
-- **Auteur d’un recours** · « La nouvelle pièce modifie notre appréciation du lieu. La mention publique a été rétablie. » Préciser ce qui reste restreint et pourquoi.
+- **Personne à l’origine du recours** · « La nouvelle pièce modifie notre appréciation du lieu. La mention publique a été rétablie. » Préciser ce qui reste restreint et pourquoi.
 
 ## Consulter également
 

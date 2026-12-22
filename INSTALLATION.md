@@ -1,21 +1,27 @@
-# Utilisation et intégration à Git
+# Lire et mettre à jour le manuel
 
-Décompresser l’archive. Ouvrir le fichier Manuel.html placé dans 23_Manuel_Hors_Ligne. Sur GitHub, utiliser README.md et INDEX.md. Pour lire l’interface interactive, ouvrir la copie locale.
+## Téléphone et ordinateur
 
-## Dépôt déjà utilisé
+Extrais le ZIP puis ouvre [Manuel.html](23_Manuel_Hors_Ligne/Manuel.html) dans un navigateur avec JavaScript activé. Si la visionneuse du téléphone bloque les interactions, choisis « Ouvrir avec » et sélectionne un navigateur compatible avec les fichiers locaux. Sur GitHub, les fiches restent directement lisibles depuis [l’index](INDEX.md).
 
-Ne pas remplacer les dossiers existants. Copier le répertoire extrait au complet dans un nouveau sous-dossier nommé Manuel_v1 du dépôt cloné. Vérifier que ce sous-dossier n’existe pas et que l’index Git ne contient pas d’autres changements préparés. Depuis la racine du dépôt, effectuer ces commandes.
+Le menu donne accès aux rubriques. Recherche un mot ou un code comme SCN-111. Évite de saisir des données personnelles. Les favoris dépendent du stockage local du navigateur et peuvent disparaître si tu déplaces le fichier. Seuls les liens externes nécessitent une connexion.
 
-```bash
+## Mise à jour du dépôt privé
+
+Place le contenu du dossier extrait au même niveau que le README de l’édition précédente. Garde une copie des modifications personnelles et compare les fichiers avant de remplacer les versions locales. Ne copie pas l’archive elle-même.
+
+~~~bash
 git status
-git add Manuel_v1/
+git diff
+~~~
+
+Si le dépôt est consacré au manuel et que tous les changements affichés lui appartiennent, prépare les fichiers depuis le dossier du manuel. Vérifie la liste avant de valider.
+
+~~~bash
+git add .
 git status
-git commit -m "Ajout du manuel de terrain v1.0.0"
+git commit -m "Manuel 1.1.0 · Lecture mobile, écriture inclusive et 12 situations résolues"
 git push
-```
+~~~
 
-Ajouter si besoin un lien vers Manuel_v1/README.md dans la page d’accueil déjà présente. Pour une installation seule, placer le contenu extrait dans un dépôt vide, fichier .gitignore compris. Utiliser git add . uniquement après contrôle du contenu.
-
-## Précautions
-
-Ne jamais copier le dossier d’une investigation réelle dans le dépôt. Les exclusions ne protègent pas les fichiers déjà suivis ou les données recopiées dans du texte. Modifier les sources Markdown ne réécrit pas la copie HTML autonome. Les favoris sont propres au navigateur et au chemin local selon ses réglages.
+Ne publie aucune pièce de dossier réel. Conserve le dépôt privé. Le manuel HTML est autonome et ne se synchronise pas automatiquement avec les modifications ultérieures des fichiers Markdown.

@@ -2,7 +2,7 @@
 
 # Biais lexical
 
-**BIAIS-001** · Méthode · Notes de référence · 1.0.0 · 22 décembre 2026
+**BIAIS-001** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
 
 **Erreur** · Confondre nombre de signalements et nombre de sources.
 

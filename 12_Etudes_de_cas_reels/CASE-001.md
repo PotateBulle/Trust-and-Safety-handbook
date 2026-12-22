@@ -2,7 +2,7 @@
 
 # Conseil de surveillance · Cas 2020-004-IG-UA
 
-**CASE-001** · Source · Études documentées · 1.0.0 · 22 décembre 2026
+**CASE-001** · Source · Études documentées · 1.1.0 · 22 décembre 2026
 
 28 janvier 2021 · D · Décision ou avis de gouvernance
 

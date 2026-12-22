@@ -1,8 +1,8 @@
 [Accueil](../README.md) · [Sommaire](README.md) · [Situations](../00_Methodologie_Generale/SITUATIONS.md)
 
-# Le vendeur itinérant
+# La vente itinérante
 
-**EVOL-002** · Fiction · Cas fictifs résolus · 1.0.0 · 22 décembre 2026
+**EVOL-002** · Fiction · Cas fictifs résolus · 1.1.0 · 22 décembre 2026
 
 **Cas évolutif fictif** · Trois moments, trois décisions.
 
@@ -24,7 +24,7 @@ Le journal confirme une seule publication affichée trois fois.
 
 **Conduite retenue** · Lever la mesure et transmettre le défaut d’affichage. La règle compte les objets.
 
-**Écueil à contrôler** · Compter tout message identique, indépendamment de la demande du destinataire.
+**Écueil à contrôler** · Compter tout message identique, indépendamment de la demande de la personne destinataire.
 
 **Pourquoi réexaminer** · Le seuil serait-il encore atteint après exclusion des livraisons répétées et des réponses demandées ?
 

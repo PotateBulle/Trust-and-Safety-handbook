@@ -2,7 +2,7 @@
 
 # Note interne · Distinguer parodie et usurpation
 
-**DESC-025** · Rédaction · Investigation des abus · 1.0.0 · 22 décembre 2026
+**DESC-025** · Rédaction · Investigation des abus · 1.1.0 · 22 décembre 2026
 
 > La mention parodique du profil ne figure pas dans les sollicitations privées examinées.
 
@@ -13,4 +13,4 @@
 ## Consulter également
 
 - [CRS-013 · Distinguer parodie et usurpation](../05_Abuse_Investigation/CRS-013.md)
-- [DIALOGUE · Adapter le message au destinataire](../10_Investigation_Reporting/DIALOGUE.md)
+- [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)
