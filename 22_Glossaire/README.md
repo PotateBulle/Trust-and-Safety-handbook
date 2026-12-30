@@ -2,6 +2,10 @@
 
 # Glossaire
 
+**- [Update 30 Décembre 2026]**
+
+Utilise ces définitions pour comprendre les retours des autres équipes et les reformuler en langage courant.
+
 - [LEX-001 · Glossaire · Trust and Safety à Escalation](LEX-001.md)
 - [LEX-002 · Glossaire · Triage à Base rate](LEX-002.md)
 - [LEX-003 · Glossaire · Sample à Due process](LEX-003.md)

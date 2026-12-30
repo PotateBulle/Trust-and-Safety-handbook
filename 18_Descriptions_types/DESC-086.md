@@ -1,8 +1,10 @@
 [Accueil](../README.md) · [Sommaire](README.md) · [Situations](../00_Methodologie_Generale/SITUATIONS.md)
 
-# Message à adapter · Lire une identité de session
+# Message à adapter · Distinguer compte et identité
 
-**DESC-086** · Rédaction · Analyse forensique · 1.1.0 · 22 décembre 2026
+**DESC-086** · Rédaction · Analyse forensique · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 > Nous avons demandé une vérification des accès sans attribuer l’action à un·e membre de l’équipe.
 
@@ -10,7 +12,9 @@
 
 **Éviter** · Confondre authentification et présence physique.
 
+**Pour adapter ce message** · Si une session est contestée, demande au support si un accès partagé ou automatisé est possible. Ne réclame pas les journaux bruts.
+
 ## Consulter également
 
-- [CRS-043 · Lire une identité de session](../07_Digital_Forensics/CRS-043.md)
+- [CRS-043 · Distinguer compte et identité](../07_Digital_Forensics/CRS-043.md)
 - [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)

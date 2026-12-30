@@ -2,13 +2,17 @@
 
 # Note interne · Distinguer parodie et usurpation
 
-**DESC-025** · Rédaction · Investigation des abus · 1.1.0 · 22 décembre 2026
+**DESC-025** · Rédaction · Investigation des abus · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 > La mention parodique du profil ne figure pas dans les sollicitations privées examinées.
 
 **Avant envoi** · Remplacer les éléments fictifs par les seuls faits vérifiés dans un espace habilité. Distinguer récit et constat.
 
 **Éviter** · Donner à la parodie une immunité générale.
+
+**Pour adapter ce message** · Observe le nom, la présentation et surtout ce que le compte demande aux personnes qui le contactent.
 
 ## Consulter également
 

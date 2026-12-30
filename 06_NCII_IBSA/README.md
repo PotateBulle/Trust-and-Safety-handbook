@@ -2,6 +2,10 @@
 
 # NCII et IBSA
 
+**- [Update 30 Décembre 2026]**
+
+Accueille le signalement sans demander d’image intime. Traite le risque dans ton espace et oriente vers le canal adapté.
+
 - [CRS-017 · Qualifier une menace de diffusion intime](CRS-017.md)
 - [CRS-018 · Séparer les différents consentements](CRS-018.md)
 - [CRS-019 · Réagir à un montage et à une pression](CRS-019.md)

@@ -2,7 +2,9 @@
 
 # Surinterprétation du rythme
 
-**BIAIS-014** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
+**BIAIS-014** · Méthode · Notes de référence · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 **Erreur** · Confondre anomalie de diffusion et intention de nuire.
 
@@ -11,6 +13,8 @@
 **Correction** · Examiner les effets et la règle applicable. Une cadence n’établit pas une nuisance.
 
 **Contrôle à la prochaine lecture** · Si plusieurs lignes partagent le même objet, compter un objet et documenter les répétitions.
+
+**Seconde lecture** · Quels signalements peux-tu traiter ensemble ? Sépare une menace privée du signalement initial. Elle peut persister après le retrait du message public.
 
 ## Consulter également
 

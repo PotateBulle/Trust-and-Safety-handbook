@@ -2,7 +2,9 @@
 
 # FTC · GoodRx
 
-**CASE-027** · Source · Études documentées · 1.1.0 · 22 décembre 2026
+**CASE-027** · Source · Études documentées · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 1er février 2023 · B · Publication institutionnelle
 
@@ -14,7 +16,11 @@ En février 2023, le régulateur américain a présenté des griefs concernant l
 
 Documenter les personnes qui ont effectivement reçu le message de chaque transfert. Un service de mesure technique peut aussi devenir destinataire de données sensibles. Le communiqué présente la position de la FTC à cette date.
 
-## Application à un autre dossier
+## Ce que tu peux en tirer comme modérateurice
+
+Que dois-tu vraiment noter ? Garde la référence interne, le motif, la mesure et le prochain contrôle. Écarte les coordonnées personnelles inutiles.
+
+## Exemple de transposition
 
 Pour chaque donnée, écris la décision qu’elle rend possible.
 
@@ -23,4 +29,4 @@ Pour chaque donnée, écris la décision qu’elle rend possible.
 ## Consulter également
 
 - [CRS-021 · Minimiser un dossier d’incident](../09_Privacy_Data_Protection/CRS-021.md)
-- [CRS-047 · Repérer une violation de données personnelles](../09_Privacy_Data_Protection/CRS-047.md)
+- [CRS-047 · Signaler une possible exposition de données](../09_Privacy_Data_Protection/CRS-047.md)

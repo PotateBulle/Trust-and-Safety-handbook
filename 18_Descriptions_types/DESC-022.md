@@ -2,13 +2,17 @@
 
 # Message à adapter · Évaluer une attribution
 
-**DESC-022** · Rédaction · Renseignement sur les menaces · 1.1.0 · 22 décembre 2026
+**DESC-022** · Rédaction · Renseignement sur les menaces · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 > Les publications présentent des points communs. Nous ne disposons pas d’éléments suffisants pour les attribuer à une personne.
 
 **Avant envoi** · Vérifier la personne destinataire, la sûreté du canal et ce que le service peut réellement assurer.
 
 **Éviter** · Transférer automatiquement la confiance dans un regroupement à l’identité d’une personne.
+
+**Pour adapter ce message** · Une infrastructure commune ne désigne personne. Si le rapprochement technique importe, demande à la sécurité son degré de confiance et ses limites.
 
 ## Consulter également
 

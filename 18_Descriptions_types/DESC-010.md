@@ -2,13 +2,17 @@
 
 # Message à adapter · Borner une enquête en sources ouvertes
 
-**DESC-010** · Rédaction · Sources ouvertes · 1.1.0 · 22 décembre 2026
+**DESC-010** · Rédaction · Sources ouvertes · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 > Seule la séance du matin est annulée à cette heure. Nous attendons une précision pour le reste du programme.
 
 **Avant envoi** · Vérifier la personne destinataire, la sûreté du canal et ce que le service peut réellement assurer.
 
 **Éviter** · Transformer une annulation partielle en annulation totale.
+
+**Pour adapter ce message** · Si la suite exige de rejoindre un groupe fermé ou d’identifier la famille d’un compte, arrête la recherche. Indique ce qui reste incertain.
 
 ## Consulter également
 

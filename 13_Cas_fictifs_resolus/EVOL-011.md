@@ -2,7 +2,11 @@
 
 # L’appel vocal
 
-**EVOL-011** · Fiction · Cas fictifs résolus · 1.1.0 · 22 décembre 2026
+**EVOL-011** · Fiction · Cas fictifs résolus · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**Point de départ en modération** · Le profil risque-t-il de tromper le public ?
 
 **Cas évolutif fictif** · Trois moments, trois décisions.
 
@@ -27,6 +31,8 @@ La personne destinataire indique avoir déjà payé.
 **Écueil à contrôler** · Donner à la parodie une immunité générale.
 
 **Pourquoi réexaminer** · Vérifier si le nom complet et la mention de parodie étaient visibles depuis le point de contact réel.
+
+**Au prochain changement** · Si des paiements ou des codes sont sollicités, signale ces messages au service compétent sans engager de conversation test.
 
 ## Consulter également
 

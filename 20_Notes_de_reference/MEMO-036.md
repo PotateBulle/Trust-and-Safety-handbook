@@ -2,11 +2,17 @@
 
 # Usurpation à caractère sexuel
 
-**MEMO-036** · Méthode · NCII et IBSA · 1.1.0 · 22 décembre 2026
+**MEMO-036** · Méthode · NCII et IBSA · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**Repère pour ta prochaine revue** · Que faire face à un faux profil sexualisant ?
 
 Une fausse page peut associer une identité à des services sexuels imaginaires, sans montage visuel.
 
 **Cas limite** · La page retire le numéro mais continue de se présenter comme la personne et d’inviter aux contacts privés. Maintenir l’examen pour tromperie. La suppression du numéro réduit une voie de contact sans régler le faux profil. Séparer les deux motifs de suivi.
+
+**En modération** · Traite séparément l’usage d’une identité et les sollicitations ou publications signalées.
 
 ## Consulter également
 

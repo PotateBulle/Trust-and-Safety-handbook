@@ -1,5 +1,7 @@
 # Lire et mettre à jour le manuel
 
+**- [Update 30 Décembre 2026]**
+
 ## Téléphone et ordinateur
 
 Extrais le ZIP puis ouvre [Manuel.html](23_Manuel_Hors_Ligne/Manuel.html) dans un navigateur avec JavaScript activé. Si la visionneuse du téléphone bloque les interactions, choisis « Ouvrir avec » et sélectionne un navigateur compatible avec les fichiers locaux. Sur GitHub, les fiches restent directement lisibles depuis [l’index](INDEX.md).
@@ -20,7 +22,7 @@ Si le dépôt est consacré au manuel et que tous les changements affichés lui 
 ~~~bash
 git add .
 git status
-git commit -m "Manuel 1.1.0 · Lecture mobile, écriture inclusive et 12 situations résolues"
+git commit -m "Manuel 1.2.0 · Manuel de terrain pour les modérateurices"
 git push
 ~~~
 

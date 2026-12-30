@@ -2,13 +2,17 @@
 
 # Message à adapter · Traiter un recours clos automatiquement
 
-**DESC-078** · Rédaction · NCII et IBSA · 1.1.0 · 22 décembre 2026
+**DESC-078** · Rédaction · NCII et IBSA · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 > Pouvez-vous préciser le motif de clôture et la procédure de réexamen disponible pour cette référence ?
 
 **Avant envoi** · Vérifier la personne destinataire, la sûreté du canal et ce que le service peut réellement assurer.
 
 **Éviter** · Interpréter une fermeture automatique comme une validation humaine.
+
+**Pour adapter ce message** · Distingue la décision de ton espace de celle de la plateforme. Informe la personne des limites de ton intervention.
 
 ## Consulter également
 

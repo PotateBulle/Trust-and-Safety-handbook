@@ -2,7 +2,9 @@
 
 # Microsoft · Incident CrowdStrike
 
-**CASE-025** · Source · Études documentées · 1.1.0 · 22 décembre 2026
+**CASE-025** · Source · Études documentées · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 20 juillet 2024 · D · Retour de l’opérateur
 
@@ -14,7 +16,11 @@ Dans sa communication du 20 juillet 2024, Microsoft attribue la perturbation à 
 
 Qualifier le chiffre comme estimation de l’éditeur et préciser l’unité. Un appareil peut servir plusieurs personnes. Un symptôme massif ne prouve pas une opération malveillante.
 
-## Application à un autre dossier
+## Ce que tu peux en tirer comme modérateurice
+
+Quel signalement traiter en premier ? Compare le risque actuel pour les personnes, le délai utile et les effets d’une erreur.
+
+## Exemple de transposition
 
 Une comparaison honnête expose les hypothèses du calcul.
 
@@ -23,4 +29,4 @@ Une comparaison honnête expose les hypothèses du calcul.
 ## Consulter également
 
 - [CRS-010 · Comparer deux risques](../04_Cyber_Threat_Intelligence/CRS-010.md)
-- [CRS-046 · Confirmer le retour à la normale](../08_Incident_Response/CRS-046.md)
+- [CRS-046 · Vérifier la reprise du point de vue des personnes](../08_Incident_Response/CRS-046.md)

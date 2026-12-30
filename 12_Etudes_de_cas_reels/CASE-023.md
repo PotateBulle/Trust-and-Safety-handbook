@@ -2,7 +2,9 @@
 
 # Justice fédérale américaine · Publication d’images et messageries compromises
 
-**CASE-023** · Source · Études documentées · 1.1.0 · 22 décembre 2026
+**CASE-023** · Source · Études documentées · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 2 décembre 2015 · B · Publication institutionnelle
 
@@ -14,7 +16,11 @@ En Californie, l’exploitant d’un site diffusant des images intimes a été c
 
 Un signalement peut exiger deux réponses indépendantes. La personne peut avoir besoin de sécuriser sa messagerie même après retrait. Le cas ne permet pas de présumer une intrusion à chaque rediffusion.
 
-## Application à un autre dossier
+## Ce que tu peux en tirer comme modérateurice
+
+Le compte signale une intrusion. Que peux-tu protéger ? Traite les messages abusifs visibles et préviens les personnes exposées par un canal fiable si ton rôle le permet.
+
+## Exemple de transposition
 
 Une session inhabituelle ne prouve pas l’identité de la personne qui l’utilise.
 

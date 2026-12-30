@@ -2,7 +2,9 @@
 
 # CNIL · Cookies de SHEIN
 
-**CASE-026** · Source · Études documentées · 1.1.0 · 22 décembre 2026
+**CASE-026** · Source · Études documentées · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 3 septembre 2025 · B · Publication institutionnelle
 
@@ -14,7 +16,11 @@ En septembre 2025, la CNIL a annoncé une sanction contre la filiale irlandaise 
 
 Établir la chronologie de l’interface et des actes techniques. Un écran de choix affiché après un événement ne prouve pas un accord préalable. Distinguer les traceurs selon leur finalité.
 
-## Application à un autre dossier
+## Ce que tu peux en tirer comme modérateurice
+
+Pour quelle diffusion un accord est-il rapporté ? Distingue création, envoi privé et nouvelle publication. Examine uniquement le partage qui relève de ton espace.
+
+## Exemple de transposition
 
 Un accord dépend d’un acte et d’un public.
 

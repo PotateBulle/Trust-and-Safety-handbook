@@ -2,7 +2,9 @@
 
 # Double comptage
 
-**BIAIS-006** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
+**BIAIS-006** · Méthode · Notes de référence · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 **Erreur** · Confondre unité de mesure et personne unique.
 
@@ -11,6 +13,8 @@
 **Correction** · Compter une seule origine et chercher une observation réellement indépendante.
 
 **Contrôle à la prochaine lecture** · Si les publications se citent en boucle, remonter à la première origine accessible et compter une seule chaîne.
+
+**Seconde lecture** · Combien de sources distinctes as-tu ? Si tout remonte à une seule source, signale cette dépendance avant d’ajouter une mention de vérification ou de limiter un partage.
 
 ## Consulter également
 

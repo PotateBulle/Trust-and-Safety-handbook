@@ -2,7 +2,9 @@
 
 # Confusion entre capacité et autorisation
 
-**BIAIS-025** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
+**BIAIS-025** · Méthode · Notes de référence · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 **Erreur** · Confondre utilité supposée et autorisation.
 
@@ -12,7 +14,9 @@
 
 **Contrôle à la prochaine lecture** · Si la question concerne une publication, comparer les versions déjà disponibles.
 
+**Seconde lecture** · Que t’autorise ton rôle ? Si une vérification suppose des droits absents de ton rôle, transmets la question à qui les détient.
+
 ## Consulter également
 
 - [FP-025 · Mandat extensible](../13_Cas_fictifs_resolus/FP-025.md)
-- [CRS-025 · Définir un mandat limité](../02_Digital_Investigation/CRS-025.md)
+- [CRS-025 · Délimiter ton intervention de modération](../02_Digital_Investigation/CRS-025.md)

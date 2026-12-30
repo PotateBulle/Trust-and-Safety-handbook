@@ -2,13 +2,17 @@
 
 # Note interne · Compte catalogue et accumulation de portraits
 
-**DESC-061** · Rédaction · NCII et IBSA · 1.1.0 · 22 décembre 2026
+**DESC-061** · Rédaction · NCII et IBSA · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 > Deux signalements portent sur les consignes diffusées par la page. Les personnes concernées sont suivies séparément.
 
 **Avant envoi** · Remplacer les éléments fictifs par les seuls faits vérifiés dans un espace habilité. Distinguer récit et constat.
 
 **Éviter** · Recenser inutilement toutes les personnes visibles.
+
+**Pour adapter ce message** · Distingue la mise en galerie de portraits et les consignes visibles visant certaines personnes.
 
 ## Consulter également
 

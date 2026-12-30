@@ -2,11 +2,17 @@
 
 # Republication après retrait
 
-**MEMO-032** · Méthode · NCII et IBSA · 1.1.0 · 22 décembre 2026
+**MEMO-032** · Méthode · NCII et IBSA · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**Repère pour ta prochaine revue** · S’agit-il d’une nouvelle publication ?
 
 Un retrait est spécifique à un emplacement et à un moment.
 
 **Cas limite** · Un deuxième service confirme avoir reçu une plainte sur une autre publication. Ouvrir un suivi distinct avec ce service. Éviter de promettre le retrait partout. Expliquer les limites de couverture des outils d’empreinte à la personne concernée.
+
+**En modération** · Compare les références disponibles. Sépare une copie publiée à nouveau, un aperçu résiduel et la simple mention d’un lien.
 
 ## Consulter également
 

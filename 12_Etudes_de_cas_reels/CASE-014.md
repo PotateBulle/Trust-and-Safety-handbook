@@ -2,7 +2,9 @@
 
 # Cloudflare · Panne du 18 novembre 2025
 
-**CASE-014** · Source · Études documentées · 1.1.0 · 22 décembre 2026
+**CASE-014** · Source · Études documentées · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 18 novembre 2025 · D · Retour de l’opérateur
 
@@ -14,7 +16,11 @@ Dans son retour d’expérience, Cloudflare relie une panne à une modification 
 
 Vérifier changements et doublons avant de retenir une attaque. Ce retour d’expérience provient de l’opérateur lui-même.
 
-## Application à un autre dossier
+## Ce que tu peux en tirer comme modérateurice
+
+Que doit pouvoir vérifier lae modérateurice qui prend la suite ? Note la référence autorisée du message, la règle retenue et ce qui pourrait contredire ton interprétation.
+
+## Exemple de transposition
 
 Une synthèse relie chaque phrase importante à une source et indique ce qui changerait la conclusion.
 

@@ -2,13 +2,17 @@
 
 # Note interne · Transmettre un incident entre deux équipes
 
-**DESC-031** · Rédaction · Investigation des abus · 1.1.0 · 22 décembre 2026
+**DESC-031** · Rédaction · Investigation des abus · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 > La publication a été masquée. Les contacts privés se poursuivent selon la personne concernée. Une relève est nécessaire.
 
 **Avant envoi** · Remplacer les éléments fictifs par les seuls faits vérifiés dans un espace habilité. Distinguer récit et constat.
 
 **Éviter** · Clore le dossier parce que le message public a disparu.
+
+**Pour adapter ce message** · Précise ce qui reste visible, la prochaine échéance et le canal que la personne accepte pour le suivi.
 
 ## Consulter également
 

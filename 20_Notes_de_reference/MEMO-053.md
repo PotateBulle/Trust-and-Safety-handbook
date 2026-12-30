@@ -2,11 +2,17 @@
 
 # Accueillir une parole sans mener un interrogatoire
 
-**MEMO-053** · Méthode · Éthique et santé · 1.1.0 · 22 décembre 2026
+**MEMO-053** · Méthode · Éthique et santé · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**Repère pour ta prochaine revue** · Comment accueillir une confidence ?
 
 Demander d’abord si la personne peut parler sans risque, puis ce qu’elle souhaite obtenir.
 
 **Cas limite** · Une personne s’interrompt à plusieurs reprises puis refuse tout nouvel échange. Respecter cette limite. En l’absence d’urgence connue, ne pas multiplier les rappels. Proposer une voie de retour sûre uniquement si elle l’accepte.
+
+**En modération** · Remercie la personne, demande ce qu’elle souhaite et vérifie si le canal lui convient. Laisse-lui le choix d’interrompre l’échange.
 
 ## Consulter également
 

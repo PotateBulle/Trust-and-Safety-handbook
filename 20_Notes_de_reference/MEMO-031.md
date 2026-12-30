@@ -2,11 +2,17 @@
 
 # Compte catalogue et accumulation de portraits
 
-**MEMO-031** · Méthode · NCII et IBSA · 1.1.0 · 22 décembre 2026
+**MEMO-031** · Méthode · NCII et IBSA · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**Repère pour ta prochaine revue** · La présentation du compte change-t-elle le risque ?
 
 Un compte catalogue est ici une qualification de travail pour une série de publications indexant des personnes et encourageant des usages sexualisants.
 
 **Cas limite** · Deux personnes signalent séparément que la même page classe leurs portraits et invite à leur adresser des humiliations sexuelles. Traiter les deux signalements séparément et demander un examen de la page pour le motif récurrent. Retirer un seul commentaire laisserait l’appel actif. Ne pas republier le catalogue.
+
+**En modération** · Distingue la mise en galerie de portraits et les consignes visibles visant certaines personnes.
 
 ## Consulter également
 

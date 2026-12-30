@@ -2,7 +2,11 @@
 
 # Savoir qui contacter
 
-**ORIENTATION** · Méthode · Ressources · 1.1.0 · 22 décembre 2026
+**ORIENTATION** · Méthode · Ressources · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+Demande à la personne quelle aide elle recherche et sur quel canal tu peux lui répondre. Propose le contact adapté sans transmettre son récit à sa place.
 
 ## France
 
@@ -30,6 +34,6 @@
 
 ## Consulter également
 
-- [TERRAIN · Face à une situation réelle](../00_Methodologie_Generale/TERRAIN.md)
-- [CADRE · France et Union européenne · repères juridiques](../21_Ressources/CADRE.md)
+- [TERRAIN · Ton premier geste face à un signalement](../00_Methodologie_Generale/TERRAIN.md)
+- [CADRE · Questions de droit · comment orienter sans trancher](../21_Ressources/CADRE.md)
 - [CRS-020 · Orienter sans collecter de média](../06_NCII_IBSA/CRS-020.md)

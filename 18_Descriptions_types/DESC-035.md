@@ -2,13 +2,17 @@
 
 # Note interne · Séparer les différents consentements
 
-**DESC-035** · Rédaction · NCII et IBSA · 1.1.0 · 22 décembre 2026
+**DESC-035** · Rédaction · NCII et IBSA · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 > L’accord rapporté concernait l’envoi à une personne destinataire. La diffusion dans le groupe fait l’objet d’une contestation explicite.
 
 **Avant envoi** · Remplacer les éléments fictifs par les seuls faits vérifiés dans un espace habilité. Distinguer récit et constat.
 
 **Éviter** · Traiter une autorisation limitée comme un accord général.
+
+**Pour adapter ce message** · Distingue création, envoi privé et nouvelle publication. Examine uniquement le partage qui relève de ton espace.
 
 ## Consulter également
 

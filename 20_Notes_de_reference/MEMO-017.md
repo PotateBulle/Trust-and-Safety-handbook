@@ -2,11 +2,17 @@
 
 # Qualifier une menace de diffusion intime
 
-**MEMO-017** · Méthode · NCII et IBSA · 1.1.0 · 22 décembre 2026
+**MEMO-017** · Méthode · NCII et IBSA · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**Repère pour ta prochaine revue** · Comment agir quand une menace est rapportée ?
 
 IBSA désigne les violences sexuelles reposant sur les images.
 
 **Cas limite** · Une personne reçoit une demande d’argent avant le soir accompagnée d’une menace intime. Elle ne sait pas si le fichier existe. Ne pas payer et cesser le contact. Proposer le signalement sans demander d’image. La contrainte rapportée suffit pour aider sans présenter la diffusion comme avérée.
+
+**En modération** · Prends le récit au sérieux. Demande uniquement si un danger est actuel et si la personne dispose déjà d’une référence de message.
 
 ## Consulter également
 

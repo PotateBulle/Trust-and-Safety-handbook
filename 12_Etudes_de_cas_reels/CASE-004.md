@@ -2,7 +2,9 @@
 
 # AFP Factuel · Jeux de Paris
 
-**CASE-004** · Source · Études documentées · 1.1.0 · 22 décembre 2026
+**CASE-004** · Source · Études documentées · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 2 août 2024 · E · Vérification journalistique
 
@@ -14,7 +16,11 @@ Une séquence présentée pendant les Jeux de 2024 comme une censure télévisue
 
 L’ancienneté et le genre de la vidéo demandent deux vérifications différentes. Examiner la nouvelle légende indépendamment de la vidéo originale.
 
-## Application à un autre dossier
+## Ce que tu peux en tirer comme modérateurice
+
+La date change-t-elle le sens de la publication ? Compare la date annoncée et celle du document public déjà cité. Distingue la prise de vue de la mise en ligne.
+
+## Exemple de transposition
 
 La date de capture, la première publication connue et la republication sont trois événements différents.
 

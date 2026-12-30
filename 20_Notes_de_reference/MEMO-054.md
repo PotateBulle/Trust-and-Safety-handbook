@@ -2,11 +2,17 @@
 
 # Gérer un conflit d’intérêts
 
-**MEMO-054** · Méthode · Éthique et santé · 1.1.0 · 22 décembre 2026
+**MEMO-054** · Méthode · Éthique et santé · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**Repère pour ta prochaine revue** · Peux-tu statuer en toute impartialité ?
 
 Évaluer si une relation antérieure pourrait affecter le jugement ou la confiance dans la décision.
 
 **Cas limite** · Une personne bénévole est directement visée par des insultes et souhaite arbitrer le recours sans autre avis. Utiliser les protections personnelles et demander un examen extérieur. La conservation d’une synthèse factuelle suffit pour expliquer le besoin de relais.
+
+**En modération** · Signale tout lien personnel pertinent à la coordination, sans raconter la vie privée des personnes.
 
 ## Consulter également
 

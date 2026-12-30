@@ -2,7 +2,11 @@
 
 # La photo de remise des prix
 
-**EVOL-003** · Fiction · Cas fictifs résolus · 1.1.0 · 22 décembre 2026
+**EVOL-003** · Fiction · Cas fictifs résolus · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**Point de départ en modération** · Faut-il revenir sur la mesure ?
 
 **Cas évolutif fictif** · Trois moments, trois décisions.
 
@@ -27,6 +31,8 @@ Une version sans personne reconnaissable est proposée.
 **Écueil à contrôler** · Maintenir la décision initiale par habitude après réception d’une preuve contraire.
 
 **Pourquoi réexaminer** · Le masquage protège-t-il réellement une donnée privée ou empêche-t-il simplement de trouver un lieu public ?
+
+**Au prochain changement** · Si tu as pris la première décision, organise si possible une seconde lecture. Explique aussi comment corriger les effets d’une erreur.
 
 ## Consulter également
 

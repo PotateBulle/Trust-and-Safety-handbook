@@ -2,7 +2,11 @@
 
 # Les témoins du hall
 
-**EVOL-005** · Fiction · Cas fictifs résolus · 1.1.0 · 22 décembre 2026
+**EVOL-005** · Fiction · Cas fictifs résolus · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**Point de départ en modération** · Combien de sources distinctes as-tu ?
 
 **Cas évolutif fictif** · Trois moments, trois décisions.
 
@@ -27,6 +31,8 @@ Le compteur officiel confirme une jauge atteinte une seule fois.
 **Écueil à contrôler** · Confondre unité de mesure et personne unique.
 
 **Pourquoi réexaminer** · Une deuxième personne témoin qui a lu la première publication ne fournit peut-être aucune observation supplémentaire.
+
+**Au prochain changement** · Si tout remonte à une seule source, signale cette dépendance avant d’ajouter une mention de vérification ou de limiter un partage.
 
 ## Consulter également
 

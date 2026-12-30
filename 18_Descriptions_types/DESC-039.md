@@ -2,13 +2,17 @@
 
 # Note interne · Orienter sans collecter de média
 
-**DESC-039** · Rédaction · NCII et IBSA · 1.1.0 · 22 décembre 2026
+**DESC-039** · Rédaction · NCII et IBSA · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 > La personne indique avoir été mineure lors de la prise de vue. Aucune copie n’a été sollicitée.
 
 **Avant envoi** · Remplacer les éléments fictifs par les seuls faits vérifiés dans un espace habilité. Distinguer récit et constat.
 
 **Éviter** · Choisir un service sur le seul âge actuel.
+
+**Pour adapter ce message** · Explique que le récit et une référence déjà disponible suffisent pour orienter le signalement. Ne demande jamais de copie intime.
 
 ## Consulter également
 

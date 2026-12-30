@@ -2,7 +2,11 @@
 
 # L’âge corrigé
 
-**EVOL-018** · Fiction · Cas fictifs résolus · 1.1.0 · 22 décembre 2026
+**EVOL-018** · Fiction · Cas fictifs résolus · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**Point de départ en modération** · Comment aider sans recevoir de média ?
 
 **Cas évolutif fictif** · Trois moments, trois décisions.
 
@@ -27,6 +31,8 @@ Elle indique n’avoir plus aucune copie.
 **Écueil à contrôler** · Choisir un service sur le seul âge actuel.
 
 **Pourquoi réexaminer** · L’âge au moment de la prise de vue peut changer le dispositif. Ne pas essayer de l’établir en regardant le fichier.
+
+**Au prochain changement** · Si une personne mineure peut être concernée, utilise immédiatement le canal de protection prévu. Ne cherche pas à vérifier l’âge sur l’image.
 
 ## Consulter également
 

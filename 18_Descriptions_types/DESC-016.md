@@ -2,13 +2,17 @@
 
 # Message à adapter · Produire une synthèse vérifiable
 
-**DESC-016** · Rédaction · Sources ouvertes · 1.1.0 · 22 décembre 2026
+**DESC-016** · Rédaction · Sources ouvertes · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 > L’accueil fonctionne à nouveau. Nous vérifions encore la possibilité de terminer une commande.
 
 **Avant envoi** · Vérifier la personne destinataire, la sûreté du canal et ce que le service peut réellement assurer.
 
 **Éviter** · Opposer deux mesures qui concernent des fonctions différentes.
+
+**Pour adapter ce message** · Si une référence disparaît, signale la limite de vérification. La copie d’un contenu sensible dans le compte rendu créerait une exposition supplémentaire.
 
 ## Consulter également
 

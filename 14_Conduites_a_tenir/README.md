@@ -2,6 +2,10 @@
 
 # Conduites à tenir
 
+**- [Update 30 Décembre 2026]**
+
+Choisis les gestes réalisables avec tes permissions. Si une action exige un autre accès, transmets une demande précise.
+
 - [CAT-001 · Qualifier une menace de diffusion intime](CAT-001.md)
 - [CAT-002 · Séparer les différents consentements](CAT-002.md)
 - [CAT-003 · Réagir à un montage et à une pression](CAT-003.md)
@@ -29,8 +33,8 @@
 - [CAT-025 · Minimiser un dossier d’incident](CAT-025.md)
 - [CAT-026 · Défendre ses conclusions et publier prudemment](CAT-026.md)
 - [CAT-027 · Décider quand arrêter](CAT-027.md)
-- [CAT-028 · Contenir une exposition sans détruire les traces](CAT-028.md)
-- [CAT-029 · Repérer une violation de données personnelles](CAT-029.md)
+- [CAT-028 · Limiter l’exposition et alerter le service compétent](CAT-028.md)
+- [CAT-029 · Signaler une possible exposition de données](CAT-029.md)
 - [CAT-030 · Accueillir une parole sans mener un interrogatoire](CAT-030.md)
 - [CAT-031 · Rédiger une règle applicable](CAT-031.md)
 - [CAT-032 · Mesurer la qualité des décisions](CAT-032.md)
@@ -39,6 +43,6 @@
 - [CAT-035 · Produire une synthèse vérifiable](CAT-035.md)
 - [CAT-036 · Formuler un besoin de renseignement](CAT-036.md)
 - [CAT-037 · Comparer deux risques](CAT-037.md)
-- [CAT-038 · Rédiger une note de décision](CAT-038.md)
-- [CAT-039 · Planifier la fin de conservation](CAT-039.md)
-- [CAT-040 · Définir un mandat limité](CAT-040.md)
+- [CAT-038 · Soumettre une décision à la coordination](CAT-038.md)
+- [CAT-039 · Faire revoir la conservation des notes](CAT-039.md)
+- [CAT-040 · Délimiter ton intervention de modération](CAT-040.md)

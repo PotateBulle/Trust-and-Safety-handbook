@@ -2,6 +2,10 @@
 
 # Études documentées
 
+**- [Update 30 Décembre 2026]**
+
+Examine le raisonnement de la source. Pour ton propre espace, repars de sa charte et des faits accessibles.
+
 - [CASE-001 · Conseil de surveillance · Cas 2020-004-IG-UA](CASE-001.md)
 - [CASE-002 · Conseil de surveillance · Adresse privée](CASE-002.md)
 - [CASE-003 · AFP Factuel · Séisme de février 2023](CASE-003.md)

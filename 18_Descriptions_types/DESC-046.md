@@ -2,13 +2,17 @@
 
 # Message à adapter · Croiser incident de compte et abus
 
-**DESC-046** · Rédaction · Réponse à incident · 1.1.0 · 22 décembre 2026
+**DESC-046** · Rédaction · Réponse à incident · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 > Utilisez le site officiel pour vérifier vos sessions. Ne nous communiquez ni mot de passe ni code de récupération.
 
 **Avant envoi** · Vérifier la personne destinataire, la sûreté du canal et ce que le service peut réellement assurer.
 
 **Éviter** · Attribuer les messages à la session la plus proche dans le temps.
+
+**Pour adapter ce message** · Confie la récupération du compte au support. Demande si les envois continuent après son intervention. Ne demande ni code ni mot de passe.
 
 ## Consulter également
 

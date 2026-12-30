@@ -2,7 +2,9 @@
 
 # Régulateur financier de New York · Twitter 2020
 
-**CASE-015** · Source · Études documentées · 1.1.0 · 22 décembre 2026
+**CASE-015** · Source · Études documentées · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 octobre 2020 · B · Publication institutionnelle
 
@@ -14,7 +16,11 @@ Le rapport retrace une compromission de comptes suivie de messages frauduleux su
 
 Sécuriser le compte et réduire les conséquences pour les destinataires sont deux tâches complémentaires. Le blocage par un prestataire relève de ses propres pouvoirs.
 
-## Application à un autre dossier
+## Ce que tu peux en tirer comme modérateurice
+
+Le profil risque-t-il de tromper le public ? Observe le nom, la présentation et surtout ce que le compte demande aux personnes qui le contactent.
+
+## Exemple de transposition
 
 Un nom ressemblant justifie une vérification.
 

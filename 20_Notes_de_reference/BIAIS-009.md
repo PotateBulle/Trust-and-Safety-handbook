@@ -2,7 +2,9 @@
 
 # Confusion d’unités
 
-**BIAIS-009** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
+**BIAIS-009** · Méthode · Notes de référence · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 **Erreur** · Choisir une solution à partir du volume brut des plaintes.
 
@@ -11,6 +13,8 @@
 **Correction** · Comparer les références distinctes de personnes et d’événements.
 
 **Contrôle à la prochaine lecture** · Si la personne qui décide ne peut rien changer avec la réponse, reformuler le besoin autour d’un choix concret.
+
+**Seconde lecture** · Quelle décision attends-tu d’une alerte ? Demande à la sécurité si le procédé concerne aussi ton espace. Attends un critère observable avant de généraliser une restriction.
 
 ## Consulter également
 

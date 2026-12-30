@@ -2,7 +2,9 @@
 
 # Justice fédérale américaine · Cyberharcèlement en Californie
 
-**CASE-018** · Source · Études documentées · 1.1.0 · 22 décembre 2026
+**CASE-018** · Source · Études documentées · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 16 septembre 2022 · B · Publication institutionnelle
 
@@ -14,7 +16,11 @@ Le ministère américain de la Justice décrit la condamnation d’un homme pour
 
 Prendre au sérieux les actes de pression rapportés sans exiger d’image. Ne pas transposer les qualifications pénales américaines à un cas français.
 
-## Application à un autre dossier
+## Ce que tu peux en tirer comme modérateurice
+
+Comment agir quand une menace est rapportée ? Prends le récit au sérieux. Demande uniquement si un danger est actuel et si la personne dispose déjà d’une référence de message.
+
+## Exemple de transposition
 
 IBSA désigne les violences sexuelles reposant sur les images.
 

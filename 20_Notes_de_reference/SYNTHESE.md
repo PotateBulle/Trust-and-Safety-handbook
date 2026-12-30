@@ -2,7 +2,11 @@
 
 # Médias synthétiques et usurpation vocale
 
-**SYNTHESE** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
+**SYNTHESE** · Méthode · Notes de référence · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+Si tu reçois un signalement de montage, examine le ciblage et les pressions. Tu peux agir sur une menace observable sans certifier l’origine du média.
 
 **Appel familial urgent** · Une voix familière réclame un virement et refuse toute interruption. Suspendre le paiement et rappeler un numéro déjà connu. Si la personne dément, parler de tentative de fraude. Il n’est pas nécessaire de prouver un clonage vocal. [Alerte de la FTC, synthèse française](https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes).
 

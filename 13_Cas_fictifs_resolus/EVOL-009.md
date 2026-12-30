@@ -2,7 +2,11 @@
 
 # La boîte de permanence
 
-**EVOL-009** · Fiction · Cas fictifs résolus · 1.1.0 · 22 décembre 2026
+**EVOL-009** · Fiction · Cas fictifs résolus · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**Point de départ en modération** · Quel signalement traiter en premier ?
 
 **Cas évolutif fictif** · Trois moments, trois décisions.
 
@@ -27,6 +31,8 @@ Le service revient mais les messages antérieurs ne sont pas visibles.
 **Écueil à contrôler** · Additionner une fréquence et une durée comme si les unités étaient identiques.
 
 **Pourquoi réexaminer** · Un dommage bref mais irréversible peut faire passer un petit nombre de personnes avant un service très fréquenté.
+
+**Au prochain changement** · Fais remonter sans attendre un risque immédiat. Pour départager deux autres dossiers, précise quelle exposition continue pendant l’attente.
 
 ## Consulter également
 

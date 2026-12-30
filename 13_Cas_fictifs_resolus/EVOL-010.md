@@ -2,7 +2,11 @@
 
 # La fausse signature
 
-**EVOL-010** · Fiction · Cas fictifs résolus · 1.1.0 · 22 décembre 2026
+**EVOL-010** · Fiction · Cas fictifs résolus · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**Point de départ en modération** · Peux-tu rapprocher les signalements ?
 
 **Cas évolutif fictif** · Trois moments, trois décisions.
 
@@ -27,6 +31,8 @@ Un prestataire confirme un identifiant de campagne commun.
 **Écueil à contrôler** · Transférer automatiquement la confiance dans un regroupement à l’identité d’une personne.
 
 **Pourquoi réexaminer** · Un identifiant réutilisé entre deux membres de la clientèle pourrait rapprocher deux campagnes indépendantes. Vérifier comment il est attribué.
+
+**Au prochain changement** · Une infrastructure commune ne désigne personne. Si le rapprochement technique importe, demande à la sécurité son degré de confiance et ses limites.
 
 ## Consulter également
 

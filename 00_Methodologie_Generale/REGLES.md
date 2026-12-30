@@ -2,7 +2,11 @@
 
 # Règles fictives des cas résolus
 
-**REGLES** · Méthode · Méthodologie · 1.1.0 · 22 décembre 2026
+**REGLES** · Méthode · Méthodologie · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+Ces règles fictives te permettent de justifier une mesure dans les exemples. Dans ton espace, cite la règle locale qui était applicable au moment des faits.
 
 Ces règles inventées servent à comparer les décisions. Dans la vie réelle, consulte les règles du service concerné et agis dans la limite de ton rôle. Les situations illustrent une décision sans aucune intervention réelle.
 
@@ -17,5 +21,5 @@ Ces règles inventées servent à comparer les décisions. Dans la vie réelle, 
 
 ## Consulter également
 
-- [TERRAIN · Face à une situation réelle](../00_Methodologie_Generale/TERRAIN.md)
-- [CADRE · France et Union européenne · repères juridiques](../21_Ressources/CADRE.md)
+- [TERRAIN · Ton premier geste face à un signalement](../00_Methodologie_Generale/TERRAIN.md)
+- [CADRE · Questions de droit · comment orienter sans trancher](../21_Ressources/CADRE.md)

@@ -2,7 +2,9 @@
 
 # Justice fédérale américaine · Affaire du Michigan
 
-**CASE-009** · Source · Études documentées · 1.1.0 · 22 décembre 2026
+**CASE-009** · Source · Études documentées · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 5 septembre 2024 · B · Publication institutionnelle
 
@@ -14,7 +16,11 @@ Dans un communiqué de septembre 2024, le parquet fédéral du Michigan rapporte
 
 Prioriser l’accompagnement et la sécurité de la personne. Le communiqué contient des éléments éprouvants. La synthèse suffit pour travailler et les qualifications américaines ne déterminent pas le droit français.
 
-## Application à un autre dossier
+## Ce que tu peux en tirer comme modérateurice
+
+Comment aider sans recevoir de média ? Explique que le récit et une référence déjà disponible suffisent pour orienter le signalement. Ne demande jamais de copie intime.
+
+## Exemple de transposition
 
 L’âge au moment de la prise de vue guide le choix de certains dispositifs.
 

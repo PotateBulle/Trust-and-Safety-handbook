@@ -2,7 +2,11 @@
 
 # Les messages identiques
 
-**EVOL-013** · Fiction · Cas fictifs résolus · 1.1.0 · 22 décembre 2026
+**EVOL-013** · Fiction · Cas fictifs résolus · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**Point de départ en modération** · La vague justifie-t-elle une mesure collective ?
 
 **Cas évolutif fictif** · Trois moments, trois décisions.
 
@@ -27,6 +31,8 @@ L’association retire le modèle, la variante circule encore.
 **Écueil à contrôler** · Étendre la responsabilité d’un sous-groupe à l’ensemble.
 
 **Pourquoi réexaminer** · L’appel initial peut avoir été modifié dans certaines reprises. Dater la version associée à chaque conduite.
+
+**Au prochain changement** · Si une coordination semble possible, transmets les références utiles pour revue. Un même mot-dièse peut simplement traduire une mobilisation publique.
 
 ## Consulter également
 

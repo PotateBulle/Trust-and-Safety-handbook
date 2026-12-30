@@ -1,16 +1,20 @@
 [Accueil](../README.md) · [Sommaire](README.md) · [Situations](../00_Methodologie_Generale/SITUATIONS.md)
 
-# Face à une situation réelle
+# Ton premier geste face à un signalement
 
-**TERRAIN** · Méthode · Méthodologie · 1.1.0 · 22 décembre 2026
+**TERRAIN** · Méthode · Méthodologie · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 **Commence par ta sécurité et celle de la personne concernée.** En cas de danger physique immédiat en France, appelle le 17 ou le 112 depuis un lieu sûr. Un formulaire en ligne ne remplace pas les secours.
 
-## Quel est ton rôle ?
+## Tu reçois un signalement
 
-- **Personne concernée.** Protège ton accès, utilise les mécanismes de blocage et de signalement, puis demande un relais si nécessaire. Tu peux interrompre la démarche.
-- **Témoin ou proche.** Vérifie si la personne peut parler sans risque, demande ce qu’elle souhaite et propose des options. Ne sollicite aucun secret, média intime ou accès à son compte. Évite la confrontation et la publication d’accusations.
-- **Équipe de modération habilitée.** Vérifie la règle en vigueur et ton périmètre. Une restriction exige une justification, un suivi et une possibilité de réexamen selon la procédure applicable. Les règles R1 à R6 de ce manuel sont fictives.
+**Vérifie le canal avant de répondre.** La personne peut-elle lire ta réponse sans risque ? Si elle a demandé de ne pas être contactée, respecte cette consigne. Ne lui demande pas de répéter son récit pour chaque relais.
+
+**Sépare ce qui est visible de ce qui est rapporté.** Tu constates par exemple qu’une publication n’est plus accessible dans ton espace. La personne te signale ensuite des menaces privées. Le premier constat ne clôt pas le second problème.
+
+**Vérifie tes droits.** Les mesures ci-dessous sont des possibilités. Utilise seulement celles que la charte et tes permissions autorisent. Sinon, transmets la demande au service compétent et précise que la décision lui revient. Les règles R1 à R6 du manuel sont fictives.
 
 ## Choisir une mesure
 
@@ -20,13 +24,13 @@
 4. **Transmettre pour une mesure sur le compte** si le risque s’étend à plusieurs fonctions ou persiste malgré une mesure ciblée, ou si la gravité le justifie immédiatement. Une compromission possible appelle aussi un parcours de récupération.
 5. **Demander un relais spécialisé** en présence de violence sexuelle, de possible implication d’une personne mineure, de danger physique, de doute sur le mandat ou de décision difficilement réversible. N’attends pas de savoir qui en est à l’origine pour protéger.
 
-## Trois gestes du quotidien
+## Trois réponses que tu peux adapter
 
-**Compte d’un·e proche qui réclame un code.** Ne fournis aucun code. Vérifie via un autre canal déjà connu. Si la personne titulaire confirme une compromission, dirige-le vers le service officiel et la fiche Cybermalveillance. Ne tente pas de te connecter à sa place.
+**Demande de code** · « Ne communiquez aucun code. Si vous connaissez la personne, vérifiez sa demande par un autre canal déjà connu. Je peux examiner le message signalé dans cet espace. »
 
-**Menace de diffusion intime.** Ne paie pas, cesse les échanges avec l’auteur·rice et utilise les canaux de blocage et de signalement. Si c’est sûr, note uniquement les références et les horaires nécessaires dans un espace protégé. Ne sollicite, ne télécharge et ne retransmets aucune image. En présence possible d’une personne mineure, ne cherche pas à vérifier visuellement. Utilise le canal spécialisé de la plateforme et Point de Contact. Les outils d’empreinte sont destinés à la personne concernée si elle possède déjà le fichier.
+**Menace de diffusion intime** · « Vous pouvez me signaler la menace sans joindre d’image. Est-ce que je peux vous répondre ici sans vous mettre en difficulté ? » Si une personne mineure peut être concernée, utilise le circuit spécialisé sans chercher le fichier. Les outils d’empreinte sont destinés à la personne concernée qui possède déjà le fichier.
 
-**Information virale douteuse.** Suspends le partage. Compare la date, la source primaire et le contexte. Si tu as déjà relayé une erreur, informe le même public de la correction sans republier de contenu sensible.
+**Alerte virale incertaine** · « La date de cette annonce reste à confirmer. Je vais vérifier la référence publique citée avant de la relayer. » Si ton équipe a diffusé une information erronée, adresse la correction au même public.
 
 ## Exemple de fiche renseignée, entièrement inventé
 
@@ -48,7 +52,7 @@
 
 ## Consulter également
 
-- [ROLES · Ce que permet chaque rôle](../00_Methodologie_Generale/ROLES.md)
-- [CADRE · France et Union européenne · repères juridiques](../21_Ressources/CADRE.md)
+- [ROLES · Ton rôle de modérateurice et ses limites](../00_Methodologie_Generale/ROLES.md)
+- [CADRE · Questions de droit · comment orienter sans trancher](../21_Ressources/CADRE.md)
 - [ORIENTATION · Savoir qui contacter](../21_Ressources/ORIENTATION.md)
-- [TPL-001 · Fiche d’investigation](../17_Modeles_documentaires/TPL-001.md)
+- [TPL-001 · Fiche de revue de modération](../17_Modeles_documentaires/TPL-001.md)

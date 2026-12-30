@@ -2,7 +2,11 @@
 
 # Les deux sessions
 
-**EVOL-020** · Fiction · Cas fictifs résolus · 1.1.0 · 22 décembre 2026
+**EVOL-020** · Fiction · Cas fictifs résolus · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**Point de départ en modération** · Le compte signale une intrusion. Que peux-tu protéger ?
 
 **Cas évolutif fictif** · Trois moments, trois décisions.
 
@@ -27,6 +31,8 @@ Les messages ont tous été émis par une intégration autorisée devenue indés
 **Écueil à contrôler** · Attribuer les messages à la session la plus proche dans le temps.
 
 **Pourquoi réexaminer** · Une action différée peut avoir été préparée bien avant la session apparente. Distinguer création et exécution.
+
+**Au prochain changement** · Confie la récupération du compte au support. Demande si les envois continuent après son intervention. Ne demande ni code ni mot de passe.
 
 ## Consulter également
 

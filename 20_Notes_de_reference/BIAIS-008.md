@@ -2,7 +2,9 @@
 
 # Biais géographique
 
-**BIAIS-008** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
+**BIAIS-008** · Méthode · Notes de référence · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 **Erreur** · Opposer deux mesures qui concernent des fonctions différentes.
 
@@ -11,6 +13,8 @@
 **Correction** · Limiter la conclusion au réseau observé et distinguer portée supposée et prouvée.
 
 **Contrôle à la prochaine lecture** · Si la conclusion couvre plus de lieux que les sources, resserrer le périmètre.
+
+**Seconde lecture** · Que doit pouvoir vérifier lae modérateurice qui prend la suite ? Si une référence disparaît, signale la limite de vérification. La copie d’un contenu sensible dans le compte rendu créerait une exposition supplémentaire.
 
 ## Consulter également
 

@@ -2,7 +2,11 @@
 
 # Adapter le message à la personne destinataire
 
-**DIALOGUE** · Méthode · Rapports et communication · 1.1.0 · 22 décembre 2026
+**DIALOGUE** · Méthode · Rapports et communication · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+Avant de répondre, relis le message du point de vue de la personne concernée. Comprendra-t-elle ce que tu as pu faire, les limites de la mesure et comment la faire revoir ?
 
 - **Personne concernée** · « Quel moyen de réponse vous convient ? Vous pouvez demander une orientation sans montrer le contenu. » Éviter les questions qui lui font justifier ses choix privés.
 - **Témoin** · « Avez-vous constaté cet élément vous-même ou vous a-t-il été rapporté ? Une référence textuelle suffit. » Ne pas demander une copie du média.
@@ -17,4 +21,4 @@
 
 - [TPL-003 · Signalement spécialisé](../17_Modeles_documentaires/TPL-003.md)
 - [TPL-017 · Relève](../17_Modeles_documentaires/TPL-017.md)
-- [ROLES · Ce que permet chaque rôle](../00_Methodologie_Generale/ROLES.md)
+- [ROLES · Ton rôle de modérateurice et ses limites](../00_Methodologie_Generale/ROLES.md)

@@ -2,7 +2,9 @@
 
 # FTC · Consumer Sentinel 2024
 
-**CASE-019** · Source · Études documentées · 1.1.0 · 22 décembre 2026
+**CASE-019** · Source · Études documentées · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 mars 2025 · B · Publication institutionnelle
 
@@ -14,7 +16,11 @@ Le recueil 2024 de la FTC distingue notamment le nombre de signalements et les p
 
 Avant de comparer deux pourcentages, repérer la population incluse. Une déclaration enregistrée ne représente pas nécessairement un incident distinct confirmé.
 
-## Application à un autre dossier
+## Ce que tu peux en tirer comme modérateurice
+
+Quelle décision attends-tu d’une alerte ? Transforme le signal en question de modération. Faut-il renforcer la revue des messages qui réclament un code ?
+
+## Exemple de transposition
 
 Une bonne question de renseignement relie une décision, un délai et une personne responsable.
 
@@ -23,4 +29,4 @@ Une bonne question de renseignement relie une décision, un délai et une person
 ## Consulter également
 
 - [CRS-009 · Formuler un besoin de renseignement](../04_Cyber_Threat_Intelligence/CRS-009.md)
-- [CRS-012 · Rédiger une note de décision](../04_Cyber_Threat_Intelligence/CRS-012.md)
+- [CRS-012 · Soumettre une décision à la coordination](../04_Cyber_Threat_Intelligence/CRS-012.md)

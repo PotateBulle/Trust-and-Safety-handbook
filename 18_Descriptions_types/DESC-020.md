@@ -2,13 +2,17 @@
 
 # Message à adapter · Comparer deux risques
 
-**DESC-020** · Rédaction · Renseignement sur les menaces · 1.1.0 · 22 décembre 2026
+**DESC-020** · Rédaction · Renseignement sur les menaces · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 > Nous avons traité en priorité la demande dont le retard présentait le risque le plus élevé.
 
 **Avant envoi** · Vérifier la personne destinataire, la sûreté du canal et ce que le service peut réellement assurer.
 
 **Éviter** · Additionner une fréquence et une durée comme si les unités étaient identiques.
+
+**Pour adapter ce message** · Fais remonter sans attendre un risque immédiat. Pour départager deux autres dossiers, précise quelle exposition continue pendant l’attente.
 
 ## Consulter également
 

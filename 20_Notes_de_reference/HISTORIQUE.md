@@ -2,7 +2,11 @@
 
 # Journal documentaire et règle de révision
 
-**HISTORIQUE** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
+**HISTORIQUE** · Méthode · Notes de référence · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**30 décembre 2026 · 1.2.0** · Relecture de chaque famille de fiches du point de vue de la modération. Les analyses spécialisées sont des repères pour dialoguer avec les services compétents.
 
 **22 décembre 2026 · 1.1.0** · Douze nouvelles situations résolues, révision en français inclusif, harmonisation des espaces et navigation adaptée aux téléphones. Les identifiants existants restent inchangés.
 
@@ -24,4 +28,4 @@ Date de contrôle · Référence et version · Recommandation précédente · Fo
 ## Consulter également
 
 - [ORIENTATION · Savoir qui contacter](../21_Ressources/ORIENTATION.md)
-- [LECTURE · Comment lire le manuel](../00_Methodologie_Generale/LECTURE.md)
+- [LECTURE · Lire le manuel en tant que modérateurice](../00_Methodologie_Generale/LECTURE.md)

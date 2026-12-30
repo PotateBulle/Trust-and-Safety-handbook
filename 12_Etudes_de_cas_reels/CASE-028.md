@@ -2,7 +2,9 @@
 
 # FTC · Messages éphémères de Snapchat
 
-**CASE-028** · Source · Études documentées · 1.1.0 · 22 décembre 2026
+**CASE-028** · Source · Études documentées · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 mai 2014 · B · Publication institutionnelle
 
@@ -14,7 +16,11 @@ En 2014, la FTC a annoncé un accord portant notamment sur les promesses de disp
 
 Comparer la promesse affichée avec le périmètre que le service contrôle. Une disparition de l’interface ne démontre pas la disparition de toutes les copies. Le communiqué ne décrit pas le service actuel.
 
-## Application à un autre dossier
+## Ce que tu peux en tirer comme modérateurice
+
+S’agit-il d’une nouvelle publication ? Compare les références disponibles. Sépare une copie publiée à nouveau, un aperçu résiduel et la simple mention d’un lien.
+
+## Exemple de transposition
 
 Un retrait est spécifique à un emplacement et à un moment.
 

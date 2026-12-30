@@ -2,7 +2,11 @@
 
 # La cellule rare
 
-**EVOL-019** · Fiction · Cas fictifs résolus · 1.1.0 · 22 décembre 2026
+**EVOL-019** · Fiction · Cas fictifs résolus · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**Point de départ en modération** · Que dois-tu vraiment noter ?
 
 **Cas évolutif fictif** · Trois moments, trois décisions.
 
@@ -27,6 +31,8 @@ Un article local rend la période elle-même distinctive.
 **Écueil à contrôler** · Confondre pseudonymisation et anonymisation.
 
 **Pourquoi réexaminer** · Une cellule supprimée peut être recalculée par soustraction des autres effectifs. Vérifier le tableau dans son ensemble.
+
+**Au prochain changement** · Si l’outil impose un champ sensible injustifié, demande une alternative à la personne référente pour les données.
 
 ## Consulter également
 

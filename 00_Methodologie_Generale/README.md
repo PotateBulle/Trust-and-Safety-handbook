@@ -2,10 +2,14 @@
 
 # Méthodologie
 
+**- [Update 30 Décembre 2026]**
+
+Commence par le risque actuel et tes droits dans l’espace concerné. Repère qui peut agir si la situation dépasse tes permissions.
+
 - [FIABILITE · Qualifier chaque phrase et chaque source](FIABILITE.md)
-- [LECTURE · Comment lire le manuel](LECTURE.md)
+- [LECTURE · Lire le manuel en tant que modérateurice](LECTURE.md)
 - [REGLES · Règles fictives des cas résolus](REGLES.md)
 - [RISQUES · Gravité, urgence, confiance et exposition](RISQUES.md)
-- [ROLES · Ce que permet chaque rôle](ROLES.md)
+- [ROLES · Ton rôle de modérateurice et ses limites](ROLES.md)
 - [SITUATIONS · Index par situation](SITUATIONS.md)
-- [TERRAIN · Face à une situation réelle](TERRAIN.md)
+- [TERRAIN · Ton premier geste face à un signalement](TERRAIN.md)

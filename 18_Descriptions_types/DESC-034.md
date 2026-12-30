@@ -2,13 +2,17 @@
 
 # Message à adapter · Qualifier une menace de diffusion intime
 
-**DESC-034** · Rédaction · NCII et IBSA · 1.1.0 · 22 décembre 2026
+**DESC-034** · Rédaction · NCII et IBSA · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 > Vous n’avez rien à me montrer. Ne payez pas et ne répondez plus à cette personne. Je peux vous indiquer où signaler la menace.
 
 **Avant envoi** · Vérifier la personne destinataire, la sûreté du canal et ce que le service peut réellement assurer.
 
 **Éviter** · Exiger une diffusion prouvée avant de proposer de l’aide.
+
+**Pour adapter ce message** · Oriente vers le canal spécialisé sans attendre de preuve visuelle. Distingue la menace rapportée d’une diffusion constatée.
 
 ## Consulter également
 

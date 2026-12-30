@@ -2,7 +2,11 @@
 
 # Qualifier chaque phrase et chaque source
 
-**FIABILITE** · Méthode · Méthodologie · 1.1.0 · 22 décembre 2026
+**FIABILITE** · Méthode · Méthodologie · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+Relis ta note comme si tu reprenais le dossier d’un·e autre modérateurice. Peux-tu distinguer ce qu’iel a observé de ce qu’on lui a rapporté ?
 
 ## Sept statuts pour une note rigoureuse
 
@@ -24,13 +28,13 @@ Ces lettres classent la provenance. Elles ne départagent pas à elles seules de
 
 ## Registre d’intégrité
 
-Pour une pièce autorisée, noter l’identifiant, l’origine, la date avec décalage horaire, la personne responsable, le support, le mode de copie et l’empreinte s’il y a lieu. Conserver un lien entre original et dérivé. Inscrire chaque changement de garde. Ne jamais collecter un contenu sensible pour remplir une case.
+Pour une pièce autorisée, noter l’identifiant, l’origine, la date avec décalage horaire, la personne responsable, le support, le mode de copie et l’empreinte s’il y a lieu. Conserver un lien entre original et dérivé. Inscrire chaque changement. Ne jamais collecter un contenu sensible pour remplir une case.
 
 ## Consulter également
 
 - [CRS-006 · Évaluer l’indépendance des sources](../03_OSINT/CRS-006.md)
 - [CRS-011 · Évaluer une attribution](../04_Cyber_Threat_Intelligence/CRS-011.md)
-- [CRS-040 · Vérifier l’intégrité d’une copie](../07_Digital_Forensics/CRS-040.md)
-- [CRS-044 · Documenter une absence de trace](../07_Digital_Forensics/CRS-044.md)
+- [CRS-040 · Interpréter une comparaison de fichiers](../07_Digital_Forensics/CRS-040.md)
+- [CRS-044 · Interpréter une absence de trace](../07_Digital_Forensics/CRS-044.md)
 - [RISQUES · Gravité, urgence, confiance et exposition](../00_Methodologie_Generale/RISQUES.md)
 - [BIBLIO · Repères de lecture et méthodes](../21_Ressources/BIBLIO.md)

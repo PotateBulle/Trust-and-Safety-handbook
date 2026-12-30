@@ -2,11 +2,17 @@
 
 # Croiser incident de compte et abus
 
-**MEMO-023** · Méthode · Réponse à incident · 1.1.0 · 22 décembre 2026
+**MEMO-023** · Méthode · Réponse à incident · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**Repère pour ta prochaine revue** · Le compte signale une intrusion. Que peux-tu protéger ?
 
 Une session inhabituelle ne prouve pas l’identité de la personne qui l’utilise.
 
-**Cas limite** · Un·e proche a repris sa messagerie après des envois frauduleux. Les messages antérieurs restent accessibles aux destinataires. Contrôler les sessions et les canaux de récupération, avertir les destinataires par un moyen fiable. Le changement de mot de passe seul ne retire pas les envois passés.
+**Cas limite** · Un·e proche a repris sa messagerie après des envois frauduleux. Les messages antérieurs restent accessibles aux destinataires. Inviter la personne à vérifier ses sessions et ses moyens de récupération avec le support. Convenir avec elle d’un moyen fiable de prévenir les destinataires. Le changement de mot de passe seul ne retire pas les envois passés.
+
+**En modération** · Traite les messages abusifs visibles et préviens les personnes exposées par un canal fiable si ton rôle le permet.
 
 ## Consulter également
 

@@ -2,7 +2,11 @@
 
 # Le cercle privé
 
-**EVOL-016** · Fiction · Cas fictifs résolus · 1.1.0 · 22 décembre 2026
+**EVOL-016** · Fiction · Cas fictifs résolus · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**Point de départ en modération** · Pour quelle diffusion un accord est-il rapporté ?
 
 **Cas évolutif fictif** · Trois moments, trois décisions.
 
@@ -27,6 +31,8 @@ La personne refuse la nouvelle audience.
 **Écueil à contrôler** · Traiter une autorisation limitée comme un accord général.
 
 **Pourquoi réexaminer** · Un accord documenté pour une audience donnée pourrait changer l’analyse de cette audience seulement.
+
+**Au prochain changement** · Si le consentement est contesté, utilise la procédure de protection prévue. Évite toute confrontation entre les personnes.
 
 ## Consulter également
 

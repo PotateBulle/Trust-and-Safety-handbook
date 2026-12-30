@@ -2,7 +2,9 @@
 
 # AFP Factuel · Natation aux Jeux
 
-**CASE-030** · Source · Études documentées · 1.1.0 · 22 décembre 2026
+**CASE-030** · Source · Études documentées · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 21 août 2024 · E · Vérification journalistique
 
@@ -14,7 +16,11 @@ Une séquence présentée comme celle d’un nageur congolais a été replacée 
 
 Vérifier séparément le lieu, l’édition et l’identité sportive rendue publique. Un extrait authentique peut porter une légende erronée. Rectifier sans relayer le commentaire humiliant.
 
-## Application à un autre dossier
+## Ce que tu peux en tirer comme modérateurice
+
+La date change-t-elle le sens de la publication ? Compare la date annoncée et celle du document public déjà cité. Distingue la prise de vue de la mise en ligne.
+
+## Exemple de transposition
 
 La date de capture, la première publication connue et la republication sont trois événements différents.
 

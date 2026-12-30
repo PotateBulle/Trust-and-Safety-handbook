@@ -2,7 +2,11 @@
 
 # Le relais de nuit
 
-**EVOL-014** · Fiction · Cas fictifs résolus · 1.1.0 · 22 décembre 2026
+**EVOL-014** · Fiction · Cas fictifs résolus · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**Point de départ en modération** · Qui reprend le suivi après toi ?
 
 **Cas évolutif fictif** · Trois moments, trois décisions.
 
@@ -27,6 +31,8 @@ Une personne responsable confirme la prise en charge sans préciser le suivi.
 **Écueil à contrôler** · Clore le dossier parce que le message public a disparu.
 
 **Pourquoi réexaminer** · Un relais peut avoir reçu la note sans avoir l’autorité de protéger la personne. Confirmer sa capacité à agir.
+
+**Au prochain changement** · Obtiens une confirmation de reprise. Si elle tarde, contacte la permanence prévue avant que la protection provisoire expire.
 
 ## Consulter également
 

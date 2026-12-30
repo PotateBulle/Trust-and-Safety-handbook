@@ -2,7 +2,11 @@
 
 # Le budget de prévention
 
-**EVOL-008** · Fiction · Cas fictifs résolus · 1.1.0 · 22 décembre 2026
+**EVOL-008** · Fiction · Cas fictifs résolus · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**Point de départ en modération** · Quelle décision attends-tu d’une alerte ?
 
 **Cas évolutif fictif** · Trois moments, trois décisions.
 
@@ -27,6 +31,8 @@ Le temps moyen par demande a aussi doublé.
 **Écueil à contrôler** · Choisir une solution à partir du volume brut des plaintes.
 
 **Pourquoi réexaminer** · Une hausse du nombre de dossiers ne renseigne pas sur leur durée. Mesurer aussi la charge réelle de traitement.
+
+**Au prochain changement** · Demande à la sécurité si le procédé concerne aussi ton espace. Attends un critère observable avant de généraliser une restriction.
 
 ## Consulter également
 

@@ -2,7 +2,9 @@
 
 # eSafety · Montages visant des Australiennes
 
-**CASE-020** · Source · Études documentées · 1.1.0 · 22 décembre 2026
+**CASE-020** · Source · Études documentées · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 26 septembre 2025 · B · Publication institutionnelle
 
@@ -14,7 +16,11 @@ Le régulateur australien indique qu’une juridiction fédérale a prononcé un
 
 Distinguer le retrait d’une publication et la procédure contre la personne qui le diffuse. La réponse à une personne victime ne doit pas dépendre du second calendrier. La sanction relève du droit australien.
 
-## Application à un autre dossier
+## Ce que tu peux en tirer comme modérateurice
+
+Faut-il attendre de savoir si le montage est authentique ? Examine les propos de pression et le ciblage déjà visibles. Tu peux traiter ces comportements indépendamment de l’origine du média.
+
+## Exemple de transposition
 
 Une estimation automatique d’authenticité est un indice dépendant du contexte.
 

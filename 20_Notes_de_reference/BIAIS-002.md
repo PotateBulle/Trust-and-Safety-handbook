@@ -2,7 +2,9 @@
 
 # Erreur de dénominateur
 
-**BIAIS-002** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
+**BIAIS-002** · Méthode · Notes de référence · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 **Erreur** · Compter tout message identique, indépendamment de la demande de la personne destinataire.
 
@@ -11,6 +13,8 @@
 **Correction** · Vérifier si chaque réponse était sollicitée. Écarter ces envois du seuil R3.
 
 **Contrôle à la prochaine lecture** · Si une condition nécessaire manque, indiquer laquelle et ne pas appliquer cette règle.
+
+**Seconde lecture** · Quelle règle peux-tu réellement appliquer ? Si la charte laisse un vide, soumets un exemple à la modération référente. Évite de sanctionner aujourd’hui sur la base d’une règle proposée pour demain.
 
 ## Consulter également
 

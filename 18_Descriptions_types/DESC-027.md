@@ -2,13 +2,17 @@
 
 # Note interne · Dédupliquer une vague d’alertes
 
-**DESC-027** · Rédaction · Investigation des abus · 1.1.0 · 22 décembre 2026
+**DESC-027** · Rédaction · Investigation des abus · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 > Quatre livraisons correspondent à deux publications distinctes. La file de diffusion doit être examinée.
 
 **Avant envoi** · Remplacer les éléments fictifs par les seuls faits vérifiés dans un espace habilité. Distinguer récit et constat.
 
 **Éviter** · Confondre anomalie de diffusion et intention de nuire.
+
+**Pour adapter ce message** · Regroupe les alertes qui désignent exactement le même contenu tout en conservant les nouveaux faits.
 
 ## Consulter également
 

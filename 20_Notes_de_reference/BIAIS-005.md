@@ -2,7 +2,9 @@
 
 # Généralisation abusive
 
-**BIAIS-005** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
+**BIAIS-005** · Méthode · Notes de référence · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 **Erreur** · Transformer une annulation partielle en annulation totale.
 
@@ -11,6 +13,8 @@
 **Correction** · Décrire le créneau exact et laisser la suite indéterminée.
 
 **Contrôle à la prochaine lecture** · Si la question dépasse les éléments disponibles, réduire la portée de la réponse.
+
+**Seconde lecture** · Jusqu’où vérifier une information publique ? Si la suite exige de rejoindre un groupe fermé ou d’identifier la famille d’un compte, arrête la recherche. Indique ce qui reste incertain.
 
 ## Consulter également
 

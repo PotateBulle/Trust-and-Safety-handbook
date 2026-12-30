@@ -2,7 +2,9 @@
 
 # AFP Factuel · Ouragan Milton
 
-**CASE-005** · Source · Études documentées · 1.1.0 · 22 décembre 2026
+**CASE-005** · Source · Études documentées · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 15 octobre 2024 · E · Vérification journalistique
 
@@ -14,7 +16,11 @@ En octobre 2024 une compilation de plusieurs séquences a été associée à Mil
 
 Découper le raisonnement par séquence et regrouper les copies. L’erreur sur une séquence ne tranche pas toutes les autres.
 
-## Application à un autre dossier
+## Ce que tu peux en tirer comme modérateurice
+
+Combien de sources distinctes as-tu ? Repère la publication dont les autres reprennent les mots ou le visuel.
+
+## Exemple de transposition
 
 La crédibilité d’une publication et l’indépendance de son information sont distinctes.
 

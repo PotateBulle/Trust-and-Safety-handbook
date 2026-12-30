@@ -2,13 +2,17 @@
 
 # Note interne · Tenir une chronologie contradictoire
 
-**DESC-051** · Rédaction · Investigation numérique · 1.1.0 · 22 décembre 2026
+**DESC-051** · Rédaction · Investigation numérique · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 > Les intervalles d’incertitude se recouvrent. L’ordre des événements reste indéterminé.
 
 **Avant envoi** · Remplacer les éléments fictifs par les seuls faits vérifiés dans un espace habilité. Distinguer récit et constat.
 
 **Éviter** · Lire une date de réception comme une date de création.
+
+**Pour adapter ce message** · Conserve le fuseau et l’heure affichés. Distingue publication, réception du signalement et intervention.
 
 ## Consulter également
 

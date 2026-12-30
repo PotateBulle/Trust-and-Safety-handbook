@@ -2,7 +2,9 @@
 
 # Meta · Réseaux coordonnés de décembre 2020
 
-**CASE-006** · Source · Études documentées · 1.1.0 · 22 décembre 2026
+**CASE-006** · Source · Études documentées · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 15 décembre 2020 · D · Retour de l’opérateur
 
@@ -14,7 +16,11 @@ Meta déclare avoir retiré trois réseaux distincts liés à la France et à la
 
 La motivation déclarée porte sur des comportements trompeurs. Une personne extérieure ne dispose pas forcément des signaux internes qui ont fondé la décision.
 
-## Application à un autre dossier
+## Ce que tu peux en tirer comme modérateurice
+
+La vague justifie-t-elle une mesure collective ? Compare la chronologie et les consignes visibles. Vérifie la conduite de chaque compte avant toute sanction.
+
+## Exemple de transposition
 
 Un comportement simultané peut être causé par une même actualité.
 

@@ -2,7 +2,9 @@
 
 # Confusion de dates de référence
 
-**BIAIS-020** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
+**BIAIS-020** · Méthode · Notes de référence · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 **Erreur** · Choisir un service sur le seul âge actuel.
 
@@ -11,6 +13,8 @@
 **Correction** · Raisonner sur l’âge à la capture, sans rechercher le fichier.
 
 **Contrôle à la prochaine lecture** · Si la prise de vue est antérieure aux 18 ans, indiquer Take It Down à la personne sans demander le fichier.
+
+**Seconde lecture** · Comment aider sans recevoir de média ? Si une personne mineure peut être concernée, utilise immédiatement le canal de protection prévu. Ne cherche pas à vérifier l’âge sur l’image.
 
 ## Consulter également
 

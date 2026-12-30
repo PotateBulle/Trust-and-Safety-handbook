@@ -2,6 +2,10 @@
 
 # Arbres de décision
 
+**- [Update 30 Décembre 2026]**
+
+Parcours les critères à partir du signalement. Une réponse incertaine doit rester incertaine dans ta note.
+
 - [DEC-001 · Qualifier une menace de diffusion intime](DEC-001.md)
 - [DEC-002 · Séparer les différents consentements](DEC-002.md)
 - [DEC-003 · Réagir à un montage et à une pression](DEC-003.md)

@@ -2,7 +2,9 @@
 
 # Conseil de surveillance · Adresse privée
 
-**CASE-002** · Source · Études documentées · 1.1.0 · 22 décembre 2026
+**CASE-002** · Source · Études documentées · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 8 février 2022 · D · Décision ou avis de gouvernance
 
@@ -14,7 +16,11 @@ Dans son avis sur les résidences privées, le Conseil a recommandé à Meta de 
 
 Ne pas confondre accessibilité d’une information et innocuité de sa rediffusion. Un avis consultatif ne prouve pas l’adoption de chaque recommandation.
 
-## Application à un autre dossier
+## Ce que tu peux en tirer comme modérateurice
+
+Faut-il revenir sur la mesure ? Reprends le motif initial, puis cherche ce que le recours change dans les faits.
+
+## Exemple de transposition
 
 Une notification utile indique la publication concernée, la règle, l’effet de la mesure et le moyen de la contester.
 

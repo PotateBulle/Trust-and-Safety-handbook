@@ -2,7 +2,11 @@
 
 # Le formulaire introuvable
 
-**EVOL-007** · Fiction · Cas fictifs résolus · 1.1.0 · 22 décembre 2026
+**EVOL-007** · Fiction · Cas fictifs résolus · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**Point de départ en modération** · Que doit pouvoir vérifier lae modérateurice qui prend la suite ?
 
 **Cas évolutif fictif** · Trois moments, trois décisions.
 
@@ -27,6 +31,8 @@ Les reçus arrivent avec retard, plusieurs demandes sont doublées.
 **Écueil à contrôler** · Opposer deux mesures qui concernent des fonctions différentes.
 
 **Pourquoi réexaminer** · Une page disponible peut masquer une fonction en panne. Tester la même opération que la personne qui a signalé le problème.
+
+**Au prochain changement** · Si une référence disparaît, signale la limite de vérification. La copie d’un contenu sensible dans le compte rendu créerait une exposition supplémentaire.
 
 ## Consulter également
 

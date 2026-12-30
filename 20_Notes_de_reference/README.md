@@ -2,6 +2,10 @@
 
 # Notes de référence
 
+**- [Update 30 Décembre 2026]**
+
+Reviens sur une décision avec du recul. Demande ce qui aurait pu modifier ton appréciation.
+
 - [BIAIS-001 · Biais lexical](BIAIS-001.md)
 - [BIAIS-002 · Erreur de dénominateur](BIAIS-002.md)
 - [BIAIS-003 · Ancrage initial](BIAIS-003.md)
@@ -39,7 +43,7 @@
 - [MEMO-009 · Formuler un besoin de renseignement](MEMO-009.md)
 - [MEMO-010 · Comparer deux risques](MEMO-010.md)
 - [MEMO-011 · Évaluer une attribution](MEMO-011.md)
-- [MEMO-012 · Rédiger une note de décision](MEMO-012.md)
+- [MEMO-012 · Soumettre une décision à la coordination](MEMO-012.md)
 - [MEMO-013 · Distinguer parodie et usurpation](MEMO-013.md)
 - [MEMO-014 · Dédupliquer une vague d’alertes](MEMO-014.md)
 - [MEMO-015 · Tester une hypothèse de coordination](MEMO-015.md)
@@ -49,10 +53,10 @@
 - [MEMO-019 · Réagir à un montage et à une pression](MEMO-019.md)
 - [MEMO-020 · Orienter sans collecter de média](MEMO-020.md)
 - [MEMO-021 · Minimiser un dossier d’incident](MEMO-021.md)
-- [MEMO-022 · Planifier la fin de conservation](MEMO-022.md)
+- [MEMO-022 · Faire revoir la conservation des notes](MEMO-022.md)
 - [MEMO-023 · Croiser incident de compte et abus](MEMO-023.md)
 - [MEMO-024 · Défendre ses conclusions et publier prudemment](MEMO-024.md)
-- [MEMO-025 · Définir un mandat limité](MEMO-025.md)
+- [MEMO-025 · Délimiter ton intervention de modération](MEMO-025.md)
 - [MEMO-026 · Tenir une chronologie contradictoire](MEMO-026.md)
 - [MEMO-027 · Examiner une pièce contestée](MEMO-027.md)
 - [MEMO-028 · Décider quand arrêter](MEMO-028.md)
@@ -67,14 +71,14 @@
 - [MEMO-037 · Demande de paiement pour un retrait](MEMO-037.md)
 - [MEMO-038 · Limiter l’exposition secondaire](MEMO-038.md)
 - [MEMO-039 · Traiter un recours clos automatiquement](MEMO-039.md)
-- [MEMO-040 · Vérifier l’intégrité d’une copie](MEMO-040.md)
-- [MEMO-041 · Lire une capture mémoire](MEMO-041.md)
-- [MEMO-042 · Qualifier un flux réseau](MEMO-042.md)
-- [MEMO-043 · Lire une identité de session](MEMO-043.md)
-- [MEMO-044 · Documenter une absence de trace](MEMO-044.md)
-- [MEMO-045 · Contenir une exposition sans détruire les traces](MEMO-045.md)
-- [MEMO-046 · Confirmer le retour à la normale](MEMO-046.md)
-- [MEMO-047 · Repérer une violation de données personnelles](MEMO-047.md)
+- [MEMO-040 · Interpréter une comparaison de fichiers](MEMO-040.md)
+- [MEMO-041 · Comprendre un compte rendu de capture mémoire](MEMO-041.md)
+- [MEMO-042 · Interpréter un relevé de trafic](MEMO-042.md)
+- [MEMO-043 · Distinguer compte et identité](MEMO-043.md)
+- [MEMO-044 · Interpréter une absence de trace](MEMO-044.md)
+- [MEMO-045 · Limiter l’exposition et alerter le service compétent](MEMO-045.md)
+- [MEMO-046 · Vérifier la reprise du point de vue des personnes](MEMO-046.md)
+- [MEMO-047 · Signaler une possible exposition de données](MEMO-047.md)
 - [MEMO-048 · Écrire une observation contestable et vérifiable](MEMO-048.md)
 - [MEMO-049 · Rectifier une conclusion diffusée](MEMO-049.md)
 - [MEMO-050 · Préparer une relève utile](MEMO-050.md)

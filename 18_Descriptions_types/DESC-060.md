@@ -2,13 +2,17 @@
 
 # Message à adapter · Qualifier un signalement de cumtribute
 
-**DESC-060** · Rédaction · NCII et IBSA · 1.1.0 · 22 décembre 2026
+**DESC-060** · Rédaction · NCII et IBSA · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 > Si vous recevez ces détournements directement, vous pouvez bloquer les envois et utiliser le signalement spécialisé sans les retransmettre.
 
 **Avant envoi** · Vérifier la personne destinataire, la sûreté du canal et ce que le service peut réellement assurer.
 
 **Éviter** · Classer un texte sur un seul mot.
+
+**Pour adapter ce message** · Fais examiner la référence déjà disponible selon la procédure sensible. N’envoie pas le contenu à des collègues par messagerie ordinaire.
 
 ## Consulter également
 

@@ -2,13 +2,17 @@
 
 # Message à adapter · Préparer une relève utile
 
-**DESC-100** · Rédaction · Rapports et communication · 1.1.0 · 22 décembre 2026
+**DESC-100** · Rédaction · Rapports et communication · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 > Pouvez-vous confirmer qui reprend ce dossier et quand le prochain point aura lieu ?
 
 **Avant envoi** · Vérifier la personne destinataire, la sûreté du canal et ce que le service peut réellement assurer.
 
 **Éviter** · Assimiler livraison et prise en charge.
+
+**Pour adapter ce message** · Confirme qu’iel a repris le dossier. Si personne ne répond, active le relais prévu pour la permanence.
 
 ## Consulter également
 

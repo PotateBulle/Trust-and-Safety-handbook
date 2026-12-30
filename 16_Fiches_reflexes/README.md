@@ -2,6 +2,10 @@
 
 # Fiches réflexes
 
+**- [Update 30 Décembre 2026]**
+
+Utilise ces fiches pendant la revue. Vérifie la règle locale avant de retenir la formulation proposée.
+
 - [REF-001 · Qualifier une menace de diffusion intime](REF-001.md)
 - [REF-002 · Séparer les différents consentements](REF-002.md)
 - [REF-003 · Réagir à un montage et à une pression](REF-003.md)
@@ -29,6 +33,6 @@
 - [REF-025 · Minimiser un dossier d’incident](REF-025.md)
 - [REF-026 · Défendre ses conclusions et publier prudemment](REF-026.md)
 - [REF-027 · Décider quand arrêter](REF-027.md)
-- [REF-028 · Contenir une exposition sans détruire les traces](REF-028.md)
-- [REF-029 · Repérer une violation de données personnelles](REF-029.md)
+- [REF-028 · Limiter l’exposition et alerter le service compétent](REF-028.md)
+- [REF-029 · Signaler une possible exposition de données](REF-029.md)
 - [REF-030 · Accueillir une parole sans mener un interrogatoire](REF-030.md)

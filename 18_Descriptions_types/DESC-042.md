@@ -2,13 +2,17 @@
 
 # Message à adapter · Minimiser un dossier d’incident
 
-**DESC-042** · Rédaction · Protection des données · 1.1.0 · 22 décembre 2026
+**DESC-042** · Rédaction · Protection des données · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 > Les catégories les moins fréquentes sont regroupées pour préserver la confidentialité des personnes.
 
 **Avant envoi** · Vérifier la personne destinataire, la sûreté du canal et ce que le service peut réellement assurer.
 
 **Éviter** · Confondre pseudonymisation et anonymisation.
+
+**Pour adapter ce message** · Si l’outil impose un champ sensible injustifié, demande une alternative à la personne référente pour les données.
 
 ## Consulter également
 

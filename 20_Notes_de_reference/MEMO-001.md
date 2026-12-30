@@ -2,11 +2,17 @@
 
 # Lire un signalement sans conclure trop vite
 
-**MEMO-001** · Méthode · Modération et recours · 1.1.0 · 22 décembre 2026
+**MEMO-001** · Méthode · Modération et recours · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**Repère pour ta prochaine revue** · Que reproche-t-on au message ?
 
 Un signalement contient une affirmation à vérifier.
 
 **Cas limite** · Une personne qui joue signale la phrase « tu vas le regretter ». La conversation porte sur un échange de cartes. La menace est ambiguë. Garder la phrase dans son contexte ludique sans attribuer d’intention. Une mention d’agression imminente avec un lieu précis imposerait de passer à la protection urgente.
+
+**En modération** · Lis le passage signalé avec ce qui le précède. Note séparément le propos observable et ce que la personne en dit.
 
 ## Consulter également
 

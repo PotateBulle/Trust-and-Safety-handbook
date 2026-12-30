@@ -1,16 +1,29 @@
 # Index du manuel
 
+**- [Update 30 Décembre 2026]**
+
+## Depuis la file de modération
+
+- [Ton premier geste face à un signalement](00_Methodologie_Generale/TERRAIN.md)
+- [Ton rôle de modérateurice et ses limites](00_Methodologie_Generale/ROLES.md)
+- [Index par situation](00_Methodologie_Generale/SITUATIONS.md)
+- [Fiche de revue de modération](17_Modeles_documentaires/TPL-001.md)
+- [Demande de vérification à la sécurité](17_Modeles_documentaires/TPL-014.md)
+- [Relève](17_Modeles_documentaires/TPL-017.md)
+- [Questions de droit · comment orienter sans trancher](21_Ressources/CADRE.md)
+- [Savoir qui contacter](21_Ressources/ORIENTATION.md)
+
 [Accueil](README.md) · [SITUATIONS · Index par situation](00_Methodologie_Generale/SITUATIONS.md)
 
 ## Méthodologie
 
 - [FIABILITE · Qualifier chaque phrase et chaque source](00_Methodologie_Generale/FIABILITE.md)
-- [LECTURE · Comment lire le manuel](00_Methodologie_Generale/LECTURE.md)
+- [LECTURE · Lire le manuel en tant que modérateurice](00_Methodologie_Generale/LECTURE.md)
 - [REGLES · Règles fictives des cas résolus](00_Methodologie_Generale/REGLES.md)
 - [RISQUES · Gravité, urgence, confiance et exposition](00_Methodologie_Generale/RISQUES.md)
-- [ROLES · Ce que permet chaque rôle](00_Methodologie_Generale/ROLES.md)
+- [ROLES · Ton rôle de modérateurice et ses limites](00_Methodologie_Generale/ROLES.md)
 - [SITUATIONS · Index par situation](00_Methodologie_Generale/SITUATIONS.md)
-- [TERRAIN · Face à une situation réelle](00_Methodologie_Generale/TERRAIN.md)
+- [TERRAIN · Ton premier geste face à un signalement](00_Methodologie_Generale/TERRAIN.md)
 
 ## Modération et recours
 
@@ -21,7 +34,7 @@
 
 ## Investigation numérique
 
-- [CRS-025 · Définir un mandat limité](02_Digital_Investigation/CRS-025.md)
+- [CRS-025 · Délimiter ton intervention de modération](02_Digital_Investigation/CRS-025.md)
 - [CRS-026 · Tenir une chronologie contradictoire](02_Digital_Investigation/CRS-026.md)
 - [CRS-027 · Examiner une pièce contestée](02_Digital_Investigation/CRS-027.md)
 - [CRS-028 · Décider quand arrêter](02_Digital_Investigation/CRS-028.md)
@@ -38,7 +51,7 @@
 - [CRS-009 · Formuler un besoin de renseignement](04_Cyber_Threat_Intelligence/CRS-009.md)
 - [CRS-010 · Comparer deux risques](04_Cyber_Threat_Intelligence/CRS-010.md)
 - [CRS-011 · Évaluer une attribution](04_Cyber_Threat_Intelligence/CRS-011.md)
-- [CRS-012 · Rédiger une note de décision](04_Cyber_Threat_Intelligence/CRS-012.md)
+- [CRS-012 · Soumettre une décision à la coordination](04_Cyber_Threat_Intelligence/CRS-012.md)
 
 ## Investigation des abus
 
@@ -67,23 +80,23 @@
 
 ## Analyse forensique
 
-- [CRS-040 · Vérifier l’intégrité d’une copie](07_Digital_Forensics/CRS-040.md)
-- [CRS-041 · Lire une capture mémoire](07_Digital_Forensics/CRS-041.md)
-- [CRS-042 · Qualifier un flux réseau](07_Digital_Forensics/CRS-042.md)
-- [CRS-043 · Lire une identité de session](07_Digital_Forensics/CRS-043.md)
-- [CRS-044 · Documenter une absence de trace](07_Digital_Forensics/CRS-044.md)
+- [CRS-040 · Interpréter une comparaison de fichiers](07_Digital_Forensics/CRS-040.md)
+- [CRS-041 · Comprendre un compte rendu de capture mémoire](07_Digital_Forensics/CRS-041.md)
+- [CRS-042 · Interpréter un relevé de trafic](07_Digital_Forensics/CRS-042.md)
+- [CRS-043 · Distinguer compte et identité](07_Digital_Forensics/CRS-043.md)
+- [CRS-044 · Interpréter une absence de trace](07_Digital_Forensics/CRS-044.md)
 
 ## Réponse à incident
 
 - [CRS-023 · Croiser incident de compte et abus](08_Incident_Response/CRS-023.md)
-- [CRS-045 · Contenir une exposition sans détruire les traces](08_Incident_Response/CRS-045.md)
-- [CRS-046 · Confirmer le retour à la normale](08_Incident_Response/CRS-046.md)
+- [CRS-045 · Limiter l’exposition et alerter le service compétent](08_Incident_Response/CRS-045.md)
+- [CRS-046 · Vérifier la reprise du point de vue des personnes](08_Incident_Response/CRS-046.md)
 
 ## Protection des données
 
 - [CRS-021 · Minimiser un dossier d’incident](09_Privacy_Data_Protection/CRS-021.md)
-- [CRS-022 · Planifier la fin de conservation](09_Privacy_Data_Protection/CRS-022.md)
-- [CRS-047 · Repérer une violation de données personnelles](09_Privacy_Data_Protection/CRS-047.md)
+- [CRS-022 · Faire revoir la conservation des notes](09_Privacy_Data_Protection/CRS-022.md)
+- [CRS-047 · Signaler une possible exposition de données](09_Privacy_Data_Protection/CRS-047.md)
 
 ## Rapports et communication
 
@@ -340,8 +353,8 @@
 - [CAT-025 · Minimiser un dossier d’incident](14_Conduites_a_tenir/CAT-025.md)
 - [CAT-026 · Défendre ses conclusions et publier prudemment](14_Conduites_a_tenir/CAT-026.md)
 - [CAT-027 · Décider quand arrêter](14_Conduites_a_tenir/CAT-027.md)
-- [CAT-028 · Contenir une exposition sans détruire les traces](14_Conduites_a_tenir/CAT-028.md)
-- [CAT-029 · Repérer une violation de données personnelles](14_Conduites_a_tenir/CAT-029.md)
+- [CAT-028 · Limiter l’exposition et alerter le service compétent](14_Conduites_a_tenir/CAT-028.md)
+- [CAT-029 · Signaler une possible exposition de données](14_Conduites_a_tenir/CAT-029.md)
 - [CAT-030 · Accueillir une parole sans mener un interrogatoire](14_Conduites_a_tenir/CAT-030.md)
 - [CAT-031 · Rédiger une règle applicable](14_Conduites_a_tenir/CAT-031.md)
 - [CAT-032 · Mesurer la qualité des décisions](14_Conduites_a_tenir/CAT-032.md)
@@ -350,9 +363,9 @@
 - [CAT-035 · Produire une synthèse vérifiable](14_Conduites_a_tenir/CAT-035.md)
 - [CAT-036 · Formuler un besoin de renseignement](14_Conduites_a_tenir/CAT-036.md)
 - [CAT-037 · Comparer deux risques](14_Conduites_a_tenir/CAT-037.md)
-- [CAT-038 · Rédiger une note de décision](14_Conduites_a_tenir/CAT-038.md)
-- [CAT-039 · Planifier la fin de conservation](14_Conduites_a_tenir/CAT-039.md)
-- [CAT-040 · Définir un mandat limité](14_Conduites_a_tenir/CAT-040.md)
+- [CAT-038 · Soumettre une décision à la coordination](14_Conduites_a_tenir/CAT-038.md)
+- [CAT-039 · Faire revoir la conservation des notes](14_Conduites_a_tenir/CAT-039.md)
+- [CAT-040 · Délimiter ton intervention de modération](14_Conduites_a_tenir/CAT-040.md)
 
 ## Arbres de décision
 
@@ -406,27 +419,27 @@
 - [REF-025 · Minimiser un dossier d’incident](16_Fiches_reflexes/REF-025.md)
 - [REF-026 · Défendre ses conclusions et publier prudemment](16_Fiches_reflexes/REF-026.md)
 - [REF-027 · Décider quand arrêter](16_Fiches_reflexes/REF-027.md)
-- [REF-028 · Contenir une exposition sans détruire les traces](16_Fiches_reflexes/REF-028.md)
-- [REF-029 · Repérer une violation de données personnelles](16_Fiches_reflexes/REF-029.md)
+- [REF-028 · Limiter l’exposition et alerter le service compétent](16_Fiches_reflexes/REF-028.md)
+- [REF-029 · Signaler une possible exposition de données](16_Fiches_reflexes/REF-029.md)
 - [REF-030 · Accueillir une parole sans mener un interrogatoire](16_Fiches_reflexes/REF-030.md)
 
 ## Modèles de documents
 
-- [TPL-001 · Fiche d’investigation](17_Modeles_documentaires/TPL-001.md)
+- [TPL-001 · Fiche de revue de modération](17_Modeles_documentaires/TPL-001.md)
 - [TPL-002 · Fiche d’incident](17_Modeles_documentaires/TPL-002.md)
 - [TPL-003 · Signalement spécialisé](17_Modeles_documentaires/TPL-003.md)
 - [TPL-004 · Observation factuelle](17_Modeles_documentaires/TPL-004.md)
 - [TPL-005 · Chronologie](17_Modeles_documentaires/TPL-005.md)
-- [TPL-006 · Qualification](17_Modeles_documentaires/TPL-006.md)
+- [TPL-006 · Motif au regard de la charte](17_Modeles_documentaires/TPL-006.md)
 - [TPL-007 · Gravité](17_Modeles_documentaires/TPL-007.md)
 - [TPL-008 · Confiance](17_Modeles_documentaires/TPL-008.md)
 - [TPL-009 · Registre des risques](17_Modeles_documentaires/TPL-009.md)
 - [TPL-010 · Journal des décisions](17_Modeles_documentaires/TPL-010.md)
-- [TPL-011 · Rapport d’investigation](17_Modeles_documentaires/TPL-011.md)
+- [TPL-011 · Synthèse de modération](17_Modeles_documentaires/TPL-011.md)
 - [TPL-012 · Diffusion restreinte](17_Modeles_documentaires/TPL-012.md)
-- [TPL-013 · Diffusion publique](17_Modeles_documentaires/TPL-013.md)
-- [TPL-014 · Note de renseignement CTI](17_Modeles_documentaires/TPL-014.md)
-- [TPL-015 · Compte rendu DFIR](17_Modeles_documentaires/TPL-015.md)
+- [TPL-013 · Projet de communication à faire valider](17_Modeles_documentaires/TPL-013.md)
+- [TPL-014 · Demande de vérification à la sécurité](17_Modeles_documentaires/TPL-014.md)
+- [TPL-015 · Retour technique et décision de modération](17_Modeles_documentaires/TPL-015.md)
 - [TPL-016 · Demande de réexamen](17_Modeles_documentaires/TPL-016.md)
 - [TPL-017 · Relève](17_Modeles_documentaires/TPL-017.md)
 - [TPL-018 · Clôture](17_Modeles_documentaires/TPL-018.md)
@@ -455,8 +468,8 @@
 - [DESC-020 · Message à adapter · Comparer deux risques](18_Descriptions_types/DESC-020.md)
 - [DESC-021 · Note interne · Évaluer une attribution](18_Descriptions_types/DESC-021.md)
 - [DESC-022 · Message à adapter · Évaluer une attribution](18_Descriptions_types/DESC-022.md)
-- [DESC-023 · Note interne · Rédiger une note de décision](18_Descriptions_types/DESC-023.md)
-- [DESC-024 · Message à adapter · Rédiger une note de décision](18_Descriptions_types/DESC-024.md)
+- [DESC-023 · Note interne · Soumettre une décision à la coordination](18_Descriptions_types/DESC-023.md)
+- [DESC-024 · Message à adapter · Soumettre une décision à la coordination](18_Descriptions_types/DESC-024.md)
 - [DESC-025 · Note interne · Distinguer parodie et usurpation](18_Descriptions_types/DESC-025.md)
 - [DESC-026 · Message à adapter · Distinguer parodie et usurpation](18_Descriptions_types/DESC-026.md)
 - [DESC-027 · Note interne · Dédupliquer une vague d’alertes](18_Descriptions_types/DESC-027.md)
@@ -475,14 +488,14 @@
 - [DESC-040 · Message à adapter · Orienter sans collecter de média](18_Descriptions_types/DESC-040.md)
 - [DESC-041 · Note interne · Minimiser un dossier d’incident](18_Descriptions_types/DESC-041.md)
 - [DESC-042 · Message à adapter · Minimiser un dossier d’incident](18_Descriptions_types/DESC-042.md)
-- [DESC-043 · Note interne · Planifier la fin de conservation](18_Descriptions_types/DESC-043.md)
-- [DESC-044 · Message à adapter · Planifier la fin de conservation](18_Descriptions_types/DESC-044.md)
+- [DESC-043 · Note interne · Faire revoir la conservation des notes](18_Descriptions_types/DESC-043.md)
+- [DESC-044 · Message à adapter · Faire revoir la conservation des notes](18_Descriptions_types/DESC-044.md)
 - [DESC-045 · Note interne · Croiser incident de compte et abus](18_Descriptions_types/DESC-045.md)
 - [DESC-046 · Message à adapter · Croiser incident de compte et abus](18_Descriptions_types/DESC-046.md)
 - [DESC-047 · Note interne · Défendre ses conclusions et publier prudemment](18_Descriptions_types/DESC-047.md)
 - [DESC-048 · Message à adapter · Défendre ses conclusions et publier prudemment](18_Descriptions_types/DESC-048.md)
-- [DESC-049 · Note interne · Définir un mandat limité](18_Descriptions_types/DESC-049.md)
-- [DESC-050 · Message à adapter · Définir un mandat limité](18_Descriptions_types/DESC-050.md)
+- [DESC-049 · Note interne · Délimiter ton intervention de modération](18_Descriptions_types/DESC-049.md)
+- [DESC-050 · Message à adapter · Délimiter ton intervention de modération](18_Descriptions_types/DESC-050.md)
 - [DESC-051 · Note interne · Tenir une chronologie contradictoire](18_Descriptions_types/DESC-051.md)
 - [DESC-052 · Message à adapter · Tenir une chronologie contradictoire](18_Descriptions_types/DESC-052.md)
 - [DESC-053 · Note interne · Examiner une pièce contestée](18_Descriptions_types/DESC-053.md)
@@ -511,22 +524,22 @@
 - [DESC-076 · Message à adapter · Limiter l’exposition secondaire](18_Descriptions_types/DESC-076.md)
 - [DESC-077 · Note interne · Traiter un recours clos automatiquement](18_Descriptions_types/DESC-077.md)
 - [DESC-078 · Message à adapter · Traiter un recours clos automatiquement](18_Descriptions_types/DESC-078.md)
-- [DESC-079 · Note interne · Vérifier l’intégrité d’une copie](18_Descriptions_types/DESC-079.md)
-- [DESC-080 · Message à adapter · Vérifier l’intégrité d’une copie](18_Descriptions_types/DESC-080.md)
-- [DESC-081 · Note interne · Lire une capture mémoire](18_Descriptions_types/DESC-081.md)
-- [DESC-082 · Message à adapter · Lire une capture mémoire](18_Descriptions_types/DESC-082.md)
-- [DESC-083 · Note interne · Qualifier un flux réseau](18_Descriptions_types/DESC-083.md)
-- [DESC-084 · Message à adapter · Qualifier un flux réseau](18_Descriptions_types/DESC-084.md)
-- [DESC-085 · Note interne · Lire une identité de session](18_Descriptions_types/DESC-085.md)
-- [DESC-086 · Message à adapter · Lire une identité de session](18_Descriptions_types/DESC-086.md)
-- [DESC-087 · Note interne · Documenter une absence de trace](18_Descriptions_types/DESC-087.md)
-- [DESC-088 · Message à adapter · Documenter une absence de trace](18_Descriptions_types/DESC-088.md)
-- [DESC-089 · Note interne · Contenir une exposition sans détruire les traces](18_Descriptions_types/DESC-089.md)
-- [DESC-090 · Message à adapter · Contenir une exposition sans détruire les traces](18_Descriptions_types/DESC-090.md)
-- [DESC-091 · Note interne · Confirmer le retour à la normale](18_Descriptions_types/DESC-091.md)
-- [DESC-092 · Message à adapter · Confirmer le retour à la normale](18_Descriptions_types/DESC-092.md)
-- [DESC-093 · Note interne · Repérer une violation de données personnelles](18_Descriptions_types/DESC-093.md)
-- [DESC-094 · Message à adapter · Repérer une violation de données personnelles](18_Descriptions_types/DESC-094.md)
+- [DESC-079 · Note interne · Interpréter une comparaison de fichiers](18_Descriptions_types/DESC-079.md)
+- [DESC-080 · Message à adapter · Interpréter une comparaison de fichiers](18_Descriptions_types/DESC-080.md)
+- [DESC-081 · Note interne · Comprendre un compte rendu de capture mémoire](18_Descriptions_types/DESC-081.md)
+- [DESC-082 · Message à adapter · Comprendre un compte rendu de capture mémoire](18_Descriptions_types/DESC-082.md)
+- [DESC-083 · Note interne · Interpréter un relevé de trafic](18_Descriptions_types/DESC-083.md)
+- [DESC-084 · Message à adapter · Interpréter un relevé de trafic](18_Descriptions_types/DESC-084.md)
+- [DESC-085 · Note interne · Distinguer compte et identité](18_Descriptions_types/DESC-085.md)
+- [DESC-086 · Message à adapter · Distinguer compte et identité](18_Descriptions_types/DESC-086.md)
+- [DESC-087 · Note interne · Interpréter une absence de trace](18_Descriptions_types/DESC-087.md)
+- [DESC-088 · Message à adapter · Interpréter une absence de trace](18_Descriptions_types/DESC-088.md)
+- [DESC-089 · Note interne · Limiter l’exposition et alerter le service compétent](18_Descriptions_types/DESC-089.md)
+- [DESC-090 · Message à adapter · Limiter l’exposition et alerter le service compétent](18_Descriptions_types/DESC-090.md)
+- [DESC-091 · Note interne · Vérifier la reprise du point de vue des personnes](18_Descriptions_types/DESC-091.md)
+- [DESC-092 · Message à adapter · Vérifier la reprise du point de vue des personnes](18_Descriptions_types/DESC-092.md)
+- [DESC-093 · Note interne · Signaler une possible exposition de données](18_Descriptions_types/DESC-093.md)
+- [DESC-094 · Message à adapter · Signaler une possible exposition de données](18_Descriptions_types/DESC-094.md)
 - [DESC-095 · Note interne · Écrire une observation contestable et vérifiable](18_Descriptions_types/DESC-095.md)
 - [DESC-096 · Message à adapter · Écrire une observation contestable et vérifiable](18_Descriptions_types/DESC-096.md)
 - [DESC-097 · Note interne · Rectifier une conclusion diffusée](18_Descriptions_types/DESC-097.md)
@@ -549,8 +562,8 @@
 - [MAT-011 · Séparer les différents consentements ou groupe fermé et audience réelle ?](19_Matrices_decisionnelles/MAT-011.md)
 - [MAT-012 · Réagir à un montage et à une pression ou détournement sexualisant d’un portrait ?](19_Matrices_decisionnelles/MAT-012.md)
 - [MAT-013 · Orienter sans collecter de média ou signalement par l’entourage ?](19_Matrices_decisionnelles/MAT-013.md)
-- [MAT-014 · Vérifier l’intégrité d’une copie ou examiner une pièce contestée ?](19_Matrices_decisionnelles/MAT-014.md)
-- [MAT-015 · Contenir une exposition sans détruire les traces ou repérer une violation de données personnelles ?](19_Matrices_decisionnelles/MAT-015.md)
+- [MAT-014 · Interpréter une comparaison de fichiers ou examiner une pièce contestée ?](19_Matrices_decisionnelles/MAT-014.md)
+- [MAT-015 · Limiter l’exposition et alerter le service compétent ou repérer une violation de données personnelles ?](19_Matrices_decisionnelles/MAT-015.md)
 
 ## Notes de référence
 
@@ -591,7 +604,7 @@
 - [MEMO-009 · Formuler un besoin de renseignement](20_Notes_de_reference/MEMO-009.md)
 - [MEMO-010 · Comparer deux risques](20_Notes_de_reference/MEMO-010.md)
 - [MEMO-011 · Évaluer une attribution](20_Notes_de_reference/MEMO-011.md)
-- [MEMO-012 · Rédiger une note de décision](20_Notes_de_reference/MEMO-012.md)
+- [MEMO-012 · Soumettre une décision à la coordination](20_Notes_de_reference/MEMO-012.md)
 - [MEMO-013 · Distinguer parodie et usurpation](20_Notes_de_reference/MEMO-013.md)
 - [MEMO-014 · Dédupliquer une vague d’alertes](20_Notes_de_reference/MEMO-014.md)
 - [MEMO-015 · Tester une hypothèse de coordination](20_Notes_de_reference/MEMO-015.md)
@@ -601,10 +614,10 @@
 - [MEMO-019 · Réagir à un montage et à une pression](20_Notes_de_reference/MEMO-019.md)
 - [MEMO-020 · Orienter sans collecter de média](20_Notes_de_reference/MEMO-020.md)
 - [MEMO-021 · Minimiser un dossier d’incident](20_Notes_de_reference/MEMO-021.md)
-- [MEMO-022 · Planifier la fin de conservation](20_Notes_de_reference/MEMO-022.md)
+- [MEMO-022 · Faire revoir la conservation des notes](20_Notes_de_reference/MEMO-022.md)
 - [MEMO-023 · Croiser incident de compte et abus](20_Notes_de_reference/MEMO-023.md)
 - [MEMO-024 · Défendre ses conclusions et publier prudemment](20_Notes_de_reference/MEMO-024.md)
-- [MEMO-025 · Définir un mandat limité](20_Notes_de_reference/MEMO-025.md)
+- [MEMO-025 · Délimiter ton intervention de modération](20_Notes_de_reference/MEMO-025.md)
 - [MEMO-026 · Tenir une chronologie contradictoire](20_Notes_de_reference/MEMO-026.md)
 - [MEMO-027 · Examiner une pièce contestée](20_Notes_de_reference/MEMO-027.md)
 - [MEMO-028 · Décider quand arrêter](20_Notes_de_reference/MEMO-028.md)
@@ -619,14 +632,14 @@
 - [MEMO-037 · Demande de paiement pour un retrait](20_Notes_de_reference/MEMO-037.md)
 - [MEMO-038 · Limiter l’exposition secondaire](20_Notes_de_reference/MEMO-038.md)
 - [MEMO-039 · Traiter un recours clos automatiquement](20_Notes_de_reference/MEMO-039.md)
-- [MEMO-040 · Vérifier l’intégrité d’une copie](20_Notes_de_reference/MEMO-040.md)
-- [MEMO-041 · Lire une capture mémoire](20_Notes_de_reference/MEMO-041.md)
-- [MEMO-042 · Qualifier un flux réseau](20_Notes_de_reference/MEMO-042.md)
-- [MEMO-043 · Lire une identité de session](20_Notes_de_reference/MEMO-043.md)
-- [MEMO-044 · Documenter une absence de trace](20_Notes_de_reference/MEMO-044.md)
-- [MEMO-045 · Contenir une exposition sans détruire les traces](20_Notes_de_reference/MEMO-045.md)
-- [MEMO-046 · Confirmer le retour à la normale](20_Notes_de_reference/MEMO-046.md)
-- [MEMO-047 · Repérer une violation de données personnelles](20_Notes_de_reference/MEMO-047.md)
+- [MEMO-040 · Interpréter une comparaison de fichiers](20_Notes_de_reference/MEMO-040.md)
+- [MEMO-041 · Comprendre un compte rendu de capture mémoire](20_Notes_de_reference/MEMO-041.md)
+- [MEMO-042 · Interpréter un relevé de trafic](20_Notes_de_reference/MEMO-042.md)
+- [MEMO-043 · Distinguer compte et identité](20_Notes_de_reference/MEMO-043.md)
+- [MEMO-044 · Interpréter une absence de trace](20_Notes_de_reference/MEMO-044.md)
+- [MEMO-045 · Limiter l’exposition et alerter le service compétent](20_Notes_de_reference/MEMO-045.md)
+- [MEMO-046 · Vérifier la reprise du point de vue des personnes](20_Notes_de_reference/MEMO-046.md)
+- [MEMO-047 · Signaler une possible exposition de données](20_Notes_de_reference/MEMO-047.md)
 - [MEMO-048 · Écrire une observation contestable et vérifiable](20_Notes_de_reference/MEMO-048.md)
 - [MEMO-049 · Rectifier une conclusion diffusée](20_Notes_de_reference/MEMO-049.md)
 - [MEMO-050 · Préparer une relève utile](20_Notes_de_reference/MEMO-050.md)
@@ -640,7 +653,7 @@
 ## Ressources
 
 - [BIBLIO · Repères de lecture et méthodes](21_Ressources/BIBLIO.md)
-- [CADRE · France et Union européenne · repères juridiques](21_Ressources/CADRE.md)
+- [CADRE · Questions de droit · comment orienter sans trancher](21_Ressources/CADRE.md)
 - [ORIENTATION · Savoir qui contacter](21_Ressources/ORIENTATION.md)
 
 ## Glossaire

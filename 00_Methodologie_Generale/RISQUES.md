@@ -2,7 +2,11 @@
 
 # Gravité, urgence, confiance et exposition
 
-**RISQUES** · Méthode · Méthodologie · 1.1.0 · 22 décembre 2026
+**RISQUES** · Méthode · Méthodologie · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+Commence par le risque pour la personne. Tu peux demander une protection provisoire tout en indiquant que les faits restent à vérifier.
 
 Quatre réponses distinctes valent mieux qu’un score unique. Il s’agit de repères de travail. Aucune valeur n’est une prédiction ni un seuil juridique.
 
@@ -36,6 +40,6 @@ Une personne reçoit une menace rapportée comme imminente. Le danger potentiel 
 ## Consulter également
 
 - [FIABILITE · Qualifier chaque phrase et chaque source](../00_Methodologie_Generale/FIABILITE.md)
-- [TERRAIN · Face à une situation réelle](../00_Methodologie_Generale/TERRAIN.md)
+- [TERRAIN · Ton premier geste face à un signalement](../00_Methodologie_Generale/TERRAIN.md)
 - [TPL-007 · Gravité](../17_Modeles_documentaires/TPL-007.md)
 - [TPL-008 · Confiance](../17_Modeles_documentaires/TPL-008.md)

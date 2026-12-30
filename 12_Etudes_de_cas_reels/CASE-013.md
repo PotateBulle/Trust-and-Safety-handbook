@@ -2,7 +2,9 @@
 
 # CNIL · Free et Free Mobile
 
-**CASE-013** · Source · Études documentées · 1.1.0 · 22 décembre 2026
+**CASE-013** · Source · Études documentées · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 14 janvier 2026 · B · Publication institutionnelle
 
@@ -14,7 +16,11 @@ Après une intrusion en 2024, la CNIL a notamment relevé en 2026 chez Free Mobi
 
 Distinguer les données utiles à une obligation précise du reste du dossier. La conservation de certaines pièces ne justifie pas celle de la totalité.
 
-## Application à un autre dossier
+## Ce que tu peux en tirer comme modérateurice
+
+Quand revoir les informations conservées ? Repère les notes de modération devenues inutiles et vérifie la procédure de révision de ton espace.
+
+## Exemple de transposition
 
 Une durée doit être justifiée par une finalité et un point de départ.
 
@@ -22,5 +28,5 @@ Une durée doit être justifiée par une finalité et un point de départ.
 
 ## Consulter également
 
-- [CRS-022 · Planifier la fin de conservation](../09_Privacy_Data_Protection/CRS-022.md)
-- [CRS-047 · Repérer une violation de données personnelles](../09_Privacy_Data_Protection/CRS-047.md)
+- [CRS-022 · Faire revoir la conservation des notes](../09_Privacy_Data_Protection/CRS-022.md)
+- [CRS-047 · Signaler une possible exposition de données](../09_Privacy_Data_Protection/CRS-047.md)

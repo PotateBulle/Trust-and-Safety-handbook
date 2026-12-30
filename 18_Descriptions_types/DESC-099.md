@@ -2,13 +2,17 @@
 
 # Note interne · Préparer une relève utile
 
-**DESC-099** · Rédaction · Rapports et communication · 1.1.0 · 22 décembre 2026
+**DESC-099** · Rédaction · Rapports et communication · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 > Le système confirme la livraison du dossier. La prise en charge par une personne reste à confirmer.
 
 **Avant envoi** · Remplacer les éléments fictifs par les seuls faits vérifiés dans un espace habilité. Distinguer récit et constat.
 
 **Éviter** · Assimiler livraison et prise en charge.
+
+**Pour adapter ce message** · Indique la mesure, son échéance et l’action restante. Mentionne les canaux à éviter sans répéter le récit.
 
 ## Consulter également
 

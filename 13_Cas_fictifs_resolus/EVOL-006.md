@@ -2,7 +2,11 @@
 
 # La vidéo de neige
 
-**EVOL-006** · Fiction · Cas fictifs résolus · 1.1.0 · 22 décembre 2026
+**EVOL-006** · Fiction · Cas fictifs résolus · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**Point de départ en modération** · La date change-t-elle le sens de la publication ?
 
 **Cas évolutif fictif** · Trois moments, trois décisions.
 
@@ -27,6 +31,8 @@ La légende du montage original indique « rétrospective ».
 **Écueil à contrôler** · Présenter la première occurrence retrouvée comme la création originale.
 
 **Pourquoi réexaminer** · Deux scènes presque identiques peuvent correspondre à deux prises distinctes. La conclusion doit porter sur la pièce vérifiée.
+
+**Au prochain changement** · Si la datation dépend d’une analyse du fichier, demande une conclusion limitée à la période. Ne réclame pas le fichier original.
 
 ## Consulter également
 

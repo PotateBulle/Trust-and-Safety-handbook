@@ -1,8 +1,10 @@
 [Accueil](../README.md) · [Sommaire](README.md) · [Situations](../00_Methodologie_Generale/SITUATIONS.md)
 
-# Note interne · Définir un mandat limité
+# Note interne · Délimiter ton intervention de modération
 
-**DESC-049** · Rédaction · Investigation numérique · 1.1.0 · 22 décembre 2026
+**DESC-049** · Rédaction · Investigation numérique · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 > Le mandat couvre la comparaison des annonces publiques. Toute recherche sur les proches est exclue.
 
@@ -10,7 +12,9 @@
 
 **Éviter** · Confondre utilité supposée et autorisation.
 
+**Pour adapter ce message** · Délimite le message, la règle et l’espace dont tu as la charge. Identifie les actions disponibles et leurs limites.
+
 ## Consulter également
 
-- [CRS-025 · Définir un mandat limité](../02_Digital_Investigation/CRS-025.md)
+- [CRS-025 · Délimiter ton intervention de modération](../02_Digital_Investigation/CRS-025.md)
 - [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)

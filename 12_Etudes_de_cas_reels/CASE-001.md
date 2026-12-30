@@ -2,7 +2,9 @@
 
 # Conseil de surveillance · Cas 2020-004-IG-UA
 
-**CASE-001** · Source · Études documentées · 1.1.0 · 22 décembre 2026
+**CASE-001** · Source · Études documentées · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 28 janvier 2021 · D · Décision ou avis de gouvernance
 
@@ -14,7 +16,11 @@ Une publication brésilienne de sensibilisation au cancer du sein a été retir�
 
 Avant de confirmer un retrait automatique, relire la légende dans sa langue et vérifier les exceptions. L’existence d’une exception chez un service ne l’impose pas à un autre.
 
-## Application à un autre dossier
+## Ce que tu peux en tirer comme modérateurice
+
+Que reproche-t-on au message ? Lis le passage signalé avec ce qui le précède. Note séparément le propos observable et ce que la personne en dit.
+
+## Exemple de transposition
 
 Un signalement contient une affirmation à vérifier.
 

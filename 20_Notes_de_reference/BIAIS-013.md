@@ -2,7 +2,9 @@
 
 # Ressemblance assimilée à la fraude
 
-**BIAIS-013** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
+**BIAIS-013** · Méthode · Notes de référence · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 **Erreur** · Donner à la parodie une immunité générale.
 
@@ -11,6 +13,8 @@
 **Correction** · Examiner la présentation réellement visible et les demandes, pas le seul nom.
 
 **Contrôle à la prochaine lecture** · Si la confusion est possible sans demande sensible, vérifier le contexte et envisager une clarification.
+
+**Seconde lecture** · Le profil risque-t-il de tromper le public ? Si des paiements ou des codes sont sollicités, signale ces messages au service compétent sans engager de conversation test.
 
 ## Consulter également
 

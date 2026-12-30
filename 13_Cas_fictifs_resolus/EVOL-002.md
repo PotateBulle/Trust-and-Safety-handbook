@@ -2,7 +2,11 @@
 
 # La vente itinérante
 
-**EVOL-002** · Fiction · Cas fictifs résolus · 1.1.0 · 22 décembre 2026
+**EVOL-002** · Fiction · Cas fictifs résolus · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**Point de départ en modération** · Quelle règle peux-tu réellement appliquer ?
 
 **Cas évolutif fictif** · Trois moments, trois décisions.
 
@@ -14,7 +18,7 @@ Deux annonces identiques à midi, puis une réponse demandée.
 
 ## Temps 2
 
-Une troisième annonce part à 12 h 09 par un programmateur.
+Une troisième annonce part à 12h09 par un programmateur.
 
 **Conduite retenue** · Arrêter les publications répétées, vérifier les objets et préférer la correction du programmateur.
 
@@ -27,6 +31,8 @@ Le journal confirme une seule publication affichée trois fois.
 **Écueil à contrôler** · Compter tout message identique, indépendamment de la demande de la personne destinataire.
 
 **Pourquoi réexaminer** · Le seuil serait-il encore atteint après exclusion des livraisons répétées et des réponses demandées ?
+
+**Au prochain changement** · Si la charte laisse un vide, soumets un exemple à la modération référente. Évite de sanctionner aujourd’hui sur la base d’une règle proposée pour demain.
 
 ## Consulter également
 

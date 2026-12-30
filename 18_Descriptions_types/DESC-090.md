@@ -1,8 +1,10 @@
 [Accueil](../README.md) · [Sommaire](README.md) · [Situations](../00_Methodologie_Generale/SITUATIONS.md)
 
-# Message à adapter · Contenir une exposition sans détruire les traces
+# Message à adapter · Limiter l’exposition et alerter le service compétent
 
-**DESC-090** · Rédaction · Réponse à incident · 1.1.0 · 22 décembre 2026
+**DESC-090** · Rédaction · Réponse à incident · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 > Le lien public a été désactivé. Merci de ne pas transmettre de copie du dossier.
 
@@ -10,7 +12,9 @@
 
 **Éviter** · Effacer les journaux pendant le confinement.
 
+**Pour adapter ce message** · Demande au service propriétaire de fermer le partage à la source. Vérifie ensuite si le contenu reste accessible dans ton espace.
+
 ## Consulter également
 
-- [CRS-045 · Contenir une exposition sans détruire les traces](../08_Incident_Response/CRS-045.md)
+- [CRS-045 · Limiter l’exposition et alerter le service compétent](../08_Incident_Response/CRS-045.md)
 - [DIALOGUE · Adapter le message à la personne destinataire](../10_Investigation_Reporting/DIALOGUE.md)

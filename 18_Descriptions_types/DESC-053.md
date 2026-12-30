@@ -2,13 +2,17 @@
 
 # Note interne · Examiner une pièce contestée
 
-**DESC-053** · Rédaction · Investigation numérique · 1.1.0 · 22 décembre 2026
+**DESC-053** · Rédaction · Investigation numérique · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 > L’extrait ne reproduit pas le début de la conversation. La cible de la phrase n’est pas établie.
 
 **Avant envoi** · Remplacer les éléments fictifs par les seuls faits vérifiés dans un espace habilité. Distinguer récit et constat.
 
 **Éviter** · Prendre un recadrage pour une preuve de manipulation.
+
+**Pour adapter ce message** · Repère le passage concerné et cherche une référence interne accessible en modération. Traite le récit comme tel si elle manque.
 
 ## Consulter également
 

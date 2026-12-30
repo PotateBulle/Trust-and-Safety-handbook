@@ -2,7 +2,9 @@
 
 # Conseil de surveillance · Personne non publique
 
-**CASE-007** · Source · Études documentées · 1.1.0 · 22 décembre 2026
+**CASE-007** · Source · Études documentées · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 23 juin 2026 · D · Décision ou avis de gouvernance
 
@@ -14,7 +16,11 @@ Le Conseil a annulé une décision de maintien sur Instagram concernant une vid�
 
 La notoriété n’est pas un seuil de gravité. Une origine artificielle rapportée ne constitue pas une expertise technique du fichier.
 
-## Application à un autre dossier
+## Ce que tu peux en tirer comme modérateurice
+
+Faut-il attendre de savoir si le montage est authentique ? Examine les propos de pression et le ciblage déjà visibles. Tu peux traiter ces comportements indépendamment de l’origine du média.
+
+## Exemple de transposition
 
 Une estimation automatique d’authenticité est un indice dépendant du contexte.
 

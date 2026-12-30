@@ -2,11 +2,17 @@
 
 # Orienter sans collecter de média
 
-**MEMO-020** · Méthode · NCII et IBSA · 1.1.0 · 22 décembre 2026
+**MEMO-020** · Méthode · NCII et IBSA · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**Repère pour ta prochaine revue** · Comment aider sans recevoir de média ?
 
 L’âge au moment de la prise de vue guide le choix de certains dispositifs.
 
 **Cas limite** · Une personne majeure souhaite prévenir une nouvelle diffusion d’un fichier qu’elle détient déjà et qui la représente à 20 ans. Indiquer les conditions de StopNCII. Elle réalise elle-même la démarche. Si l’âge à la capture est corrigé à 17 ans, la voie pertinente devient Take It Down.
+
+**En modération** · Explique que le récit et une référence déjà disponible suffisent pour orienter le signalement. Ne demande jamais de copie intime.
 
 ## Consulter également
 

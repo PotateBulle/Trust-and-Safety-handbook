@@ -2,6 +2,10 @@
 
 # Cas fictifs résolus
 
+**- [Update 30 Décembre 2026]**
+
+Lis la situation depuis ta place de modérateurice. Repère le fait qui ferait changer la mesure et ce qui relève d’un autre service.
+
 ## Douze situations de terrain
 
 - [SCN-111 · Une miniature reste visible après le retrait](SCN-111.md)

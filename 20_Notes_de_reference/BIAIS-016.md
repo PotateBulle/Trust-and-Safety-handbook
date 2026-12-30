@@ -2,7 +2,9 @@
 
 # Clôture prématurée
 
-**BIAIS-016** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
+**BIAIS-016** · Méthode · Notes de référence · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 **Erreur** · Clore le dossier parce que le message public a disparu.
 
@@ -11,6 +13,8 @@
 **Correction** · Reprendre le risque résiduel avec la personne via un canal sûr.
 
 **Contrôle à la prochaine lecture** · Si le danger est physique et immédiat en France, contacter le 17 ou le 112 depuis un lieu sûr.
+
+**Seconde lecture** · Qui reprend le suivi après toi ? Obtiens une confirmation de reprise. Si elle tarde, contacte la permanence prévue avant que la protection provisoire expire.
 
 ## Consulter également
 

@@ -2,7 +2,11 @@
 
 # Le festival
 
-**EVOL-004** · Fiction · Cas fictifs résolus · 1.1.0 · 22 décembre 2026
+**EVOL-004** · Fiction · Cas fictifs résolus · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**Point de départ en modération** · Jusqu’où vérifier une information publique ?
 
 **Cas évolutif fictif** · Trois moments, trois décisions.
 
@@ -27,6 +31,8 @@ Le communiqué est remplacé par une annulation totale datée.
 **Écueil à contrôler** · Transformer une annulation partielle en annulation totale.
 
 **Pourquoi réexaminer** · Une mise à jour plus récente peut remplacer l’annonce sans la rendre mensongère au moment de sa publication.
+
+**Au prochain changement** · Si la suite exige de rejoindre un groupe fermé ou d’identifier la famille d’un compte, arrête la recherche. Indique ce qui reste incertain.
 
 ## Consulter également
 

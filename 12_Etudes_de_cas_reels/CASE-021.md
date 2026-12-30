@@ -2,7 +2,9 @@
 
 # CNIL · Orange
 
-**CASE-021** · Source · Études documentées · 1.1.0 · 22 décembre 2026
+**CASE-021** · Source · Études documentées · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 10 décembre 2024 · B · Publication institutionnelle
 
@@ -14,11 +16,17 @@ En novembre 2024, la CNIL a notamment reproché à Orange l’insertion de publi
 
 Documenter ce que voit la personne destinataire, où le message apparaît et les possibilités de refus. Une étiquette commerciale ne suffit pas à décrire le mode de diffusion.
 
-## Application à un autre dossier
+## Ce que tu peux en tirer comme modérateurice
+
+Quelle règle peux-tu réellement appliquer ? Cite la phrase de la charte qui décrit le comportement et vérifie les exceptions prévues.
+
+## Exemple de transposition
 
 Une règle testable définit un comportement, son périmètre et une exception.
 
-[Publication originale](https://cnil.fr/fr/publicites-inserees-entre-les-courriels-sanction-de-50-millions-deuros-orange) · français
+[Publication originale (Accès Restreint)](https://cnil.fr/fr/publicites-inserees-entre-les-courriels-sanction-de-50-millions-deuros-orange) · français
+
+[Publication Annexe](https://actu-medias.info/2024/12/publicites-inserees-mail-orange-cnil.html) · français
 
 ## Consulter également
 

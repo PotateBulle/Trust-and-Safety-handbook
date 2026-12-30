@@ -2,7 +2,9 @@
 
 # Confusion entre corrélation et causalité
 
-**BIAIS-023** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
+**BIAIS-023** · Méthode · Notes de référence · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 **Erreur** · Attribuer les messages à la session la plus proche dans le temps.
 
@@ -10,7 +12,9 @@
 
 **Correction** · Retirer cet indice et réévaluer les messages indépendamment.
 
-**Contrôle à la prochaine lecture** · Si la personne titulaire a encore accès au service, contrôler les sessions et les moyens de récupération depuis le canal officiel.
+**Contrôle à la prochaine lecture** · Si la personne titulaire a encore accès au service, orienter la personne vers les réglages officiels de sécurité de son compte.
+
+**Seconde lecture** · Le compte signale une intrusion. Que peux-tu protéger ? Confie la récupération du compte au support. Demande si les envois continuent après son intervention. Ne demande ni code ni mot de passe.
 
 ## Consulter également
 

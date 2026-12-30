@@ -2,13 +2,17 @@
 
 # Message à adapter · Dater un média sans l’exposer
 
-**DESC-014** · Rédaction · Sources ouvertes · 1.1.0 · 22 décembre 2026
+**DESC-014** · Rédaction · Sources ouvertes · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 > La date associée à notre publication était erronée. Une version antérieure de cette image a été retrouvée.
 
 **Avant envoi** · Vérifier la personne destinataire, la sûreté du canal et ce que le service peut réellement assurer.
 
 **Éviter** · Présenter la première occurrence retrouvée comme la création originale.
+
+**Pour adapter ce message** · Si la datation dépend d’une analyse du fichier, demande une conclusion limitée à la période. Ne réclame pas le fichier original.
 
 ## Consulter également
 

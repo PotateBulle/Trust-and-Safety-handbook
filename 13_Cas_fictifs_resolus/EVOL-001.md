@@ -2,7 +2,11 @@
 
 # L’appel à manifester
 
-**EVOL-001** · Fiction · Cas fictifs résolus · 1.1.0 · 22 décembre 2026
+**EVOL-001** · Fiction · Cas fictifs résolus · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**Point de départ en modération** · Que reproche-t-on au message ?
 
 **Cas évolutif fictif** · Trois moments, trois décisions.
 
@@ -27,6 +31,8 @@ Le groupe remplace le numéro par le formulaire officiel.
 **Écueil à contrôler** · Confondre nombre de signalements et nombre de sources.
 
 **Pourquoi réexaminer** · La cible est-elle la décision contestée ou la personne qui l’a prise ? Un extrait complémentaire peut changer l’objet de l’examen.
+
+**Au prochain changement** · Si la cible reste incertaine, demande quel passage la vise. Le nombre de plaintes ne tranche pas cette question.
 
 ## Consulter également
 

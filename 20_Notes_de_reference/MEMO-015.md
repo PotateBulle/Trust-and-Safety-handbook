@@ -2,11 +2,17 @@
 
 # Tester une hypothèse de coordination
 
-**MEMO-015** · Méthode · Investigation des abus · 1.1.0 · 22 décembre 2026
+**MEMO-015** · Méthode · Investigation des abus · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**Repère pour ta prochaine revue** · La vague justifie-t-elle une mesure collective ?
 
 Un comportement simultané peut être causé par une même actualité.
 
 **Cas limite** · Un club fournit un texte pour une pétition et deux signataires envoient ensuite des insultes ciblées. Traiter les deux conduites sur les faits établis. La pétition commune explique la similarité. La tenir pour responsable de tous les contacts exigerait un élément supplémentaire.
+
+**En modération** · Compare la chronologie et les consignes visibles. Vérifie la conduite de chaque compte avant toute sanction.
 
 ## Consulter également
 

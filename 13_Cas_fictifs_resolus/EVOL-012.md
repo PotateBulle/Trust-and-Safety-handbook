@@ -2,7 +2,11 @@
 
 # Les livraisons fantômes
 
-**EVOL-012** · Fiction · Cas fictifs résolus · 1.1.0 · 22 décembre 2026
+**EVOL-012** · Fiction · Cas fictifs résolus · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**Point de départ en modération** · Quels signalements peux-tu traiter ensemble ?
 
 **Cas évolutif fictif** · Trois moments, trois décisions.
 
@@ -27,6 +31,8 @@ Un des trois contenus expose une adresse.
 **Écueil à contrôler** · Confondre anomalie de diffusion et intention de nuire.
 
 **Pourquoi réexaminer** · Un même texte peut correspondre à plusieurs actes volontaires. Ne pas dédupliquer sur le seul contenu.
+
+**Au prochain changement** · Sépare une menace privée du signalement initial. Elle peut persister après le retrait du message public.
 
 ## Consulter également
 

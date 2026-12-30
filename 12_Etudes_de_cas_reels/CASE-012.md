@@ -2,7 +2,9 @@
 
 # Conseil de surveillance · Deux montages sexualisants
 
-**CASE-012** · Source · Études documentées · 1.1.0 · 22 décembre 2026
+**CASE-012** · Source · Études documentées · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 25 juillet 2024 · D · Décision ou avis de gouvernance
 
@@ -14,7 +16,11 @@ Le Conseil a comparé deux affaires de contenus explicites générés par IA. Da
 
 Distinguer le statut administratif et la réalité du traitement. Une clôture automatique ne prouve pas qu’une personne a examiné la demande.
 
-## Application à un autre dossier
+## Ce que tu peux en tirer comme modérateurice
+
+Faut-il attendre de savoir si le montage est authentique ? Examine les propos de pression et le ciblage déjà visibles. Tu peux traiter ces comportements indépendamment de l’origine du média.
+
+## Exemple de transposition
 
 Une estimation automatique d’authenticité est un indice dépendant du contexte.
 

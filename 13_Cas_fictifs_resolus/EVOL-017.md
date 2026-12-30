@@ -2,7 +2,11 @@
 
 # Le montage contesté
 
-**EVOL-017** · Fiction · Cas fictifs résolus · 1.1.0 · 22 décembre 2026
+**EVOL-017** · Fiction · Cas fictifs résolus · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**Point de départ en modération** · Faut-il attendre de savoir si le montage est authentique ?
 
 **Cas évolutif fictif** · Trois moments, trois décisions.
 
@@ -27,6 +31,8 @@ La vidéo disparaît mais la page continue à solliciter des paiements.
 **Écueil à contrôler** · Faire dépendre l’aide d’une expertise technique parfaite.
 
 **Pourquoi réexaminer** · Une expertise plus solide pourrait modifier le classement technique sans régler le consentement ni la pression.
+
+**Au prochain changement** · Transmets la contestation au circuit spécialisé. Ne soumets pas le fichier à un détecteur externe.
 
 ## Consulter également
 

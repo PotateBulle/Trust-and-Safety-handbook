@@ -2,7 +2,11 @@
 
 # Repères de lecture et méthodes
 
-**BIBLIO** · Méthode · Ressources · 1.1.0 · 22 décembre 2026
+**BIBLIO** · Méthode · Ressources · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+Pars de la difficulté rencontrée pendant la revue. Une recommandation externe éclaire ton choix. Elle ne modifie pas les permissions de ton rôle.
 
 Les études CASE comportent chacune leur source. Les cas SCN et EVOL sont inventés. Une référence liée à un cours apporte un éclairage et ne constitue jamais une validation externe de la solution inventée.
 
@@ -36,6 +40,6 @@ Certaines pages de Légifrance, du HCDH, de PubMed et d’EUR-Lex limitent la co
 ## Consulter également
 
 - [FIABILITE · Qualifier chaque phrase et chaque source](../00_Methodologie_Generale/FIABILITE.md)
-- [CADRE · France et Union européenne · repères juridiques](../21_Ressources/CADRE.md)
+- [CADRE · Questions de droit · comment orienter sans trancher](../21_Ressources/CADRE.md)
 - [SANTE · Après une exposition difficile](../11_Ethique_Protection/SANTE.md)
 - [SYNTHESE · Médias synthétiques et usurpation vocale](../20_Notes_de_reference/SYNTHESE.md)

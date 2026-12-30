@@ -2,11 +2,17 @@
 
 # Examiner une pièce contestée
 
-**MEMO-027** · Méthode · Investigation numérique · 1.1.0 · 22 décembre 2026
+**MEMO-027** · Méthode · Investigation numérique · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**Repère pour ta prochaine revue** · Quelle partie de la capture est contestée ?
 
 Une capture peut être fidèle à l’écran tout en omettant un élément décisif.
 
 **Cas limite** · Un extrait de facture a perdu son en-tête lors d’un export et deux dates se contredisent. Consulter l’original accessible à la personne titulaire. Distinguer émission et échéance. Tant que les libellés restent absents, écarter la comparaison des dates du raisonnement.
+
+**En modération** · Repère le passage concerné et cherche une référence interne accessible en modération. Traite le récit comme tel si elle manque.
 
 ## Consulter également
 

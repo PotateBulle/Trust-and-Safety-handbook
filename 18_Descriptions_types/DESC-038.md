@@ -2,13 +2,17 @@
 
 # Message à adapter · Réagir à un montage et à une pression
 
-**DESC-038** · Rédaction · NCII et IBSA · 1.1.0 · 22 décembre 2026
+**DESC-038** · Rédaction · NCII et IBSA · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 > Nous pouvons traiter votre demande concernant la diffusion sans attendre qu’un outil détermine comment le montage a été créé.
 
 **Avant envoi** · Vérifier la personne destinataire, la sûreté du canal et ce que le service peut réellement assurer.
 
 **Éviter** · Faire dépendre l’aide d’une expertise technique parfaite.
+
+**Pour adapter ce message** · Transmets la contestation au circuit spécialisé. Ne soumets pas le fichier à un détecteur externe.
 
 ## Consulter également
 

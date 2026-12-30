@@ -2,7 +2,11 @@
 
 # Après une exposition difficile
 
-**SANTE** · Méthode · Éthique et santé · 1.1.0 · 22 décembre 2026
+**SANTE** · Méthode · Éthique et santé · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+Si la consultation devient éprouvante, mets les aperçus en pause. Indique à lae modérateurice de relève quelle décision reste à prendre, sans partager le média.
 
 Avant une permanence, déterminer ce qui exige réellement un examen humain spécialisé, désactiver les aperçus inutiles et prévoir le relais. Lorsqu’une description suffit, ne pas ouvrir de média. Le retrait d’une situation éprouvante peut être immédiat.
 

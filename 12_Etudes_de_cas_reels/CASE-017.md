@@ -2,7 +2,9 @@
 
 # FTC · Ring
 
-**CASE-017** · Source · Études documentées · 1.1.0 · 22 décembre 2026
+**CASE-017** · Source · Études documentées · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 mai 2023 · B · Publication institutionnelle
 
@@ -14,7 +16,11 @@ En 2023, le régulateur américain a reproché à Ring des accès trop larges au
 
 L’existence d’un accès technique n’implique aucune permission générale de consulter un contenu. Définir la finalité et la personne habilitée pour chaque consultation.
 
-## Application à un autre dossier
+## Ce que tu peux en tirer comme modérateurice
+
+Pour quelle diffusion un accord est-il rapporté ? Distingue création, envoi privé et nouvelle publication. Examine uniquement le partage qui relève de ton espace.
+
+## Exemple de transposition
 
 Un accord dépend d’un acte et d’un public.
 

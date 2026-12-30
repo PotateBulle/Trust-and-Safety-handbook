@@ -2,11 +2,17 @@
 
 # Signalement par l’entourage
 
-**MEMO-034** · Méthode · NCII et IBSA · 1.1.0 · 22 décembre 2026
+**MEMO-034** · Méthode · NCII et IBSA · 1.2.0
+
+**- [Update 30 Décembre 2026]**
+
+**Repère pour ta prochaine revue** · Comment répondre à un·e proche ?
 
 La priorité est de rendre la personne concernée actrice des choix qui la touchent.
 
 **Cas limite** · Un·e proche veut publier les noms des comptes afin de mobiliser son entourage. Déconseiller la publication qui augmenterait l’exposition et le risque d’erreur. Préférer une transmission limitée au service compétent et une réponse privée si elle est sûre.
+
+**En modération** · Accueille ce qu’iel rapporte sans lui confier une collecte de preuves. Demande si un contact est souhaité et sûr.
 
 ## Consulter également
 

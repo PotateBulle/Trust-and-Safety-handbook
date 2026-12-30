@@ -2,7 +2,9 @@
 
 # ICO · 23andMe
 
-**CASE-029** · Source · Études documentées · 1.1.0 · 22 décembre 2026
+**CASE-029** · Source · Études documentées · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 17 juin 2025 · B · Publication institutionnelle
 
@@ -14,7 +16,11 @@ Le régulateur britannique a annoncé en 2025 une sanction après une attaque de
 
 Tenir compte des effets possibles sur les proches et des limites d’une simple réinitialisation de mot de passe. Ne pas déduire de cette affaire qu’un dossier individuel précis a été consulté.
 
-## Application à un autre dossier
+## Ce que tu peux en tirer comme modérateurice
+
+Le compte signale une intrusion. Que peux-tu protéger ? Traite les messages abusifs visibles et préviens les personnes exposées par un canal fiable si ton rôle le permet.
+
+## Exemple de transposition
 
 Une session inhabituelle ne prouve pas l’identité de la personne qui l’utilise.
 
@@ -23,4 +29,4 @@ Une session inhabituelle ne prouve pas l’identité de la personne qui l’util
 ## Consulter également
 
 - [CRS-023 · Croiser incident de compte et abus](../08_Incident_Response/CRS-023.md)
-- [CRS-045 · Contenir une exposition sans détruire les traces](../08_Incident_Response/CRS-045.md)
+- [CRS-045 · Limiter l’exposition et alerter le service compétent](../08_Incident_Response/CRS-045.md)

@@ -2,13 +2,17 @@
 
 # Message à adapter · Compte catalogue et accumulation de portraits
 
-**DESC-062** · Rédaction · NCII et IBSA · 1.1.0 · 22 décembre 2026
+**DESC-062** · Rédaction · NCII et IBSA · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 > Nous pouvons examiner la référence de la page. Il est inutile de dresser une liste des autres personnes qui y figurent.
 
 **Avant envoi** · Vérifier la personne destinataire, la sûreté du canal et ce que le service peut réellement assurer.
 
 **Éviter** · Recenser inutilement toutes les personnes visibles.
+
+**Pour adapter ce message** · Transmets les exemples nécessaires à une revue du compte si le ciblage persiste. Ne constitue pas de collection parallèle.
 
 ## Consulter également
 

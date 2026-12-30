@@ -2,7 +2,9 @@
 
 # Biais de sélection
 
-**BIAIS-004** · Méthode · Notes de référence · 1.1.0 · 22 décembre 2026
+**BIAIS-004** · Méthode · Notes de référence · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 **Erreur** · Présenter une hausse d’indicateur comme un progrès du système alors que seule la référence a changé.
 
@@ -11,6 +13,8 @@
 **Correction** · Mesurer aussi le rappel avec un échantillon de maintiens. Un contrôle des retraits seuls ignore une partie des erreurs.
 
 **Contrôle à la prochaine lecture** · Si les restrictions injustifiées augmentent, examiner les faux positifs et les exceptions à la règle.
+
+**Seconde lecture** · Deux modérateurices auraient-iels décidé de la même façon ? Soumets les écarts à une revue de pratique avec la même version de la règle. Un désaccord mérite une explication avant toute modification du barème.
 
 ## Consulter également
 

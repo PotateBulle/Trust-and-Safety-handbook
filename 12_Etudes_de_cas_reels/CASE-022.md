@@ -2,7 +2,9 @@
 
 # Conseil de surveillance · Le terme arabe « shaheed »
 
-**CASE-022** · Source · Études documentées · 1.1.0 · 22 décembre 2026
+**CASE-022** · Source · Études documentées · 1.2.0
+
+**- [Update 30 Décembre 2026]**
 
 26 mars 2024 · D · Décision ou avis de gouvernance
 
@@ -14,7 +16,11 @@ Saisi par Meta, le Conseil a recommandé de ne plus déduire systématiquement u
 
 Faire relire la phrase et son contexte par une personne compétente dans la langue. Un titre, une citation et un éloge ne sont pas interchangeables. L’avis n’exonère pas un soutien effectivement établi.
 
-## Application à un autre dossier
+## Ce que tu peux en tirer comme modérateurice
+
+Que reproche-t-on au message ? Lis le passage signalé avec ce qui le précède. Note séparément le propos observable et ce que la personne en dit.
+
+## Exemple de transposition
 
 Un signalement contient une affirmation à vérifier.
 
